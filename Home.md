@@ -1,1 +1,1 @@
-Welcome to the vsr wiki!
+Ontology namespace <http://purl.org/twc/vsr/ontology>
