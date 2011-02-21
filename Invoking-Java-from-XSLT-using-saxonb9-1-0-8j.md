@@ -1,1 +1,8 @@
 [saxonb9-1-0-8j](http://sourceforge.net/projects/saxon/files/Saxon-B/9.1.0.8/saxonb9-1-0-8j.zip/download) is the last version before [Michael Kay removed Java extension support](http://old.nabble.com/Saxon-HE-9.2.0.2%3A-calling-Java-extension-function-fails-ts24853115.html).
+
+Add a XML namespace with the java path to the class you want to instantiate:
+
+```
+<xsl:transform version="2.0" 
+               xmlns:hash="java:java.util.HashMap"
+```
