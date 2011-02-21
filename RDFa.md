@@ -7,9 +7,15 @@ e.g., a modified version of <http://nitrd.gov/open/> (`-g` guess `-o` output tur
 rapper -g -o turtle -I http://nitrd.gov/open/ open.html.tidy.rdfa > open.html.tidy.rdfa.ttl
 ```
 
-Beginning of file:
+The right DOCTYPE:
 
 ```
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+```
+
+Encode RDF prefixes as XML namespaces; you can then use CURIEs in your RDFa values.
+
+```
+<html xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 ```
