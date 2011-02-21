@@ -22,4 +22,4 @@ Encode RDF prefixes as XML namespaces; you can then use CURIEs in your RDFa valu
 
 
 
-(Note: This continues from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Reconstructing-a-conversion-into-an-RDFa-table).)
+(Note: This continues from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s [Reconstructing a conversion into an RDFa table](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Reconstructing-a-conversion-into-an-RDFa-table).)
