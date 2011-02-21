@@ -22,5 +22,5 @@ __Step 3:__ Pass the Java method the Java instance before the "normal" arguments
 ```
 
 ```
-<xsl:value-of select="if(hash:put($label-cache,$resource-string,string($label))) then 'impossible' else hash:get($label-cache,$resource-string)"/>
+<xsl:value-of select="if(hash:put($label-cache,$labeled,$label)) then '' else hash:get($label-cache,$labeled)"/>
 ```
