@@ -20,3 +20,7 @@ __Step 3:__ Pass the Java method the Java instance before the "normal" arguments
 ```
 <xsl:variable name="is-cached" select="hash:containsKey($label-cache,'my_key')"/>
 ```
+
+```
+<xsl:value-of select="if(hash:put($label-cache,$resource-string,string($label))) then 'impossible' else hash:get($label-cache,$resource-string)"/>
+```
