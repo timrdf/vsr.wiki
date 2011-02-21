@@ -21,6 +21,7 @@ __Step 3:__ Pass the Java method the Java instance before the "normal" arguments
 <xsl:variable name="is-cached" select="hash:containsKey($label-cache,'my_key')"/>
 ```
 
+__Step 4:__ Make sure Saxon actually invokes the `put` method; it's optimizer might ignore it if it would have no affect:
 ```
 <xsl:value-of select="if(hash:put($label-cache,$labeled,$label)) then '' else hash:get($label-cache,$labeled)"/>
 ```
