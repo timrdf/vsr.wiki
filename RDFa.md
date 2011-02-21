@@ -1,0 +1,1 @@
+The go-to reference <http://www.w3.org/TR/rdfa-syntax/#rdfa-attributes>.
