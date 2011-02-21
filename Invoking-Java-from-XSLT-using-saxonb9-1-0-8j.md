@@ -14,3 +14,9 @@ __Step 2:__ Add a variable, calling the class constructor via the XML namespace:
 ```
 <xsl:variable name="label-cache" select="hash:new()"/>
 ```
+
+__Step 3:__ Pass the Java method the Java instance before the "normal" arguments (c.f. `label_cache.containsKey('my_key')`):
+
+```
+<xsl:variable name="is-cached" select="hash:containsKey($label-cache,'my_key')"/>
+```
