@@ -1,5 +1,3 @@
-(Note: This continues from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Reconstructing-a-conversion-into-an-RDFa-table).)
-
 The go-to reference <http://www.w3.org/TR/rdfa-syntax/#rdfa-attributes>.
 
 Use [rapper](http://librdf.org/raptor/) or <http://www.w3.org/2007/08/pyRdfa/> to validate and extract.
@@ -21,3 +19,7 @@ Encode RDF prefixes as XML namespaces; you can then use CURIEs in your RDFa valu
 ```
 <html xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 ```
+
+
+
+(Note: This continues from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Reconstructing-a-conversion-into-an-RDFa-table).)
