@@ -6,3 +6,9 @@ Add an XML namespace with the java path to the class you want to instantiate:
 <xsl:transform version="2.0" 
                xmlns:hash="java:java.util.HashMap"
 ```
+
+Add a variable, calling the class constructor via the XML namespace:
+
+```
+<xsl:variable name="label-cache" select="hash:new()"/>
+```
