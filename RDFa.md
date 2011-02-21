@@ -6,3 +6,10 @@ e.g., a modified version of <http://nitrd.gov/open/> (`-g` guess `-o` output tur
 ```
 rapper -g -o turtle -I http://nitrd.gov/open/ open.html.tidy.rdfa > open.html.tidy.rdfa.ttl
 ```
+
+Beginning of file:
+
+```
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+ "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+```
