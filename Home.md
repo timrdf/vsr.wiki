@@ -5,3 +5,5 @@ Ontology namespace <http://purl.org/twc/vsr/ontology>
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
 <http://infosthetics.com/archives/2011/05/sparkblocks_and_sparkbars_tweet_visualizations_as_sparklines.html>
+
+<http://taxonomy2watch.blogspot.com/2011/05/tool-to-build-faceted-navigation.html>
