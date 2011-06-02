@@ -7,3 +7,7 @@ Ontology namespace <http://purl.org/twc/vsr/ontology>
 <http://infosthetics.com/archives/2011/05/sparkblocks_and_sparkbars_tweet_visualizations_as_sparklines.html>
 
 <http://taxonomy2watch.blogspot.com/2011/05/tool-to-build-faceted-navigation.html>
+
+
+Customizing the Composition of Actions, Programs, and Web Services with User Preferences - 
+Shirin Sohrabi
