@@ -11,3 +11,5 @@ Ontology namespace <http://purl.org/twc/vsr/ontology>
 
 Customizing the Composition of Actions, Programs, and Web Services with User Preferences - 
 Shirin Sohrabi
+
+<http://panko.shidler.hawaii.edu/SSR/index.htm> via Felienne Hermans (@Felienne)
