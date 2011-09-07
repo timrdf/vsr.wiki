@@ -13,3 +13,5 @@ Customizing the Composition of Actions, Programs, and Web Services with User Pre
 Shirin Sohrabi
 
 <http://panko.shidler.hawaii.edu/SSR/index.htm> via Felienne Hermans (@Felienne)
+
+http://rhizomik.net/html/redefer/rdf2svg-form/
