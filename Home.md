@@ -15,3 +15,5 @@ Shirin Sohrabi
 <http://panko.shidler.hawaii.edu/SSR/index.htm> via Felienne Hermans (@Felienne)
 
 http://rhizomik.net/html/redefer/rdf2svg-form/
+
+http://www.snee.com/bobdc.blog/2011/10/displaying-sparql-results-on-a.html
