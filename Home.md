@@ -21,3 +21,5 @@ http://www.snee.com/bobdc.blog/2011/10/displaying-sparql-results-on-a.html
 http://www.openendedgroup.com/field
 
 http://river.styx.org/ww/2010/11/fresnel/
+
+http://recsyswiki.com/wiki/Common_Recommender_REST_API
