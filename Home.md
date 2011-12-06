@@ -19,3 +19,5 @@ http://rhizomik.net/html/redefer/rdf2svg-form/
 http://www.snee.com/bobdc.blog/2011/10/displaying-sparql-results-on-a.html
 
 http://www.openendedgroup.com/field
+
+http://river.styx.org/ww/2010/11/fresnel/
