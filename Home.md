@@ -27,3 +27,5 @@ http://recsyswiki.com/wiki/Common_Recommender_REST_API
 http://www.informatik.uni-ulm.de/ni/staff/HKestler/vennm/doc.html#explore
 
 <http://www.w3.org/mid/4F211519.1050604@eurecom.fr>
+
+<http://www.w3.org/mid/CAKaEYh+1vh6V2NG67PBjAyMgw+CcuZ=cgLmBH44TY=eKmqc1qQ@mail.gmail.com>
