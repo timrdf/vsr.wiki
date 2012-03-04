@@ -36,4 +36,6 @@ http://blog.wolframalpha.com/2012/02/08/announcing-wolframalpha-pro/
 
 * Human centric visualization: Theories, methodologies and case studies A book edited by Tony Huang (CSIRO ICT Centre, Australia), to be published by Springer: www.springer.com http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=19780%A9ownerid=14065
 
+Touches slightly on visualization design considerations for computerized provider order entry systems (CPOE) CPOE system design aspects and their qualitative effect on usability. Khajouei R, Jaspers MW. Stud Health Technol Inform. 2008;136:309-14. Review. PMID: 18487749 [PubMed - indexed for MEDLINE] 
+
 
