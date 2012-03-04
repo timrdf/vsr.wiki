@@ -31,3 +31,9 @@ http://www.informatik.uni-ulm.de/ni/staff/HKestler/vennm/doc.html#explore
 <http://www.w3.org/mid/CAKaEYh+1vh6V2NG67PBjAyMgw+CcuZ=cgLmBH44TY=eKmqc1qQ@mail.gmail.com>
 
 http://blog.wolframalpha.com/2012/02/08/announcing-wolframalpha-pro/
+
+
+
+* Human centric visualization: Theories, methodologies and case studies A book edited by Tony Huang (CSIRO ICT Centre, Australia), to be published by Springer: www.springer.com http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=19780%A9ownerid=14065
+
+
