@@ -38,4 +38,6 @@ http://blog.wolframalpha.com/2012/02/08/announcing-wolframalpha-pro/
 
 Touches slightly on visualization design considerations for computerized provider order entry systems (CPOE) CPOE system design aspects and their qualitative effect on usability. Khajouei R, Jaspers MW. Stud Health Technol Inform. 2008;136:309-14. Review. PMID: 18487749 [PubMed - indexed for MEDLINE] 
 
+<http://ceur-ws.org/Vol-782/StuhrEtAl_COLD2011.pdf> The code <https://submarine.computas.com/oracle-lod/trunk/lodwheel/> This is live <http://opendata.computas.no/lodwheel/moowheel/search?resource=http://dbpedia.org/resource/Amsterdam>
+
 
