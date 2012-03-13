@@ -42,3 +42,10 @@ Touches slightly on visualization design considerations for computerized provide
 
 Michel Dumontier HCLS vis http://www.w3.org/mid/CALcEXf4qhpVqxL6bosaUWKRKM0ZojVJSOV1Z0zJF45=UyCTWfQ@mail.gmail.com http://www.w3.org/2012/03/13-HCLS-minutes.html http://iospress.metapress.com/content/2822p340453463g1
 
+Changing the Equation on Scientific Data Visualization
+by: Peter Fox, James Hendler
+http://www.sciencemag.org/content/331/6018/705
+
+The changing face of visualisation in a world of data intensive science.
+http://eresearchau.files.wordpress.com/2011/11/peter-fox.pdf
+
