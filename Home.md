@@ -55,3 +55,15 @@ http://mathbiol-lena.googlecode.com/hg/dendroheat/dendroheat_cma.html
 Finally, in the same lime of thinking,  a TED talk by Jer Thorp (NYT) about visualization -http://www.youtube.com/watch?feature=player_embedded&v=Q9wcvFkWpsM
 
 http://www.w3.org/wiki/HCLSIG/Visualization 
+
+review paper about visualizing linked data:
+
+Semantic Web 2 (2011) 89–124 89 DOI 10.3233/SW-2011-0037
+IOS Press
+
+Approaches to visualising Linked Data: A survey
+
+Editor(s): Krzysztof Janowicz, Pennsylvania State University, USA
+Solicited review(s): Anthony Robinson, Pennsylvania State University, USA; Sarven Capadisli, National University of Ireland, Ireland
+
+Aba-Sah Dadzie a,* and Matthew Rowe b
