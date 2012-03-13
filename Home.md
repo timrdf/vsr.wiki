@@ -53,3 +53,5 @@ Example of a heatmap built from a SPARQL query (medicines VS their classes):
 http://mathbiol-lena.googlecode.com/hg/dendroheat/dendroheat_cma.html 
 
 Finally, in the same lime of thinking,  a TED talk by Jer Thorp (NYT) about visualization -http://www.youtube.com/watch?feature=player_embedded&v=Q9wcvFkWpsM
+
+http://www.w3.org/wiki/HCLSIG/Visualization 
