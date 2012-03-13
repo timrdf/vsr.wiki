@@ -40,4 +40,5 @@ Touches slightly on visualization design considerations for computerized provide
 
 <http://ceur-ws.org/Vol-782/StuhrEtAl_COLD2011.pdf> The code <https://submarine.computas.com/oracle-lod/trunk/lodwheel/> This is live <http://opendata.computas.no/lodwheel/moowheel/search?resource=http://dbpedia.org/resource/Amsterdam>
 
+Michel Dumontier HCLS vis http://www.w3.org/mid/CALcEXf4qhpVqxL6bosaUWKRKM0ZojVJSOV1Z0zJF45=UyCTWfQ@mail.gmail.com http://www.w3.org/2012/03/13-HCLS-minutes.html http://iospress.metapress.com/content/2822p340453463g1
 
