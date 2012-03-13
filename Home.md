@@ -49,3 +49,7 @@ http://www.sciencemag.org/content/331/6018/705
 The changing face of visualisation in a world of data intensive science.
 http://eresearchau.files.wordpress.com/2011/11/peter-fox.pdf
 
+Example of a heatmap built from a SPARQL query (medicines VS their classes):
+http://mathbiol-lena.googlecode.com/hg/dendroheat/dendroheat_cma.html 
+
+Finally, in the same lime of thinking,  a TED talk by Jer Thorp (NYT) about visualization -http://www.youtube.com/watch?feature=player_embedded&v=Q9wcvFkWpsM
