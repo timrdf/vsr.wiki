@@ -83,3 +83,5 @@ http://tesis-e.appspot.com/
 OLSVis (http://ols.wordvis.com/) developed by a post-doc in our group (Steven Vercruysse) for browsing complex networks.
 
 FYI: Lynda Hardman (http://homepages.cwi.nl/~lynda/ )'s group in Amsterdam focuses on Semantic interfaces (http://www.cwi.nl/research-groups/Interactive-Information-Access) - they have an interesting set of projects (http://www.cwi.nl/research-groups/projects/INS2) pertaining to 'semantic interfaces'. 
+
+http://www.guardian.co.uk/news/datablog/2012/mar/29/google-data-visualisation-competition-economy#datasets
