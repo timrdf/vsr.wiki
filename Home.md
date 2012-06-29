@@ -97,3 +97,5 @@ http://www.nature.com/nature/journal/v442/n7098/full/442001a.html
 http://eprints.soton.ac.uk/340405/
 
 A Survey of Visualization Systems for Network Security Hadi Shiravi, Ali Shiravi, and Ali A. Ghorbani, Member, IEEE  Introduction about cognition and placing the end-user at the center of the design process
+
+http://rapid-i.com/content/view/181/190/
