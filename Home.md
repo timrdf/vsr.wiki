@@ -103,3 +103,5 @@ http://rapid-i.com/content/view/181/190/
 http://wiki.iks-project.eu/index.php/VIE
 
 http://code.google.com/p/semanticscience/wiki/SIO describes some visual constructs
+
+http://opendatav.is/id/1342654761085.html rdfa to specify vis
