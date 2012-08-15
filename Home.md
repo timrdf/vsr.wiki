@@ -107,3 +107,5 @@ http://code.google.com/p/semanticscience/wiki/SIO describes some visual construc
 http://opendatav.is/id/1342654761085.html rdfa to specify vis
 
 http://www.jasondavies.com/parallel-sets/
+
+https://github.com/Graphity
