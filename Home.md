@@ -113,3 +113,8 @@ https://github.com/Graphity
 http://digital.cabinetoffice.gov.uk/2012/11/12/updating-performance-dashboard/ overlays that allow a user to inspect the the data behind the graphs.
 
 http://www.di.unito.it/~osborne/index_en.html - use of ontologies in the context of Semantic Web, Storytelling and User Modeling.
+
+http://blogs.worldbank.org/opendata/seven-things-i-learned-about-data-visualization
+* 4) Re-usable visualizations let you focus on the story
+* 7) Expose the data behind every story (licensing!) *Katy, without ever meeting him, took data that Johan has worked on and produced this great visual that quickly shows progress on the MDGs - it’s one of the best I’ve seen.*
+
