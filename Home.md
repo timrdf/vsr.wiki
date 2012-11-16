@@ -111,3 +111,5 @@ http://www.jasondavies.com/parallel-sets/
 https://github.com/Graphity
 
 http://digital.cabinetoffice.gov.uk/2012/11/12/updating-performance-dashboard/ overlays that allow a user to inspect the the data behind the graphs.
+
+http://www.di.unito.it/~osborne/index_en.html - use of ontologies in the context of Semantic Web, Storytelling and User Modeling.
