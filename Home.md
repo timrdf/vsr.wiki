@@ -125,3 +125,5 @@ http://code.google.com/p/sgvizler/
 http://answers.semanticweb.com/questions/1071/visualisation-toolkits-for-rdf
 
 http://answers.semanticweb.com/questions/11990/what-html-templating-systems-exist-for-rdf
+
+http://www.slideshare.net/biancanevo/toward-automatic-generation-of-sparql-result-set-visualizations
