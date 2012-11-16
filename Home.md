@@ -118,3 +118,5 @@ http://blogs.worldbank.org/opendata/seven-things-i-learned-about-data-visualizat
 * 4) Re-usable visualizations let you focus on the story
 * 7) Expose the data behind every story (licensing!) *Katy, without ever meeting him, took data that Johan has worked on and produced this great visual that quickly shows progress on the MDGs - it’s one of the best I’ve seen.*
 
+
+http://code.google.com/p/sgvizler/
