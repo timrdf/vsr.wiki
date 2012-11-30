@@ -131,3 +131,5 @@ http://www.slideshare.net/biancanevo/toward-automatic-generation-of-sparql-resul
 http://doi.ieeecomputersociety.org/10.1109/IV.2010.47
 
 http://www.compjournalism.com/?p=63 computational journalism course
+
+http://code.google.com/p/djubby/
