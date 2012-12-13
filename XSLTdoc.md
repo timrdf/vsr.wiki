@@ -4,6 +4,8 @@
 
 ### What we will cover
 
+How to use XSLTdoc to document your XSLT into "javadoc-like" web pages.
+
 ### Let's get to it
 
 ### What is next?
