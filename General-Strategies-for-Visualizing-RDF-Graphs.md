@@ -10,6 +10,8 @@ This page outlines the general patterns that have emerged while trying to visual
 
 #### Excluding domain forms
 
+Visualization is inherently lossy, and requires the right simplifying choices to be effective. We believe that what is **not** being shown is just as important -- if not more important -- than what **is** being shown.
+
 ##### Blacklisted {predicates, objects}
 
 If a predicate `?p` is **blacklisted**, then no triple using the predicate will be depicted.
