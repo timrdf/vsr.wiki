@@ -64,4 +64,7 @@ An important part of visualization is showing *differences*. Often, it is useful
 
 An important part of visualization is showing *differences*. When showing a graph that has many different types of resources, then it can be useful to color the resources by their type. This is related to blacklisting the class resource, since every instance will reference it using `rdf:type`.
 
+##### Relaxing a resource
+
+If a resource is referenced more than once, then a visualization designer must decided whether to use more than one visual form to depict the resource. This, again, is a tradeoff. If only one visual element is used to depict all references to the resource, then there are likely more visual connections to it and thus more visual clutter. At the other extreme, if a new visual element is used for every reference to the resource, then it will not be obvious or easy to see how else the resource relates to others.
 ### What is next
