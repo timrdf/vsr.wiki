@@ -12,6 +12,8 @@ This page outlines the general patterns that have emerged while trying to visual
 
 We distinguish between Domain forms and Visual forms. Although both are sets of semiotic symbols and *represent* the content, Domain forms are what is traditionally considered the "data" while Visual forms are expressed in terms of visual characteristics. In our case, the Domain form is expressed in RDF (e.g. an instance of sioc:Post that prov:wasAttributedTo instances of foaf:Person), while the Visual form can be expressed in a variety of ways, such as SVG (e.g. svg:Rect), GraphML (e.g. node), PNG (e.g. row,col,red,green,blue), etc.
 
+The traditional visualization "pipeline" begins with a form of selection whose results march down a relatively fixed procedure before producing a visual artifact. We propose to reframe the visualization paradigm by assuming that **everything** should be shown unless **otherwise excluded**.
+
 #### Excluding domain forms
 
 Visualization is inherently lossy, and requires the right simplifying choices to be effective. We believe that what is **not** being shown is just as important -- if not *more important* -- than what **is** being shown. So, we outline a variety of ways to declare that certain portions of the domain
