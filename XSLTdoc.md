@@ -8,4 +8,9 @@ How to use XSLTdoc to document your XSLT into "javadoc-like" web pages.
 
 ### Let's get to it
 
+http://www.pnp-software.com/XSLTdoc/index.html has good instructions:
+
+* http://www.pnp-software.com/XSLTdoc/index.html#InstallingXSLTdoc
+* http://www.pnp-software.com/XSLTdoc/index.html#RunningXSLTdoc
+
 ### What is next?
