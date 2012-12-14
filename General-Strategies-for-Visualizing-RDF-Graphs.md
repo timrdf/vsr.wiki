@@ -10,7 +10,7 @@ This page outlines the general patterns that have emerged while trying to visual
 
 #### Domain forms, Visual forms, and Visual Strategies
 
-We distinguish between Domain forms and Visual forms. Although both are sets of semiotic symbols and *represent* the content, Domain forms are what is traditionally considered the "data" while Visual forms are expressed in terms of visual characteristics. In our case, the Domain form is expressed in RDF (e.g. instances of foaf:Person who write sioc:Posts), while the Visual form can be expressed in a variety of ways, such as SVG (e.g. svg:Rect), GraphML (e.g. node), PNG (e.g. row,col,red,green,blue), etc.
+We distinguish between Domain forms and Visual forms. Although both are sets of semiotic symbols and *represent* the content, Domain forms are what is traditionally considered the "data" while Visual forms are expressed in terms of visual characteristics. In our case, the Domain form is expressed in RDF (e.g. instances of sioc:Posts that were prov:wasAttributed to instances of foaf:Person), while the Visual form can be expressed in a variety of ways, such as SVG (e.g. svg:Rect), GraphML (e.g. node), PNG (e.g. row,col,red,green,blue), etc.
 
 #### Excluding domain forms
 
