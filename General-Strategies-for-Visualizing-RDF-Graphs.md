@@ -67,4 +67,7 @@ An important part of visualization is showing *differences*. When showing a grap
 ##### Relaxing a resource
 
 If a resource is referenced more than once, then a visualization designer must decided whether to use more than one visual form to depict the resource. This, again, is a tradeoff. If only one visual element is used to depict all references to the resource, then there are likely more visual connections to it and thus more visual clutter. At the other extreme, if a new visual element is used for every reference to the resource, then it will not be obvious or easy to see how else the resource relates to others.
+
+If a user "knows much more" about a resource, then it can be safer to relax a resource. But if they do not know as much about it, and the information about the resource is in the visual, then it would be better to use the same visual element for all occurrences of the resource.
+
 ### What is next
