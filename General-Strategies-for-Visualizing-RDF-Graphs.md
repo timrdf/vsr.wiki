@@ -36,10 +36,20 @@ For example, `rdf:nil` never really needs to be seen in a visual, since it is us
 
 #### Visual mapping
 
+##### Predicates as Notes
+
+If the values of a predicate are long, then showing them all at all times can lead to clutter. If the properties and values are important, but not important enough to occupy the view at all times, placing the value in a Note could be one strategy to satisfy the tradeoff.
+
+`if ?s ?p ?o and ?p a vsr:Note then ?v ov:depicts [ :s ?s; :p ?p; :o ?o ]; a vsr:Note`
+
+##### Connection versus Containment
+
 ##### swap-directionality-predicates
 
 Visual constructs can use the directionality of an visual edge to influence the arrangement of the visual forms. By default, the direction of the visual edge should align with the directionality of the RDF triple. However, in some situations it can be helpful to reverse this directionality for a set of RDF predicates.
 
+##### Coloring by URI namespace
 
+##### Coloring by resource class
 
 ### What is next
