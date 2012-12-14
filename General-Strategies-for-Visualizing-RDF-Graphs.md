@@ -8,9 +8,13 @@ This page outlines the general patterns that have emerged while trying to visual
 
 ### Let's get to it!
 
+#### Domain forms, Visual forms, and Visual Strategies
+
+We distinguish between Domain forms and Visual forms. Although both are sets of semiotic symbols and *represent* the content, Domain forms are what is traditionally considered the "data" while Visual forms are expressed in terms of visual characteristics. In our case, the Domain form is expressed in RDF (e.g. instances of foaf:Person who write sioc:Posts). Visual forms can be expressed in a variety of ways, such as SVG, GraphML, PNG, etc.
+
 #### Excluding domain forms
 
-Visualization is inherently lossy, and requires the right simplifying choices to be effective. We believe that what is **not** being shown is just as important -- if not *more important* -- than what **is** being shown.
+Visualization is inherently lossy, and requires the right simplifying choices to be effective. We believe that what is **not** being shown is just as important -- if not *more important* -- than what **is** being shown. So, we outline a variety of ways to declare that certain portions of the domain
 
 ##### Blacklisted {predicates, objects}
 
