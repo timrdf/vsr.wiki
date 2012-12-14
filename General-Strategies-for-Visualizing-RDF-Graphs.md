@@ -32,6 +32,8 @@ If a resource `?o` is **object-blacklisted**, then no triple using the resource 
 
 `if ?s ?p ?o and ?o a vsr:Blacklisted then notexists(?v) such that ?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
 
+For example, `rdf:nil` never really needs to be seen in a visual, since it is used as a list terminator and the list elements and their ordering is the important part. So, object-blacklisting `rdf-nil` would prevent any last element from appearing. Beyond the nuances of data structures in RDF, one could imagine a resource that should never be shown. For example, if it is clear enough from other context, the school "RPI" should not appear in a visualization showing professors that teach there. Again, these kinds of justifications can be provided for each object-blacklisted resource, so that audiences know why it is part of the visual strategy.
+
 #### Visual mapping
 
 ##### swap-directionality-predicates
