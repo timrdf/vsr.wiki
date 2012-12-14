@@ -10,7 +10,7 @@ This page outlines the general patterns that have emerged while trying to visual
 
 #### Domain forms, Visual forms, and Visual Strategies
 
-We distinguish between Domain forms and Visual forms. Although both are semiotic symbols and *represent* content, *Domain forms* are what is traditionally considered the "data" while *Visual forms* are expressed in terms of visual characteristics. So, a visualization is a mapping from a Domain form to a Visual form. We call the specification of the mapping from Domain forms to Visual forms a *Visual strategy*. 
+We distinguish between Domain forms and Visual forms. Although both are semiotic symbols and *represent* content, *Domain forms* are what is traditionally considered the "data" while *Visual forms* are expressed in terms of visual characteristics. So, a visualization is a mapping from a Domain form to a Visual form. We call the specification of the mapping from Domain forms to Visual forms a *Visual strategy* and strive to ensure that visual strategies are declarative in nature.
 
 In our case, the Domain form is expressed in RDF/OWL (e.g. an instance of sioc:Post that prov:wasAttributedTo instances of foaf:Person), while the Visual form can be expressed in a variety of ways, such as GraphML (e.g. node), SVG (e.g. svg:Rect), PNG (e.g. row,col,red,green,blue), etc. If the concepts in each of these representation systems (SVG, GraphML, PNG) where modeled in OWL, we envision that Visual strategies could be simply constructed by specifying intersections of Domain forms and Visual forms. For example, to say that male persons should be rendered as blue rectangles, then the visual strategy would assert "blue svg:Rects are a subclass of male foaf:Persons".
 
