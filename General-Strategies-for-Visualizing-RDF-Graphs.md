@@ -58,6 +58,8 @@ Visual constructs can use the directionality of an visual edge to influence the 
 
 ##### Coloring by URI namespace
 
+An important part of visualization is showing *differences*. When showing a graph that has many different types of resources, then it can be useful to color the resources by their type. This is related to blacklisting the class resource, since every instance will reference it using `rdf:type`.
+
 ##### Coloring by resource class
 
 ### What is next
