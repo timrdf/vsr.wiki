@@ -26,7 +26,7 @@ If a predicate `?p` is **blacklisted**, then no triple using the predicate will 
 
 `if ?s ?p ?o and ?p a vsr:Blacklisted then notexists(?v) such that ?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
 
-For example, if we believe that our audience need not know the author of a blog post, then we can blacklist the predicate dcterms:author. While this can decrease the clutter in a visual, it may also fail to fulfill an audience's need to know a blog's author. By using a blacklist (instead of just not selecting it in some query), we have material that can used to answer why authors were not shown. Further, a visualization designer could justify why he chose to blacklist the author predicate.
+For example, if we believe that our audience need not know the author of a blog post, then we can blacklist the predicate dcterms:author. While this can decrease the clutter in a visual, it may also fail to fulfill an audience's need to know a blog's author. By using a blacklist (instead of just not selecting it in some query), we have the ability to answer why authors were not shown. Further, a visualization designer could justify why he chose to blacklist the author predicate (e.g., "the audience doesn't need to know it", "the audience can look it up quickly enough somewhere else", "it wouldn't fit within the mobile device screen and it was more important to list the title.").
 
 If a resource `?o` is **object-blacklisted**, then no triple using the resource as an object will be depicted.
 
