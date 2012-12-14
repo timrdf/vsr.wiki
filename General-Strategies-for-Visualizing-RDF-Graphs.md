@@ -42,6 +42,14 @@ If the values of a predicate are long, then showing them all at all times can le
 
 `if ?s ?p ?o and ?p a vsr:Note then ?v ov:depicts [ :s ?s; :p ?p; :o ?o ]; a vsr:Note`
 
+##### Predicates are Labels
+
+If a predicate is a label, then it should constrain itself to the visual element that depicts the resource that it is labeling.
+
+##### Predicates are in description
+
+Often it is convenient to display many literals of a subgraph into a single span of textual description. This avoids the need to show the entire subgraph. If this is done, then the properties that are used to create the textual description can be essentially blacklisted.
+
 ##### Connection versus Containment
 
 ##### swap-directionality-predicates
