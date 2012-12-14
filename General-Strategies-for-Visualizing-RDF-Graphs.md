@@ -24,13 +24,13 @@ Visualization is inherently lossy, and requires the right simplifying choices to
 
 If a predicate `?p` is **blacklisted**, then no triple using the predicate will be depicted.
 
-`if ?s ?p ?o and ?p a vsr:Blacklisted then not(?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
+`if ?s ?p ?o and ?p a vsr:Blacklisted then notexists(?v) such that ?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
 
 For example, if we believe that our audience need not know the author of a blog post, then we can blacklist the predicate dcterms:author.
 
 If a resource `?o` is **object-blacklisted**, then no triple using the resource as an object will be depicted.
 
-`if ?s ?p ?o and ?o a vsr:Blacklisted then not(?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
+`if ?s ?p ?o and ?o a vsr:Blacklisted then notexists(?v) such that ?v ov:depicts [ :s ?s; :p ?p; :o ?o ])`
 
 #### Visual mapping
 
