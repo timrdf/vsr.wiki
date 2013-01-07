@@ -13,3 +13,4 @@ For example, how would you tackle a list of 1,061,789 RDF nodes? What about them
 * Does it have a file extension? Does it end in a hash?
 * How long is the URI? How many slash steps does it have?
 * Does it contain the string "thing_"?
+* How many times does it occur in the list?
