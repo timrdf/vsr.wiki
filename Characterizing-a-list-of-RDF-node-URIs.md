@@ -8,14 +8,15 @@ How informative can we make a very large list of RDF node URIs? It's considering
 
 For example, how would you tackle a list of 1,061,789 RDF nodes? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them?
 
-* Sort them lexiographically and plot their lengths from small to large. Darken repeated URIs according to their frequency of occurrence.
-* What protocol do they use? e.g. `http`, `di`, `file`, `ftp`, 
+* Sort them lexiographically.
+* What protocol do they use? e.g. `http`, `di`, `file`, `ftp`, `tag`, `urn`
 * What domain are they in? e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
-* Does it have a file extension? Does it end in a hash?
+* Does it have a file extension? Does it end in a hash? Does it end in a slash?
 * How long is the URI? How many slash steps does it have?
 * Does it [not] contain the string "thing_", "hospital-compare", etc.?
 * How many times does it occur in the list?
 * Look at the URI as a tree, how many total occurrences of each step of how many distinct values?
+* Sort them lexiographically and plot their lengths from small to large. Darken repeated URIs according to their frequency of occurrence. Highlight the points of high length derivative. Determine clusters of lengths and notice when they break.
 
 This would be wavy if it were a steam graph because there are only one value 'provider' and few values 'owner' etc.:
 
@@ -25,3 +26,8 @@ This would be wavy if it were a steam graph because there are only one value 'pr
 <http://purl.org/twc/health/source/hub-healthdata-gov/provider/231314/address>
 <http://purl.org/twc/health/source/hub-healthdata-gov/provider/231314/owner>
 ```
+
+* Does it have an "extension[less]" pair? e.g. <http://purl.org/twc/health/void> and
+<http://purl.org/twc/health/void.ttl>
+* Does it group frag identifiers? e.g. <http://purl.org/twc/id/machine/lebot/MacBookPro6_2 <http://purl.org/twc/id/machine/lebot/MacBookPro6_2#lebot>
+* What is its HTTP response [for Accept = rdf]?
