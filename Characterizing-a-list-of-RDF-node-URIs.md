@@ -12,5 +12,5 @@ For example, how would you tackle a list of 1,061,789 RDF nodes? What about them
 * What domain are they in? e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
 * Does it have a file extension? Does it end in a hash?
 * How long is the URI? How many slash steps does it have?
-* Does it contain the string "thing_"?
+* Does it [not] contain the string "thing_", "hospital-compare", etc.?
 * How many times does it occur in the list?
