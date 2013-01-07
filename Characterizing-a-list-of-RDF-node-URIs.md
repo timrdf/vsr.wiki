@@ -5,3 +5,5 @@
 ### What we will cover
 
 How informative can we make a very large list of RDF node URIs?
+
+For example, how would you tackle a list of 1,061,789 RDF nodes? What about them would you want to know, to start to make sense of the ones you care about?
