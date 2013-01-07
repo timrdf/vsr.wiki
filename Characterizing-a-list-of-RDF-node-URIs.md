@@ -8,6 +8,7 @@ How informative can we make a very large list of RDF node URIs? Semantics "betwe
 
 For example, how would you tackle a list of 1,061,789 RDF nodes? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them?
 
+* Sort them lexiographically and plot their lengths from small to large. Darken repeated URIs according to their frequency of occurrence.
 * What protocol do they use? e.g. `http`, `di`, `file`, `ftp`, 
 * What domain are they in? e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
 * Does it have a file extension? Does it end in a hash?
