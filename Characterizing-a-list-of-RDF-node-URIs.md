@@ -14,3 +14,4 @@ For example, how would you tackle a list of 1,061,789 RDF nodes? What about them
 * How long is the URI? How many slash steps does it have?
 * Does it [not] contain the string "thing_", "hospital-compare", etc.?
 * How many times does it occur in the list?
+* Look at the URI as a tree, how many total occurrences of each step of how many distinct values?
