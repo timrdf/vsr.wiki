@@ -15,3 +15,12 @@ For example, how would you tackle a list of 1,061,789 RDF nodes? What about them
 * Does it [not] contain the string "thing_", "hospital-compare", etc.?
 * How many times does it occur in the list?
 * Look at the URI as a tree, how many total occurrences of each step of how many distinct values?
+
+This would be wavy if it were a steam graph because there are only one value 'provider' and few values 'owner' etc.:
+
+```
+<http://purl.org/twc/health/source/hub-healthdata-gov/provider/231313/owner>
+<http://purl.org/twc/health/source/hub-healthdata-gov/provider/231313/telephone>
+<http://purl.org/twc/health/source/hub-healthdata-gov/provider/231314/address>
+<http://purl.org/twc/health/source/hub-healthdata-gov/provider/231314/owner>
+```
