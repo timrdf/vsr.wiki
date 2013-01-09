@@ -34,8 +34,8 @@ This would be wavy if it were a steam graph because there are only one value 'pr
 
 
 Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) prefix [bte](http://prefix.cc/bte):
-* bte:RDFNode
-* bte:BTENode
+* bte:RDFNode rdfs:subClassOf rdfs:Resource .
+* bte:BTENode rdfs:subClassOf bte:RDFNode .
+* bte:broader rdfs:subPropertyOf skos:broader .
 
 https://github.com/timrdf/DataFAQs/tree/master/services/sadi
-
