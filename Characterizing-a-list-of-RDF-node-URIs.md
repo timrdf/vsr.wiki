@@ -38,4 +38,4 @@ Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) 
 * bte:BTENode rdfs:subClassOf bte:RDFNode .
 * bte:broader rdfs:subPropertyOf skos:broader .
 
-https://github.com/timrdf/DataFAQs/tree/master/services/sadi
+[[https://github.com/timrdf/DataFAQs/tree/master/services/sadi]]/??/between-the-edges
