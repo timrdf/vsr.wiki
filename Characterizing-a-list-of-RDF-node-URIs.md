@@ -37,5 +37,10 @@ Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) 
 * bte:RDFNode rdfs:subClassOf rdfs:Resource .
 * bte:BTENode rdfs:subClassOf bte:RDFNode .
 * bte:broader rdfs:subPropertyOf skos:broader .
+* btw:HashURI contains a `#` character.
+    * bte:HashEndURI rdfs:subPropertyOf bte:HashURI .(have `#` at end)
+* bte:SlashURI owl:disjointWith btw:HashURI .
+    * bte:SlashEndURI rdfs:subPropertyOf bte:SlashURI . (have slash at the end)
+
 
 [[https://github.com/timrdf/DataFAQs/tree/master/services/sadi]]/??/between-the-edges
