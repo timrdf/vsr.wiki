@@ -41,6 +41,10 @@ Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) 
     * bte:HashEndURI rdfs:subPropertyOf bte:HashURI .(have `#` at end)
 * bte:SlashURI owl:disjointWith btw:HashURI .
     * bte:SlashEndURI rdfs:subPropertyOf bte:SlashURI . (have slash at the end)
+* bte:Domain rdfs:subClassOf btw:RDFNode .
+    * bte:DotGov rdfs:subClassOf bte:Domain .
+    * bte:Purl
+* bte:HTTPURI, bte:MailToURI, bte:TagURI, bte:URN, bte:DiURI
 
 
 [[https://github.com/timrdf/DataFAQs/tree/master/services/sadi]]/??/between-the-edges
