@@ -41,9 +41,9 @@ Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) 
 * bte:BTENode rdfs:subClassOf bte:RDFNode .
 * bte:broader rdfs:subPropertyOf skos:broader .
 * btw:HashURI contains a `#` character.
-    * bte:HashEndURI rdfs:subPropertyOf bte:HashURI .(have `#` at end)
+    * bte:HashEndURI rdfs:subClassOf bte:HashURI .(have `#` at end)
 * bte:SlashURI owl:disjointWith btw:HashURI .
-    * bte:SlashEndURI rdfs:subPropertyOf bte:SlashURI . (have slash at the end)
+    * bte:SlashEndURI rdfs:subClassOf bte:SlashURI . (have slash at the end)
 * bte:Domain rdfs:subClassOf btw:RDFNode .
     * bte:DotGov rdfs:subClassOf bte:Domain .
     * bte:Purl
