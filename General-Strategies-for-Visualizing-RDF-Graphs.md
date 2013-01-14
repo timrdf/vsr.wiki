@@ -71,3 +71,5 @@ If a resource is referenced more than once, then a visualization designer must d
 If a user "knows much more" about a resource, then it can be safer to relax a resource. But if they do not know as much about it, and the information about the resource is in the visual, then it would be better to use the same visual element for all occurrences of the resource.
 
 ### What is next
+
+* https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs
