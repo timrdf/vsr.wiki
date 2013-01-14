@@ -6,7 +6,7 @@
 
 How informative can we make a very large list of RDF node URIs (really, rdfs:Resources and owl:Things)? It's considering what we can do WITHOUT any edges between the nodes, having instead only the hierarchically-named nodes. Semantics "between the edges".
 
-For example, how would you tackle a list of 1,061,789 RDF nodes? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them?
+For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz)? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them?
 
 * Sort them lexiographically.
 * What protocol do they use? e.g. `http`, `di`, `file`, `ftp`, `tag`, `urn`
@@ -32,7 +32,7 @@ This would be wavy if it were a steam graph because there are only one value 'pr
 * Does it group frag identifiers? e.g. <http://purl.org/twc/id/machine/lebot/MacBookPro6_2 <http://purl.org/twc/id/machine/lebot/MacBookPro6_2#lebot>
 * What is its HTTP response [for Accept = rdf]?
 
-[Example set of 1 million RDF URI nodes](http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz)
+
 
 Between The Edges RDF vocabulary (http://purl.org/twc/vocab/between-the-edges/) prefix [bte](http://prefix.cc/bte):
 * bte:RDFNode rdfs:subClassOf rdfs:Resource .
