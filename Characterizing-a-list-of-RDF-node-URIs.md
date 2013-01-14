@@ -9,13 +9,22 @@ How informative can we make a very large list of RDF node URIs (really, rdfs:Res
 For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz)? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them? [This](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) implements a [FAqT Service](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service) to determine some of the characteristics below:
 
 * Sort them lexiographically.
+
+#### Context free characteristics 
+
 * [What protocol do they use](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L75)?
     * e.g. `http`, `di`, `file`, `ftp`, `tag`, `urn`
 * [What domain are they in](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L80)?
     * e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
 * Does it have a [file extension](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L100)? Does it [end in a hash](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L127)? Does it [end in a slash](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L125)?
 * [How long is the URI](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L71)? How [many slash steps](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L210) does it have?
+
+#### Contextual characteristics
+
 * Does it [not] contain the string "thing_", "hospital-compare", etc.?
+
+#### Relative characteristics 
+
 * How many times does it occur in the list?
 * Look at the URI as a tree, how many total occurrences of each step of how many distinct values?
 * Sort them lexiographically and plot their lengths from small to large. Darken repeated URIs according to their frequency of occurrence. Highlight the points of high length derivative. Determine clusters of lengths and notice when they break.
@@ -34,7 +43,7 @@ This would be wavy if it were a steam graph because there are only one value 'pr
 * Does it group frag identifiers? e.g. <http://purl.org/twc/id/machine/lebot/MacBookPro6_2 <http://purl.org/twc/id/machine/lebot/MacBookPro6_2#lebot>
 * What is its HTTP response [for Accept = rdf]?
 
-
+### BTE vocabulary
 
 Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): http://purl.org/twc/vocab/between-the-edges/ ([OWL](https://github.com/timrdf/DataFAQs/blob/master/ontology/between-the-edges.owl)):
 
