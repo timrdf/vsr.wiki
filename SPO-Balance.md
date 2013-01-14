@@ -3,6 +3,7 @@ hi
 ### What is next
 
 * [[General Strategies for Visualizing RDF Graphs]]
+* [Naming sparql service description's sd:NamedGraph](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description's-sd:NamedGraph)
 
 ### What we will cover
 
