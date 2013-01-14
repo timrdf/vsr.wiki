@@ -36,7 +36,8 @@ This would be wavy if it were a steam graph because there are only one value 'pr
 
 
 
-Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): [http://purl.org/twc/vocab/between-the-edges/] ([OWL](https://github.com/timrdf/DataFAQs/blob/master/ontology/between-the-edges.owl):
+Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): http://purl.org/twc/vocab/between-the-edges/ ([OWL](https://github.com/timrdf/DataFAQs/blob/master/ontology/between-the-edges.owl)):
+
 * bte:RDFNode rdfs:subClassOf rdfs:Resource .
 * bte:BTENode rdfs:subClassOf bte:RDFNode .
 * bte:broader rdfs:subPropertyOf skos:broader .
