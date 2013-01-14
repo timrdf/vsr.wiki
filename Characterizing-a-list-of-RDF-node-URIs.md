@@ -29,7 +29,7 @@ For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthd
 * Look at the URI as a tree, how many total occurrences of each step of how many distinct values?
 * Sort them lexiographically and plot their lengths from small to large. Darken repeated URIs according to their frequency of occurrence. Highlight the points of high length derivative. Determine clusters of lengths and notice when they break.
 
-This would be wavy if it were a steam graph because there is only one value 'provider' and more than one values 'owner' etc.:
+This would be wavy if it were a steam graph because there is only one value 'provider' and more than one value a couple steps below it (e.g. {231313, 231314} and {'owner', 'telephone'}):
 
 ```
 <http://purl.org/twc/health/source/hub-healthdata-gov/provider/231313/owner>
