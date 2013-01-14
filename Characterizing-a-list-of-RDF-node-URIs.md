@@ -9,8 +9,10 @@ How informative can we make a very large list of RDF node URIs (really, rdfs:Res
 For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz)? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them?
 
 * Sort them lexiographically.
-* [What protocol do they use](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L75)? e.g. `http`, `di`, `file`, `ftp`, `tag`, `urn`
-* [What domain are they in](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L80)? e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
+* [What protocol do they use](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L75)?
+    * e.g. `http`, `di`, `file`, `ftp`, `tag`, `urn`
+* [What domain are they in](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L80)?
+    * e.g. `http://aspe.hhs.gov`, `http://blast.ncbi.nlm.nih.gov`, `change.CSV2RDF4LOD_BASE_URI.in-source-me.sh.localhost`, `http://code.google.com`, `http://dbpedia.org`, `http://logd.tw.rpi.edu`, `http://purl.bioontology.org`
 * Does it have a file extension? Does it end in a hash? Does it end in a slash?
 * [How long is the URI](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py#L71)? How many slash steps does it have?
 * Does it [not] contain the string "thing_", "hospital-compare", etc.?
