@@ -27,4 +27,33 @@ hi
 <http://xmlns.com/foaf/0.1/workplaceHomepage> void:inDataset <graph> .
 ```
 
+
+or, more simply:
+
+```
+@prefix sio: <http://semanticscience.org/resource/> .
+
+# We analyzed a graph with name http://xmlns.com/foaf/0.1 that was
+# provided by a SPARQL endpoint healthdata.tw.rpi.edu/sparql
+
+<http://healthdata.tw.rpi.edu/sparql?query=PREFIX+sd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E+CONSTRUCT+%7B+%3Fendpoints_named_graph+%3Fp+%3Fo+%7D+WHERE+%7B+GRAPH+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%3E+%7B+%5B%5D+sd%3Aurl+%3Chttp%3A%2F%2Fhealthdata.tw.rpi.edu%2Fsparql%3E%3B+sd%3AdefaultDatasetDescription+%5B+sd%3AnamedGraph+%3Fendpoints_named_graph+%5D+.+%3Fendpoints_named_graph+sd%3Aname+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%3E%3B+%3Fp+%3Fo+.+%7D+%7D>
+   a sd:NamedGraph;
+   sd:name <http://xmlns.com/foaf/0.1>;
+   prov:hadLocation <http://healthdata.tw.rpi.edu/sparql>;
+.
+
+# We derived a few datasets during our analysis.
+
+<spo_balance_for_foaf_graph>
+   a void:Dataset, vsr:SPOBalanceSet;
+   void:subset <subjects>, <predicates>, <objects>;
+   prov:wasDerivedFrom <http://healthdata.tw.rpi.edu/sparql?query=PREFIX+sd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E+CONSTRUCT+%7B+%3Fendpoints_named_graph+%3Fp+%3Fo+%7D+WHERE+%7B+GRAPH+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%3E+%7B+%5B%5D+sd%3Aurl+%3Chttp%3A%2F%2Fhealthdata.tw.rpi.edu%2Fsparql%3E%3B+sd%3AdefaultDatasetDescription+%5B+sd%3AnamedGraph+%3Fendpoints_named_graph+%5D+.+%3Fendpoints_named_graph+sd%3Aname+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%3E%3B+%3Fp+%3Fo+.+%7D+%7D>;
+.
+<resources>
+   a void:Dataset, vsr:ResourceSet;
+   sio:count 99;
+   sio:has-member <http://xmlns.com/foaf/0.1/workplaceHomepage>;
+.
+```
+
 ### What is next
