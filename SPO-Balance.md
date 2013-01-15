@@ -52,7 +52,13 @@ or, more simply:
 <resources>
    a void:Dataset, vsr:ResourceSet;
    sio:count 99;
-   sio:has-member <http://xmlns.com/foaf/0.1/workplaceHomepage>;
+   sio:has-member <http://xmlns.com/foaf/0.1/workplaceHomepage>,
+                  <http://xmlns.com/foaf/0.1/maker>,
+                  <http://purl.org/dc/elements/1.1/description>,
+                  <http://www.w3.org/2002/07/owl#Class>,
+                  <http://xmlns.com/foaf/0.1/page>,
+                  <http://xmlns.com/foaf/0.1/birthday>,
+                  ... 93 more ...
 .
 ```
 
