@@ -133,3 +133,5 @@ http://doi.ieeecomputersociety.org/10.1109/IV.2010.47
 http://www.compjournalism.com/?p=63 computational journalism course
 
 http://code.google.com/p/djubby/
+
+http://www.w3.org/mid/50F9423E.7040308@gmail.com
