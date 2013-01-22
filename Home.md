@@ -135,3 +135,5 @@ http://www.compjournalism.com/?p=63 computational journalism course
 http://code.google.com/p/djubby/
 
 http://www.w3.org/mid/50F9423E.7040308@gmail.com
+
+http://krauthammerlab.med.yale.edu/~jpm78/tw/rdfviewer/?url=http%3A%2F%2Ftw.rpi.edu%2Fweb%2Fperson%2FJimHendler
