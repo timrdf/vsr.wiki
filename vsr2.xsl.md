@@ -90,7 +90,7 @@ These implement a variety of visual strategies. They all depend on the previous 
 ```
 
 
-#### Mating in x2 to 2y
+#### Mating x2 to 2y
 
 vsr2grf.sh constructs the root xsl based on the requested visual strategy (x2) and the target graphical system (2y). For example, the following is created when `vsr2grf.sh rdf graffle` is used:
 
