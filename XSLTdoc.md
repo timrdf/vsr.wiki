@@ -14,3 +14,5 @@ http://www.pnp-software.com/XSLTdoc/index.html has good instructions:
 * http://www.pnp-software.com/XSLTdoc/index.html#RunningXSLTdoc
 
 ### What is next?
+
+* The XSL files that implement [[vsr2.xsl]] use XSLTDoc.
