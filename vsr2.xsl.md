@@ -49,7 +49,6 @@ vsr/src/xsl/ns/wgs-ns.xsl
 Some utilities that the "to" and "from" scripts use.
 
 ```
-/vsr/src/xsl/util
 /vsr/src/xsl/util/atoid.xsl
 /vsr/src/xsl/util/bestQNameLabelFor.xsl
 /vsr/src/xsl/util/nameFactory.xsl
