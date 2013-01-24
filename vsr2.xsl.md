@@ -13,4 +13,16 @@
 usage: vsr2grf.sh {pml, owl, rdf, rdf-literal, path/to/some.vsr} {graffle, graphml} [-w] [-od path/to/dir] some.rdf+
 ```
 
+#### Namespaces
+
+```
+vsr/src/xsl/ns/dc-ns.xsl
+vsr/src/xsl/ns/ov-ns.xsl
+vsr/src/xsl/ns/owl-ns.xsl
+vsr/src/xsl/ns/pml-ns.xsl
+vsr/src/xsl/ns/prov-ns.xsl
+vsr/src/xsl/ns/rl-ns.xsl
+vsr/src/xsl/ns/wgs-ns.xsl
+```
+
 ### What is next
