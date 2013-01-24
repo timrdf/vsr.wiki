@@ -30,6 +30,10 @@ bash-3.2$ head foaf.rdf.graffle
          <string>com.omnigroup.OmniGrafflePro</string>
 ```
 
+#### Implementation
+
+[[XSLTDoc]] is at `vsr/doc/xsltdoc/index.html`
+
 #### Namespaces
 
 These files just contain variables for all terms in a variety of vocabularies.
