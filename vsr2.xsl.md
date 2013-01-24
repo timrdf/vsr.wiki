@@ -4,7 +4,8 @@
 
 ### What we will cover
 
-How to use vsr2grf.sh to convert RDF to OmniGraffle files. How to create a new Visual Strategy for particular RDF vocabularies.
+* How to use vsr2grf.sh to convert RDF to OmniGraffle files.
+* How to create a new Visual Strategy for particular RDF vocabularies.
 
 ### Let's get to it
 
