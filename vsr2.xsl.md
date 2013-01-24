@@ -89,4 +89,17 @@ These implement a variety of visual strategies. They all depend on the previous 
 /vsr/src/xsl/to/2graphml.xsl 
 ```
 
+
+#### Mating in x2 to 2y
+
+vsr2grf.sh constructs the root xsl based on the requested visual strategy (x2) and the target graphical system (2y). For example, the following is created when `vsr2grf.sh rdf graffle` is used:
+
+```
+<xsl:transform version="2.0"
+   xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+   <xsl:include href="/Users/me/vsr/src/xsl/from/rdf-abbrev.xsl"/>
+   <xsl:include href="/Users/me/vsr/src/xsl/to/2graffle5.xsl"/>
+</xsl:transform>
+```
+
 ### What is next
