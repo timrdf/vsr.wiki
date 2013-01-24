@@ -60,4 +60,26 @@ or, more simply:
 .
 ```
 
+log.rtf contains implementation details.
+
+```
+src/spo-balance.sh --help
+
+RepositorySummarizer version: 2013-Jan-14
+usage: RepositorySummarizer { -(sysin) [reportURI | .] |
+                              -r(emote) serverURL repositoryID <reportURI | .> [context-to-summarize ...] |
+                              -d(irectory) path/to/sesame-native-dir/ [context-to-summarize ...] |
+                              -f(ile) path/to/a.rdf <reportURI | .> }
+where:
+   -(sysin):     Summarize the RDF on standard in; print summary report to standard out.
+                 If reportURI or . are provided, print TRiG instead of RDF/XML.
+   -r(remote):   Summarize listed specimenContexts in repositoryID at serverURL. 
+                 If no specimenContexts listed, summarize all contexts in repository.
+   -d(irectory): Summarize listed specimenContexts in sesame native directory. 
+                 If no specimenContexts listed, summarize all contexts in directory.
+   -f(ile):      Summarize the RDF in file; print summary report to standard out.
+
+( version: 2013-Jan-14 )
+```
+
 ### What is next
