@@ -5,7 +5,7 @@
 ### What we will cover
 
 * How to use vsr2grf.sh to convert RDF to OmniGraffle files.
-* How to create a new Visual Strategy for particular RDF vocabularies, so that it can be rendered as OmniGraffle, SVG, or GraphML.
+* How to create a new Visual Strategy for particular RDF vocabularies, so that your RDF data can be rendered as OmniGraffle, SVG, or GraphML.
 
 ### Let's get to it
 
