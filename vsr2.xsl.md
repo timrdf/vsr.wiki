@@ -32,7 +32,7 @@ bash-3.2$ head foaf.rdf.graffle
 
 #### Implementation
 
-[[XSLTDoc]] is at `vsr/doc/xsltdoc/index.html`
+[[XSLTDoc]] of this code is at `vsr/doc/xsltdoc/index.html`
 
 #### Namespaces
 
