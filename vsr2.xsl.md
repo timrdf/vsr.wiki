@@ -103,4 +103,8 @@ vsr2grf.sh constructs the root xsl based on the requested visual strategy (x2) a
 
 (`demo2graffle5.xsl` shows the first prototype of this pattern, using direct calls to the node creation templates without walking the host input format.)
 
+The following diagram shows the execution flow from 2y.xsl's match on `/`, which defers to x2.xsl's via match `mode="visual-element"`, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
+
+<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
+
 ### What is next
