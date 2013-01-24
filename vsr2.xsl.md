@@ -62,11 +62,17 @@ Some utilities that the "to" and "from" scripts use.
 
 #### Existing Visual Strategies
 
-These implement a variety of visual strategies, ordered by the most fundamental to the least.
+
+The following two implement a verbatim visual strategy and a relatively naive abbreviated visual strategy, respectively.
 
 ```
 /vsr/src/xsl/from/rdf2.xsl
 /vsr/src/xsl/from/rdf-abbrev.xsl
+```
+
+These implement a variety of visual strategies. They all depend on the previous two.
+
+```
 /vsr/src/xsl/from/owl2.xsl
 /vsr/src/xsl/from/pml.vsr.xsl
 /vsr/src/xsl/from/prov.vsr.xsl
