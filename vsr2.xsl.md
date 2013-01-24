@@ -101,4 +101,6 @@ vsr2grf.sh constructs the root xsl based on the requested visual strategy (x2) a
 </xsl:transform>
 ```
 
+(`demo2graffle5.xsl` shows the first prototype of this pattern, using direct calls to the node creation templates without walking the host input format.)
+
 ### What is next
