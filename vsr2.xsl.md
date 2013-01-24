@@ -15,6 +15,22 @@
 usage: vsr2grf.sh {pml, owl, rdf, rdf-literal, path/to/some.vsr} {graffle, graphml} [-w] [-od path/to/dir] some.rdf+
 ```
 
+```
+bash-3.2$ curl -sLO http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf
+
+bash-3.2$ vsr2grf.sh rdf graffle -w foaf.rdf 
+Transforming foaf.rdf to ./foaf.rdf.graffle
+
+bash-3.2$ head foaf.rdf.graffle 
+<plist version="1.0">
+   <dict>
+      <key>ActiveLayerIndex</key>
+      <integer>0</integer>
+      <key>ApplicationVersion</key>
+      <array>
+         <string>com.omnigroup.OmniGrafflePro</string>
+```
+
 #### Namespaces
 
 ```
