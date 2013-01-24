@@ -78,4 +78,11 @@ These implement a variety of visual strategies. They all depend on the previous 
 /vsr/src/xsl/from/prov.vsr.xsl
 ```
 
+#### Target graphical systems
+
+```
+/vsr/src/xsl/to/2graffle5.xsl (depends on /vsr/src/xsl/to/graffle.xsl)
+/vsr/src/xsl/to/2graphml.xsl 
+```
+
 ### What is next
