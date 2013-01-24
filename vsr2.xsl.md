@@ -1,5 +1,6 @@
 ### What is first
 
+* The XSL files that implement vsr2.xsl are documented using [[XSLTdoc]].
 
 ### What we will cover
 
