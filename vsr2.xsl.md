@@ -32,6 +32,8 @@ bash-3.2$ head foaf.rdf.graffle
 
 #### Namespaces
 
+These files just contain variables for all terms in a variety of vocabularies.
+
 ```
 vsr/src/xsl/ns/dc-ns.xsl
 vsr/src/xsl/ns/ov-ns.xsl
@@ -44,6 +46,8 @@ vsr/src/xsl/ns/wgs-ns.xsl
 
 #### Utilities 
 
+Some utilities that the "to" and "from" scripts use.
+
 ```
 /vsr/src/xsl/util
 /vsr/src/xsl/util/atoid.xsl
@@ -55,6 +59,18 @@ vsr/src/xsl/ns/wgs-ns.xsl
 /vsr/src/xsl/util/string-variables.xsl
 /vsr/src/xsl/util/uri.xsl
 /vsr/src/xsl/util/xsd-datatype-abbreviations.xsl
+```
+
+#### Existing Visual Strategies
+
+These implement a variety of visual strategies, ordered by the most fundamental to the least.
+
+```
+/vsr/src/xsl/from/rdf2.xsl
+/vsr/src/xsl/from/rdf-abbrev.xsl
+/vsr/src/xsl/from/owl2.xsl
+/vsr/src/xsl/from/pml.vsr.xsl
+/vsr/src/xsl/from/prov.vsr.xsl
 ```
 
 ### What is next
