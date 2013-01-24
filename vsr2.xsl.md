@@ -25,4 +25,19 @@ vsr/src/xsl/ns/rl-ns.xsl
 vsr/src/xsl/ns/wgs-ns.xsl
 ```
 
+#### Utilities 
+
+```
+/vsr/src/xsl/util
+/vsr/src/xsl/util/atoid.xsl
+/vsr/src/xsl/util/bestQNameLabelFor.xsl
+/vsr/src/xsl/util/nameFactory.xsl
+/vsr/src/xsl/util/ns-precedence.xsl
+/vsr/src/xsl/util/rtf-function.xsl
+/vsr/src/xsl/util/string-if-true.xsl
+/vsr/src/xsl/util/string-variables.xsl
+/vsr/src/xsl/util/uri.xsl
+/vsr/src/xsl/util/xsd-datatype-abbreviations.xsl
+```
+
 ### What is next
