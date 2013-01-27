@@ -72,5 +72,6 @@ If a user "knows much more" about a resource, then it can be safer to relax a re
 
 ### What is next
 
+* [[vsr2.xsl]] implements this
 * [[SPO Balance]]
 * https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs
