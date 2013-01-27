@@ -69,6 +69,10 @@ vsr/src/xsl/ns/wgs-ns.xsl
 <xsl:variable name="dcterms:identifier"     select="concat($dcterms,'identifier')"/>
 <xsl:variable name="dcterms:description"    select="concat($dcterms,'description')"/>
 
+<xsl:variable name="dcterms:ALL" select="(
+   $dcterms:rightsHolder, $dcterms:isReferencedBy, $dcterms:identifier, $dcterms:description
+)"/>
+
 </xsl:transform>
 ```
 
