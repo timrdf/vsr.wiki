@@ -63,6 +63,9 @@ vsr/src/xsl/ns/wgs-ns.xsl
    <xd:svnId></xd:svnId>
 </xd:doc>
 
+<!-- The namespace itself -->
+<xsl:variable name="dcterms" select="'http://purl.org/dc/terms/'"/>
+
 <!-- Terms within the namespace -->
 <xsl:variable name="dcterms:rightsHolder"   select="concat($dcterms,'rightsHolder')"/>
 <xsl:variable name="dcterms:isReferencedBy" select="concat($dcterms,'isReferencedBy')"/>
