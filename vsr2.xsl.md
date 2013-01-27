@@ -142,4 +142,6 @@ The following diagram shows the execution flow from 2y.xsl's match on `/`, which
 
 `d2v.xsl` aka domain to visual?
 
+<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
+
 ### What is next
