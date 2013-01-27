@@ -76,7 +76,7 @@ Relaxes all resources (see above) whose URIs are in the given namespace.
 
 ##### Contextually relaxing a namespace
 
-Relax a resource when it is within a given namespace and appears as the object of a given predicate.
+Relax a resource when it is within a given namespace and appears as the object of a given predicate. (e.g. namespaces-to-relax-in-ranges)
 
 ### What is next
 
