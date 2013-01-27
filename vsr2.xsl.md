@@ -1,6 +1,7 @@
 ### What is first
 
 * The XSL files that implement vsr2.xsl are documented using [[XSLTdoc]].
+* This is an implementation of [[General Strategies for Visualizing RDF Graphs]].
 
 ### What we will cover
 
