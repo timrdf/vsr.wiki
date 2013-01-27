@@ -74,6 +74,10 @@ If a user "knows much more" about a resource, then it can be safer to relax a re
 
 Relaxes all resources (see above) whose URIs are in the given namespace.
 
+##### Contextually relaxing a namespace
+
+Relax a resource when it is within a given namespace and appears as the object of a given predicate.
+
 ### What is next
 
 * [[vsr2.xsl]] implements this
