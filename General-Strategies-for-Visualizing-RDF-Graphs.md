@@ -20,7 +20,7 @@ The most common visualization "pipeline" begins with a selection whose results m
 
 Visualization is inherently lossy, and requires the right simplifying choices to be effective. We believe that what is **not** being shown is just as important -- if not *more important* -- than what **is** being shown. So, we outline a variety of ways to declare that certain portions of the domain are not of interest for the goals of the current Visual strategy.
 
-##### Blacklisted {predicates, objects}
+##### Blacklisted {subjects, predicates, objects}[namespaces] and classes
 
 If a predicate `?p` is **blacklisted**, then no triple using the predicate will be depicted.
 
