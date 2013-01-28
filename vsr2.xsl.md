@@ -142,7 +142,7 @@ The following diagram shows the execution flow from 2y.xsl's match on `/`, which
 
 `d2v.xsl` aka domain to visual?
 
-The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is "action") .
+The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an attribute-value of the visual form) .
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
 
