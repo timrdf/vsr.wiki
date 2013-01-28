@@ -50,6 +50,10 @@ If a predicate is a label, then it should constrain itself to the visual element
 
 Often it is convenient to display many literals of a subgraph into a single span of textual description. This avoids the need to show the entire subgraph. If this is done, then the properties that are used to create the textual description can be essentially blacklisted.
 
+##### Anonymous instance classes
+
+If an resource is an instance of an Anonymous instance class, then its serialized URI need not be displayed in V(resource). Instead, serializing the instances type can be used. This can be useful when the class is of secondary importance that instead relates two or more primary classes. It is also useful when the URIs of the instances are very long (e.g. those created using the [named graph convention](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Named-graphs-that-know-where-they-came-from)).
+
 ##### Connection versus Containment
 
 ##### swap-directionality-predicates
