@@ -25,3 +25,5 @@ Applying [grddl/graffle.xsl](https://raw.github.com/timrdf/vsr/master/src/xsl/gr
    <http://open.vocab.org/terms/visualContext> <http://logd.tw.rpi.edu/source/lebot-rpi-edu/dataset/visualizations/version/2013-Jan-24_13-47_1359053256264_ms>;
 .
 ```
+
+If each visualization generator captured the provenance of the visual that it made (we have this!), then we have a catalog of everything that is out there. With the catalog, we can grab each visual artifact, GRDDL them, and see that it does (or does not) depict the topic that we are looking for. We can now answer things like "Give me all visualizations that show Dan Brickley" with little more than a linked data crawler.
