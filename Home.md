@@ -141,3 +141,5 @@ http://krauthammerlab.med.yale.edu/~jpm78/tw/rdfviewer/?url=http%3A%2F%2Ftw.rpi.
 http://liris.cnrs.fr/~pchampin/wsgi/t4r/ and http://liris.cnrs.fr/~pchampin//t4r/doc/
 
 http://www.perceptualedge.com/blog/?p=1492
+
+http://neilernst.net/2006/10/24/when-the-visual-information-seeking-mantra-fails/
