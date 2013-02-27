@@ -22,7 +22,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
         * `git commit -m 'tbl foaf access.ttl'; git push`
     * pull repo as ieeevis
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) according to the dcat access metadata.
-        * `ieeevis@ieeevis:~/prizms/ieeevis/data/source$ cr-retrieve.sh -w --skip-if-exists`
+        * `ieeevis@ieeevis:~/prizms/ieeevis/data/source$ git pull; cr-retrieve.sh -w --skip-if-exists`
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `VSR_PROVENANCE` in to the transform.
