@@ -15,7 +15,7 @@
     * pull repo as ieeevis
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh)
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
-    * If in a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
+    * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `CSV2RDF4LOD_CONVERT_PROVENANCE_GRAPHICS` into transform.
     * add finish() to dump to stderr instead of sesame repo
     * if logging enabled, turn off printlns in explain functions.
