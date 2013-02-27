@@ -16,7 +16,7 @@
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) according to the dcat access metadata.
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
-    * Feed `CSV2RDF4LOD_CONVERT_PROVENANCE_GRAPHICS` in to the transform.
+    * Feed `VSR_PROVENANCE` in to the transform.
     * If logging is enabled, disable xsl:messages in the explain.xsl functions.
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
 * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
