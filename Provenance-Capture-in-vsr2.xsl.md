@@ -1,7 +1,7 @@
 ### What is first
 
-* The provenance uses the organizing principles from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) provides csv2rdf4lod-automation, SPARQL endpoint, and metadata
+* The provenance uses the organizing principles from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [[vsr2.xsl]] implements the provenance capture.
 
 ### What we will cover
