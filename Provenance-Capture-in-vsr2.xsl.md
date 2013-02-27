@@ -17,9 +17,9 @@
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `CSV2RDF4LOD_CONVERT_PROVENANCE_GRAPHICS` in to the transform.
-    * add finish() to dump Sesame repository to stderr (instead of to sesame server)
-    * if logging enabled, turn off printlns in explain functions.
-* aggregate-rdf into SPARQL endpoint.
+    * If logging is enabled, disable xsl:messages in the explain.xsl functions.
+    * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
+* [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
 * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
 
 ### What is next
