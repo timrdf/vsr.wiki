@@ -12,7 +12,7 @@
 * Install [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) on a fresh VM, backed by the [ieeevis](https://github.com/timrdf/ieeevis) github repo.
 * Set up the SDV organization
 * Grab some RDF with [pcurl](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh)
-* Invoke vsr2grf.sh
+* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
     * if in a csv2rdf4lod-automation directory, feed the base URI in to the transform
     * if CSV env var logging is on, feed in log enable
     * add finish() to dump to stderr instead of sesame repo
