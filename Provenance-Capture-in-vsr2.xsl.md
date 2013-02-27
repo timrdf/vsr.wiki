@@ -10,7 +10,7 @@
 ### Let's get to it!
 
 * Install [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) on a fresh VM, backed by the [ieeevis](https://github.com/timrdf/ieeevis) github repo.
-* Retrieve [some RDF](http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf), situated within the "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)"
+* Retrieve [some RDF](http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf), situating it within an "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)"
     * [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh) (and commit the dcat) ([TODO](https://github.com/timrdf/csv2rdf4lod-automation/issues/319): extend this to determine the source-id automatically)
     * pull repo as ieeevis
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh)
