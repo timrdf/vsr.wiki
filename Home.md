@@ -145,3 +145,5 @@ http://www.perceptualedge.com/blog/?p=1492
 http://neilernst.net/2006/10/24/when-the-visual-information-seeking-mantra-fails/
 
 http://bost.ocks.org/mike/make/
+
+http://www.kitware.com/InfovisWiki/index.php/Titan_Overview
