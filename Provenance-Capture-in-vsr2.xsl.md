@@ -9,6 +9,7 @@
 
 ### Let's get to it!
 
+* Install [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) on a fresh VM.
 * Set up the SDV organization
 * Grab some RDF
 * Invoke vsr2grf.sh
