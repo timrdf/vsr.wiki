@@ -21,7 +21,8 @@
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
 * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
 * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
+* SPARQL query for all vsr:Graphic in http://aquarius.tw.rpi.edu/projects/ieeevis/sparql and download the files.
+* [GRDDL](Recovering Data from View) the files to produce new RDF graphs.
+    * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
 
 ### What is next
-
-* [[Recovering Data from View]]
