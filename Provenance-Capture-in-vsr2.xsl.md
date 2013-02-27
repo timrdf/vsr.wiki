@@ -19,7 +19,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh) (and commit the dcat) ([TODO](https://github.com/timrdf/csv2rdf4lod-automation/issues/319): extend this to determine the source-id automatically)
     * pull repo as ieeevis
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) according to the dcat access metadata.
-* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
+* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh) for {rdf, custom} visual strategy x {graffle, svg, graphml} target formats
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `VSR_PROVENANCE` in to the transform.
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
