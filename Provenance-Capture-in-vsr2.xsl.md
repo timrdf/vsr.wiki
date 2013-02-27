@@ -29,6 +29,6 @@
         * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
         * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graphml.xsl)
     * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
-    * SPARQL query for all depicted resources, and dereference them all. Publish as new dataset.
+    * SPARQL query for all depicted resources, and dereference them all. Publish as new dataset, which is a superset of the visualization derived datasubset.
 
 ### What is next
