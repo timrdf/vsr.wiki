@@ -8,5 +8,14 @@
 
 ### Let's get to it!
 
+* Set up the SDV organization
+* Grab some RDF
+* Invoke vsr2grf.sh
+    * if in a csv2rdf4lod-automation directory, feed the base URI in to the transform
+    * if CSV env var logging is on, feed in log enable
+    * add finish() to dump to stderr instead of sesame repo
+    * if logging enabled, turn off printlns in explain functions.
+* aggregate-rdf into SPARQL endpoint
+* publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
 
 ### What is next
