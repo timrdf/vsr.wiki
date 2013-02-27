@@ -13,7 +13,7 @@
 * Retrieve [some RDF](http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf), situated within the "SDV organization"
     * [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh) (and commit the dcat)
     * pull repo as ieeevis
-    * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh).
+    * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh)
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
     * if in a csv2rdf4lod-automation directory, feed the base URI in to the transform
     * if CSV env var logging is on, feed in log enable
