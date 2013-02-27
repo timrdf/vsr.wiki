@@ -11,9 +11,9 @@
 
 * Install [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) on a fresh VM, backed by the [ieeevis](https://github.com/timrdf/ieeevis) github repo.
 * Retrieve some RDF, situated within the "SDV organization"
-    * [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh)
+    * [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh) (and commit the dcat)
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh).
-* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh).
+* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh)
     * if in a csv2rdf4lod-automation directory, feed the base URI in to the transform
     * if CSV env var logging is on, feed in log enable
     * add finish() to dump to stderr instead of sesame repo
