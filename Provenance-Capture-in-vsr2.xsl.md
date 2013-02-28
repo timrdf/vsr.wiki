@@ -33,7 +33,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
    * Rerun vsr2grf.sh for svg, graphml
    * Rerun with different visual strategy
 * SPARQL query for all vsr:Graphic in http://aquarius.tw.rpi.edu/projects/ieeevis/sparql and download the files.
-    * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original)
+    * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original) (TODO: implement grddl.sh to grock for the transform link and apply it)
         * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl) (TODO: add PROV-O to https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)
         * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
         * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graphml.xsl)
