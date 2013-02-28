@@ -33,11 +33,10 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
    * Rerun vsr2grf.sh for svg, graphml
    * Rerun with different visual strategy
 * SPARQL query for all vsr:Graphic in http://aquarius.tw.rpi.edu/projects/ieeevis/sparql and download the files.
-    * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original) (TODO: implement grddl.sh to grock for the transform link and apply it)
+    * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original)
         * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl) (TODO: add PROV-O to https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)
         * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
         * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graphml.xsl)
-        * graphviz
     * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
     * SPARQL query for all depicted resources, and dereference them all. Publish as new dataset, which is a superset of the visualization derived datasubset.
 
