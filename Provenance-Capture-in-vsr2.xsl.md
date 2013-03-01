@@ -31,10 +31,10 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
     * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
    * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
-   * Rerun vsr2grf.sh using visual strategies:
-       * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl) concrete target graphical format
-       * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl) concrete target graphical format
-       * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphviz.xsl) concrete target graphical format
+   * Rerun vsr2grf.sh using concrete target graphical format:
+       * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl) 
+       * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
+       * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphviz.xsl)
    * Rerun with different visual strategy
 
 ```
