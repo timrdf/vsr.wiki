@@ -29,12 +29,14 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * Logging is [implemented](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L112) in `java:edu.rpi.tw.visualization.log.VisualizationDecisions`
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
-   * Rerun with different visual strategies
-   * Rerun vsr2grf.sh to different concrete target graphical formats:
-       * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl)
-       * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl) 
-       * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
-       * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphviz.xsl)
+    * add log calls for edge and node invocations; review arrive/explain log calls.
+    * review graphic element annotations
+    * Rerun with different visual strategies
+    * Rerun vsr2grf.sh to different concrete target graphical formats:
+        * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl)
+        * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl) 
+        * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
+        * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphviz.xsl)
    * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
    * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
 
