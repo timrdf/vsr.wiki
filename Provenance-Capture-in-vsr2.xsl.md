@@ -46,6 +46,7 @@ ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/
         * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)
         * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
         * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graphml.xsl)
+        * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graphviz.xsl)
     * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
     * SPARQL query for all depicted resources, and dereference them all. Publish as new dataset, which is a superset of the visualization derived datasubset.
 
