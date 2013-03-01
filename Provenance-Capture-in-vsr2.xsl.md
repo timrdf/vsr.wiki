@@ -24,11 +24,6 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) according to the dcat access metadata.
         * `ieeevis@ieeevis:~/prizms/ieeevis/data/source$ git pull; cr-retrieve.sh -w --skip-if-exists`
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
-
-```
-ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/2011-Feb-01$ vsr2grf.sh rdf graffle -w -od manual source/foaf.rdf
-```
-
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `VSR_PROVENANCE` in to the transform.
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
@@ -37,6 +32,11 @@ ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/
    * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
    * Rerun vsr2grf.sh for svg, graphml
    * Rerun with different visual strategy
+
+```
+ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/2011-Feb-01$ vsr2grf.sh rdf graffle -w -od manual source/foaf.rdf
+```
+
 * SPARQL query for all vsr:Graphic in http://aquarius.tw.rpi.edu/projects/ieeevis/sparql and download the files.
     * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original)
         * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl) (TODO: add PROV-O to https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)
