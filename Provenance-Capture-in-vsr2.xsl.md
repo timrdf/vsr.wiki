@@ -37,7 +37,10 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
         * [svg](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl) 
         * [graphml](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
         * [graphviz](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphviz.xsl)
+   * Publish files to the web
+        * `cr-ln-to-www-root.sh source/foaf.rdf* manual/foaf.rdf.graffle*`
    * [aggregate-source-rdf](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) into SPARQL endpoint.
+        * `aggregate-source-rdf.sh source/foaf.rdf.pml.ttl manual/foaf.rdf.graffle.prov.ttl`
    * publish graffle/svg/graphml file to www - make sure its location is referenced in the provenance.
 
 ```
