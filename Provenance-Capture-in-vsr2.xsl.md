@@ -47,6 +47,22 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
 ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/2011-Feb-01$ vsr2grf.sh rdf graffle -w -od manual source/foaf.rdf
 ```
 
+The OmniGraffle file know what contents it is visualizing:
+
+```
+bash-3.2$ vsr2grf.sh rdf graffle -w http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf; grddl.sh foaf.rdf.graffle | grep "depicts>"
+Transforming foaf.rdf to ./foaf.rdf.graffle
+   <http://open.vocab.org/terms/depicts> <http://creativecommons.org/licenses/by-nc/3.0/>;
+   <http://open.vocab.org/terms/depicts> <http://xmlns.com/foaf/0.1/PersonalProfileDocument>;
+   <http://open.vocab.org/terms/depicts> <http://www.w3.org/People/Berners-Lee/card#i>;
+   <http://open.vocab.org/terms/depicts> <http://xmlns.com/foaf/0.1/Person>;
+   <http://open.vocab.org/terms/depicts> <http://www.koalie.net/foaf.rdf>;
+   <http://open.vocab.org/terms/depicts> <http://www.grorg.org/dean/foaf.rdf>;
+   <http://open.vocab.org/terms/depicts> <http://www.grorg.org/dean/>;
+   <http://open.vocab.org/terms/depicts> "mailto:dean@w3.org";
+```
+
+
 * SPARQL query for all vsr:Graphic in http://aquarius.tw.rpi.edu/projects/ieeevis/sparql and download the files.
     * [GRDDL](Recovering Data from View) the files to produce new RDF graphs. (TODO: #timestamp the originating visual element and specialize the original)
         * [graffle](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)
