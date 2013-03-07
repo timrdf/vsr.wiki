@@ -11,4 +11,25 @@
 * 2graphml.xsl
 * 2graphviz.xsl
 
+Set some namespaces:
+
+```
+<xsl:transform version="2.0"
+   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+   xmlns:xd="http://www.pnp-software.com/XSLTdoc"
+   xmlns="http://graphml.graphdrawing.org/xmlns/graphml"
+   xmlns:graphml="http://graphml.graphdrawing.org/xmlns/graphml"
+   xmlns:y="http://www.yworks.com/xml/graphml"
+   xmlns:xfm="transform namespace"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<xsl:output method="xml" indent="yes"/>
+```
+
+The view-id function determines graphical-side identities of content-side identities.
+
+```
+<xsl:function name="vsr:view-id">
+   <xsl:param name="id"/>
+```
+
 ### What is next
