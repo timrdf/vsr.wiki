@@ -147,3 +147,5 @@ The following functions are called to justify visual mapping decisions. The visu
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
 
 ### What is next
+
+* A [[2grph.xsl]] is written for each concrete graphical format (e.g. svg, graphml, etc.)
