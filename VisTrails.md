@@ -4,4 +4,4 @@
 
 
 
-*VisTrails uses an action-based provenance model that uniformly captures changes to both parameter values and pipeline definitions by unobtrusively tracking all changes that users make to pipelines in an exploration task. We refer to this detailed provenance of the pipeline evolution as a vi- sualization trail, or vistrail.* 
+*VisTrails uses an action-based provenance model that uniformly captures changes to both parameter values and pipeline definitions by unobtrusively tracking all changes that users make to pipelines in an exploration task. We refer to this detailed provenance of the pipeline evolution as a visualization trail, or vistrail.* 
