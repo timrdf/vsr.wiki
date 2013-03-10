@@ -147,3 +147,5 @@ http://neilernst.net/2006/10/24/when-the-visual-information-seeking-mantra-fails
 http://bost.ocks.org/mike/make/
 
 http://www.kitware.com/InfovisWiki/index.php/Titan_Overview
+
+http://www.cs.ubc.ca/labs/imager/tr/2012/dsm/dsm.pdf
