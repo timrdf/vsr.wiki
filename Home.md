@@ -155,3 +155,5 @@ http://www.crowdlabs.org/
 http://datathief.org/
 
 http://www.eurorvvv.org/previous-events/2012-2/
+
+Open Coding evaluation is discussed in J.W. Creswell, Research Design, Qualitative, Quantitative, and Mixed Methods Approaches, second ed. Sage Publications, Inc., 2002.
