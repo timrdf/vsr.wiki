@@ -153,3 +153,5 @@ http://www.cs.ubc.ca/labs/imager/tr/2012/dsm/dsm.pdf
 http://www.crowdlabs.org/
 
 http://datathief.org/
+
+http://www.eurorvvv.org/previous-events/2012-2/
