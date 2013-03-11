@@ -158,6 +158,6 @@ http://www.eurorvvv.org/previous-events/2012-2/
 
 Open Coding evaluation is discussed in J.W. Creswell, Research Design, Qualitative, Quantitative, and Mixed Methods Approaches, second ed. Sage Publications, Inc., 2002.
 
-[12] J.HeerandM.Agrawala.Softwaredesignpatternsforinformationvisu- alization. IEEE Trans Vis and Comp Graphics, 12(5):853–860, 2006.
+J.HeerandM.Agrawala.Softwaredesignpatternsforinformationvisu- alization. IEEE Trans Vis and Comp Graphics, 12(5):853–860, 2006.
 
 "D3 uses for- mat agnostic processing" - J.HeerandM.Bostock.Declarativelanguagedesignforinteractivevisu- alization. IEEE Trans Vis and Comp Graphics, 16(6):1149–1156, 2010.
