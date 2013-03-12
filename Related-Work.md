@@ -161,3 +161,5 @@ Open Coding evaluation is discussed in J.W. Creswell, Research Design, Qualitati
 J.HeerandM.Agrawala.Softwaredesignpatternsforinformationvisu- alization. IEEE Trans Vis and Comp Graphics, 12(5):853–860, 2006.
 
 "D3 uses for- mat agnostic processing" - J.HeerandM.Bostock.Declarativelanguagedesignforinteractivevisu- alization. IEEE Trans Vis and Comp Graphics, 16(6):1149–1156, 2010.
+
+How (and How Not) to Write a Good Systems Paper" by Roy Levin and David Redell, and "Empirical Methods in CS and AI" by Toby Walsh.
