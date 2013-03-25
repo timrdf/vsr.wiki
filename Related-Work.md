@@ -165,3 +165,5 @@ J.HeerandM.Agrawala.Softwaredesignpatternsforinformationvisu- alization. IEEE Tr
 How (and How Not) to Write a Good Systems Paper" by Roy Levin and David Redell, and "Empirical Methods in CS and AI" by Toby Walsh.
 
 http://www.visualisingdata.com/index.php/2012/06/article-the-8-hats-of-data-visualisation-design/
+
+"Data as Stakeholder" with Martin, Fernanda, and Jeff [2010 interview](http://queue.acm.org/detail.cfm?id=1744741)
