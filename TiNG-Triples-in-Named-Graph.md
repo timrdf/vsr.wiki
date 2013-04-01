@@ -4,7 +4,7 @@
 
 ### Let's get to it
 
-How to compare six named graphs:
+How to compare seven named graphs:
 * [lam-2012-evaluations-2-categories](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-2-categories)
 * [lam-2012-evaluations-7-scenarios](http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios)
 * [2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/lam-2012-evaluations-2-categories/version/2013-Mar-21/source/lodspeakr-basic-menu.svg)
