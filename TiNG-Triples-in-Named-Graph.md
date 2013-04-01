@@ -79,7 +79,7 @@ md5.sh -qs http://ieeevis.tw.rpi.edu/sparql => c61001101192882645af4eb05fc63150
    a sd:NamedGraph;
    sd:name <http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios>;
    # sd:graph ...;
-   prov:hadLocation <http://ieeevis.tw.rpi.edu/id/sd-service/c61001101192882645af4eb05fc63150>;
+   prov:hadLocation <http://ieeevis.tw.rpi.edu/sparql>;
    owl:sameAs <http://ieeevis.tw.rpi.edu/sparql?query=PREFIX+sd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E+CONSTRUCT+%7B+%3Fendpoints_named_graph+%3Fp+%3Fo+%7D+WHERE+%7B+GRAPH+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Flam-2012-evaluations-7-scenarios%3E+%7B+%5B%5D+sd%3Aurl+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Fsparql%3E%3B+sd%3AdefaultDatasetDescription+%5B+sd%3AnamedGraph+%3Fendpoints_named_graph+%5D+.+%3Fendpoints_named_graph+sd%3Aname+%3Chttp%3A%2F%2Fieeevis.tw.rpi.edu%2Flam-2012-evaluations-7-scenarios%3E%3B+%3Fp+%3Fo+.+%7D+%7D>;
 .
 ```
