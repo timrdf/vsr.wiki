@@ -38,18 +38,11 @@ c36b17db5117176b70a67fef5410f70d.graphic.ttl.sd_name
 new-script.sh *.ttl (or, `find *.ttl | xargs new-script.sh > ../ting.ttl`) :
 
 ```
-while [ $# -gt 0 ]; do
-   file="$1"
-   if [[ -e $file ]]; then 
-      if [[ -e $file.sd_name ]]; then
-         # 
-         hash=`md5.sh -qs $spo`
-         echo $CSV2RDF4LOD_BASE_URI/triple/$hash
-
-      fi
-   fi
-done
+bash-3.2$ ting.sh c36b17db5117176b70a67fef5410f70d.graphic.ttl
 ```
+
+
+
 
 ```
 bash-3.2$ resource-name.sh --named-graph http://ieeevis.tw.rpi.edu/sparql http://ieeevis.tw.rpi.edu/lam-2012-evaluations-7-scenarios
