@@ -31,6 +31,8 @@ ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl
 ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl.sd_name
 ScenarioPaperopencodingcleancopy.txt.xml.ttl.graphml.ttl
 ScenarioPaperopencodingcleancopy.txt.xml.ttl.graphml.ttl.sd_name
+c36b17db5117176b70a67fef5410f70d.graphic.ttl
+c36b17db5117176b70a67fef5410f70d.graphic.ttl.sd_name
 ```
 
 new-script.sh *.ttl (or, `find *.ttl | xargs new-script.sh > ../ting.ttl`) :
