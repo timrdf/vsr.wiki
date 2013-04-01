@@ -67,7 +67,7 @@ done
    a sd:NamedGraph;
    sd:name <foo>;
    sd:graph :some-abstract-graph;
-   prov:hadLocation http://ieeevis.tw.rpi.edu/id/sd-service/c61001101192882645af4eb05fc63150
+   prov:hadLocation <http://ieeevis.tw.rpi.edu/id/sd-service/c61001101192882645af4eb05fc63150>
 .
 ```
 
