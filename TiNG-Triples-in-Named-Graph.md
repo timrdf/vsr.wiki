@@ -50,13 +50,14 @@ done
 
 
 ```
-@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix sd:   <http://www.w3.org/ns/sparql-service-description#> .
-@prefix void: <http://rdfs.org/ns/void#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sd:      <http://www.w3.org/ns/sparql-service-description#> .
+@prefix void:    <http://rdfs.org/ns/void#> .
 
 <http://ieeevis.tw.rpi.edu/triple/99f6fb6ba82a159ec66b671aa114d2a6>
    a rdf:Statement;
-   void:inDataset :some-abstract-graph;
+   dcterms:isPartOf :some-abstract-graph;
    # omitting SPO b/c we don't care (yet)
 .
 
