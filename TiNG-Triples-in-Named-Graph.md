@@ -6,6 +6,7 @@
 ### What we will cover
 
 * RiNG, TiNG, SiNG, PiNG, CiNG
+* Making it a versioned dataset JLEE
 
 ### Let's get to it
 
