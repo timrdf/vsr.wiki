@@ -21,9 +21,9 @@ Need to compare seven named graphs that drive http://ieeevis.tw.rpi.edu/search-g
 * [ScenarioPaperopencodingcleancopy.txt.xml.ttl.graphml](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.graphml)
 * [ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)
 
-First, how to get the data without cheating?
+First, how to get the data RDF dump of the named graphs that we want?
 
-* http://ieeevis.tw.rpi.edu/namedGraphs doesn't list the graphic named graphs. Didn't use pvload; hacked a bash for loop on vload.
+* The named graphs appear in http://ieeevis.tw.rpi.edu/namedGraphs 
 
 Have a mirror-endpoint that benefits from pvload, but that's useless since we hacked the graph loads.
 
