@@ -1,5 +1,6 @@
 ### What is first
 
+* Our [VAST 2013 paper](VAST 2013 Supplemental Material) provides the use case to revive TiNG
 * [Naming sparql service description's sd:NamedGraph](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description's-sd:NamedGraph)
 * [Named graphs that know where they came from](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Named-graphs-that-know-where-they-came-from) ([approach 1](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Named-graphs-that-know-where-they-came-from#mirroring-another-endpoints-named-graph) and [approach 2](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Named-graphs-that-know-where-they-came-from#mirroring-another-csv2rdf4lod-automation-endpoints-named-graph))
 
