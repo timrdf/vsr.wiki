@@ -5,6 +5,8 @@
 
 ### What we will cover
 
+* RiNG, TiNG, SiNG, PiNG, CiNG
+
 ### Let's get to it
 
 Need to compare seven named graphs that drive http://ieeevis.tw.rpi.edu/search-graphics/v1/tree:
