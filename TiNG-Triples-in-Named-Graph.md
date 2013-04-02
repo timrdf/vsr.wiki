@@ -30,7 +30,7 @@ First, how to get the data RDF dump of the named graphs that we want?
 
 (still need to wrap this into a VersioneDataset and cache-queries.sh for the graphs (what metadata matters?))
 
-file system:
+On file system (`find ieeevis.tw.rpi.edu -name "*sd_name"`):
 
 ```
 ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle.ttl
