@@ -26,9 +26,9 @@ First, how to get the data RDF dump of the named graphs that we want?
 * The named graphs appear in http://ieeevis.tw.rpi.edu/namedGraphs 
 * We want [these](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=select+distinct+%3Fg+where+%7B+graph+%3Fg+%7B%5B%5D+a+%5B%5D%7D+filter%28regex%28str%28%3Fg%29%2C%27vsr-semantic-graphic-search%27%29%29%7D+order+by+%3Fg&format=text%2Fhtml&timeout=0&debug=on) from [all named graphs](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=select+distinct+%3Fg+where+%7B+graph+%3Fg+%7B%5B%5D+a+%5B%5D%7D%7D+order+by+%3Fg&format=text%2Fhtml&timeout=0&debug=on)
 
-Add a --graph option to [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) and avoid the pvload stuff?
+`for graph in `cat graphs.csv`; do df-mirror-endpoint.sh --graph $graph http://ieeevis.tw.rpi.edu/sparql ; done`
 
-(magic gets me the files)
+(still need to wrap this into a VersioneDataset and cache-queries.sh for the graphs (what metadata matters?))
 
 file system:
 
