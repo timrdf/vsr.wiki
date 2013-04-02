@@ -24,6 +24,7 @@ Need to compare seven named graphs that drive http://ieeevis.tw.rpi.edu/search-g
 First, how to get the data RDF dump of the named graphs that we want?
 
 * The named graphs appear in http://ieeevis.tw.rpi.edu/namedGraphs 
+* We want [these](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=select+distinct+%3Fg+where+%7B+graph+%3Fg+%7B%5B%5D+a+%5B%5D%7D+filter%28regex%28str%28%3Fg%29%2C%27vsr-semantic-graphic-search%27%29%29%7D+order+by+%3Fg&format=text%2Fhtml&timeout=0&debug=on) from [all named graphs](http://ieeevis.tw.rpi.edu/sparql?default-graph-uri=&query=select+distinct+%3Fg+where+%7B+graph+%3Fg+%7B%5B%5D+a+%5B%5D%7D%7D+order+by+%3Fg&format=text%2Fhtml&timeout=0&debug=on)
 
 Have a mirror-endpoint that benefits from pvload, but that's useless since we hacked the graph loads.
 
