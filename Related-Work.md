@@ -167,3 +167,5 @@ How (and How Not) to Write a Good Systems Paper" by Roy Levin and David Redell, 
 http://www.visualisingdata.com/index.php/2012/06/article-the-8-hats-of-data-visualisation-design/
 
 "Data as Stakeholder" with Martin, Fernanda, and Jeff [2010 interview](http://queue.acm.org/detail.cfm?id=1744741)
+
+Vega, a new visualization system we've been developing at Trifacta. Vega is a visualization grammar: a declarative format for creating, saving and sharing visualization designs without programming. With Vega you can describe data visualizations in a JSON format, and generate reusable chart components that flexibly render with either HTML5 Canvas or SVG. For more, check out http://trifacta.github.com/vega/ Vega's model of visualization design is intimately influenced by our work on both the Protovis and D3 systems. Vega uses D3 heavily in its implementation. To learn more about why we built Vega and how it relates to D3, see http://github.com/trifacta/vega/wiki/Vega-and-D3
