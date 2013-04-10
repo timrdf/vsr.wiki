@@ -174,3 +174,8 @@ Vega, a new visualization system we've been developing at Trifacta. Vega is a vi
 http://nvd3.org/
 
 http://www.slideshare.net/knowfrominfo/data-day-texas-2013 Xpath/XSLT queries vs. SPARQL was almost that convenient - yet not quite.  Tinkerpop seems to have a really simple & powerful graph traversal engine
+
+
+Isabela:
+* https://dl.dropbox.com/u/57487983/IsabelDoc/eurova_legended.avi
+* https://dl.dropbox.com/u/57487983/IsabelDoc/instances.avi
