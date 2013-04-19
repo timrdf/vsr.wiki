@@ -1,6 +1,6 @@
 These notes are my attempt to stitch together some sanity while [riding the Tinkerpop bull](http://www.naplesnews.com/photos/2010/jun/19/230928/) (http://www.tinkerpop.com). Thanks to [Craig Trim](http://www.linkedin.com/in/craigtrim), [Roman Pyzh](https://twitter.com/rpyzh), and [Joshua Shinavier](https://github.com/joshsh) for pointers.
 
-* https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows code to create and print graphs.
+* https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
 * https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install.
 
 
