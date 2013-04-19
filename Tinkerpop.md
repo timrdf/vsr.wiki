@@ -4,9 +4,9 @@ These notes are my attempt to stitch together some sanity while [riding the Tink
 
 Blueprints is the Java graph API. https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
 
-[Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme)
-
 Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705), [MemoryStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746), and SPARQLRepository can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
+
+[Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme)
 
 ### Gremlin: A scripting command line interface
 
@@ -17,4 +17,3 @@ With Tinkerpop stack, you would probably want to code using [Gremlin](https://gi
 ### Furnace: Graph algorithms implemented in Blueprints
 
 Tinkerpop doesn't have any built-in algorithms, but it does provide [a connector](https://github.com/tinkerpop/gremlin/wiki/Using-JUNG) to [JUNG](http://jung.sourceforge.net/doc/index.html), a popular Java graph framework. Tinkerpop group (and others) are working on the Blueprint-native algorithm package called Furnace, which has [a few algorithms already implemented](https://github.com/tinkerpop/furnace/tree/master/src/main/java/com/tinkerpop/furnace/algorithms), but not connected components.
-
