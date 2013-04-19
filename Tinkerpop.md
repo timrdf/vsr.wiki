@@ -1,4 +1,4 @@
-https://github.com/tinkerpop/gremlin/wiki/Getting-Started discussions download and install.
+https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install.
 
 http://www.tinkerpop.com/
 
