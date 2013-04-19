@@ -12,7 +12,7 @@ If you are simply interested in performance over large graphs, then seek it from
 
 ### Gremlin: A scripting command line interface
 
-Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls. https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. [Gremlindocs](http://gremlindocs.com) is a concise reference for Gremlin (with neat recipes section at the end).
+Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls. https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. http://gremlindocs.com is a concise reference for Gremlin (with neat recipes section at the end).
 
 Gremlin can handle [splitting and merging traversals](https://github.com/tinkerpop/gremlin/wiki/Split-Merge-Pattern).
 
