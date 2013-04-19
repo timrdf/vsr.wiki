@@ -1,4 +1,9 @@
-These notes are my attempt to stitch together some sanity while [riding the Tinkerpop bull](http://www.naplesnews.com/photos/2010/jun/19/230928/) (http://www.tinkerpop.com). Thanks to [Craig Trim](http://www.linkedin.com/in/craigtrim), [Roman Pyzh](https://twitter.com/rpyzh), and [Joshua Shinavier](https://github.com/joshsh) for pointers. The tinkerpop mailing list is [here]( https://groups.google.com/forum/?fromgroups#!forum/gremlin-users). Marko Rodriguez, Peter Neubauer, and Josh Shinavier created TinkerPop in 2009.  Now they're a throng of thirteen.  Five of them are currently working on a book, TinkerPop in Action.
+These notes are my attempt to stitch together some sanity while [riding the Tinkerpop bull](http://www.naplesnews.com/photos/2010/jun/19/230928/) (http://www.tinkerpop.com).
+
+* Thanks to [Craig Trim](http://www.linkedin.com/in/craigtrim), [Roman Pyzh](https://twitter.com/rpyzh), and [Joshua Shinavier](https://github.com/joshsh) for pointers. 
+* The tinkerpop mailing list is [here]( https://groups.google.com/forum/?fromgroups#!forum/gremlin-users). 
+* Marko Rodriguez, Peter Neubauer, and Josh Shinavier created TinkerPop in 2009. Now they're a throng of thirteen. 
+* Five of them are currently working on a book, TinkerPop in Action.
 
 ### Blueprints: The underlying Graph API
 
