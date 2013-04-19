@@ -11,4 +11,4 @@ With Tinkerpop stack, you would probably want to code using [Gremlin](https://gi
 
 [Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme)
 
-Sesame's NativeStore, MemoryStore, and SPARQLRepository can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
+Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705), [MemoryStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746), and SPARQLRepository can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
