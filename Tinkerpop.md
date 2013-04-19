@@ -13,7 +13,7 @@ Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#
 
 If you are interested in performance over large graphs, then check out the supporting backends such as [Titan](https://github.com/thinkaurelius/titan). Also, with the new Blueprints release, there is ThreadedTransactionalGraph interface (see [here](https://github.com/tinkerpop/blueprints/wiki/The-Major-Differences-Between-Blueprints-1.x-and-2.x)), but I am not sure which backends support that. Most TinkerPop Graph implementations are transaction-safe.  You'll know it by virtue of the fact that they implement the [TransactionalGraph](http://www.tinkerpop.com/docs/javadocs/blueprints/2.3.0/com/tinkerpop/blueprints/TransactionalGraph.html) interface.
 
-[Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme)
+[Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme) provides a development environment for a Gephi plugin that allows to import graph data from any Tinkerpop Blueprints-compatible graph implementation.
 
 ### Gremlin: A scripting command line interface
 
