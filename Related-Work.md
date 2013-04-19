@@ -179,3 +179,7 @@ http://www.slideshare.net/knowfrominfo/data-day-texas-2013 Xpath/XSLT queries vs
 Isabela:
 * https://dl.dropbox.com/u/57487983/IsabelDoc/eurova_legended.avi
 * https://dl.dropbox.com/u/57487983/IsabelDoc/instances.avi
+
+http://blog.getprismatic.com/blog/2013/2/1/graph-abstractions-for-structured-computation
+
+[raw-data-is-an-oxymoron](http://blogs.lse.ac.uk/impactofsocialsciences/2013/04/14/book-review-raw-data-is-an-oxymoron/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+ImpactOfSocialSciences+%28Impact+of+Social+Sciences%29)
