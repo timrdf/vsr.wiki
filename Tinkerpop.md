@@ -7,7 +7,7 @@ These notes are my attempt to stitch together some sanity while [riding the Tink
 
 ### Blueprints: The underlying Graph API
 
-Blueprints is the Java graph API. https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
+Blueprints is the Java API for [Graph](http://www.tinkerpop.com/docs/javadocs/blueprints/2.3.0/com/tinkerpop/blueprints/Graph.html)s. https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
 
 Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705), [MemoryStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746), and [SPARQLRepository](http://www.openrdf.org/doc/sesame2/api/org/openrdf/repository/sparql/SPARQLRepository.html) can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
 
