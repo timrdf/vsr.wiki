@@ -14,7 +14,7 @@ Most TinkerPop Graph implementations are transaction-safe.  You'll know it by vi
 
 ### Gremlin: A scripting command line interface
 
-Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls. https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. http://gremlindocs.com is a concise reference for Gremlin (with neat recipes section at the end).
+Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls (The JVM is Gremlin's host virtual machine). https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. http://gremlindocs.com is a concise reference for Gremlin (with neat recipes section at the end).
 
 Gremlin can handle [splitting and merging traversals](https://github.com/tinkerpop/gremlin/wiki/Split-Merge-Pattern).
 
