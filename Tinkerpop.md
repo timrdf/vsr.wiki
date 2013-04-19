@@ -4,7 +4,7 @@ These notes are my attempt to stitch together some sanity while [riding the Tink
 
 Blueprints is the Java graph API. https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
 
-Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705), [MemoryStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746), and SPARQLRepository can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
+Sesame's [NativeStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705), [MemoryStore](http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746), and [SPARQLRepository](http://www.openrdf.org/doc/sesame2/api/org/openrdf/repository/sparql/SPARQLRepository.html) can be manipulated with Blueprints through their Sail interfaces, thanks to the [Blueprints Sail Implementation](https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation).
 
 If you are simply interested in performance over large graphs, then seek it from the supporting backends such as [Titan](https://github.com/thinkaurelius/titan). Also, with the new Blueprints release, there is ThreadedTransactionalGraph interface (see [here](https://github.com/tinkerpop/blueprints/wiki/The-Major-Differences-Between-Blueprints-1.x-and-2.x)), but I am not sure which backends support that. 
 
