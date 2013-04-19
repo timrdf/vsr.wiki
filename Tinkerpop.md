@@ -18,4 +18,8 @@ Gremlin can handle [splitting and merging traversals](https://github.com/tinkerp
 
 ### Furnace: Graph algorithms implemented in Blueprints
 
+TinkerPop leans more toward graph navigation/traversal than global graph algorithms ([Ripple](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service-using-Ripple) having been one of the first two TinkerPop projects, along with a distributed computing project called LinkedProcess), but there is a graph algorithms package under development, called [Furnace](https://github.com/tinkerpop/furnace) and has [these algorithms](https://github.com/tinkerpop/furnace/tree/master/src/main/java/com/tinkerpop/furnace/algorithms).
+
+Finding connected components and ranking nodes by degree are not among them (but the latter you should be able to accomplish quite easily with a Gremlin query).
+
 Tinkerpop doesn't have any built-in algorithms, but it does provide [a connector](https://github.com/tinkerpop/gremlin/wiki/Using-JUNG) to [JUNG](http://jung.sourceforge.net/doc/index.html), a popular Java graph framework. Tinkerpop group (and others) are working on the Blueprint-native algorithm package called Furnace, which has [a few algorithms already implemented](https://github.com/tinkerpop/furnace/tree/master/src/main/java/com/tinkerpop/furnace/algorithms), but not connected components.
