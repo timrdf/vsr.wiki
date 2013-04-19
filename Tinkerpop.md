@@ -1,6 +1,10 @@
 These notes are my attempt to stitch together some sanity while [riding the Tinkerpop bull](http://www.naplesnews.com/photos/2010/jun/19/230928/) (http://www.tinkerpop.com). Thanks to [Craig Trim](http://www.linkedin.com/in/craigtrim), [Roman Pyzh](https://twitter.com/rpyzh), and [Joshua Shinavier](https://github.com/joshsh) for pointers.
 
+### Blueprints
+
 Blueprints is the Java graph API. https://github.com/tinkerpop/blueprints/wiki/Code-Examples shows Java code to create and print graphs.
+
+### Gremlin 
 
 Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls. https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install.
 
