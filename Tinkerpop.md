@@ -1,4 +1,4 @@
-Thanks to Craig Trim and Roman Pyzh and Joshua Shinavier for pointers about Tinkerpop.
+Thanks to Craig Trim and Roman Pyzh and [Joshua Shinavier](https://github.com/joshsh) for pointers about Tinkerpop.
 
 https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install.
 
