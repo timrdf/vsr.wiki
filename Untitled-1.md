@@ -13,7 +13,7 @@ The page describes a graph clustering and layout algorithm.
 .
 <http://datahub.io/dataset/linked-crunchbase>
    dcterms:isPartOf <component/1/global-leafs>;
-   # The removal of component 1's delegate would always strand this dataset.
+   # The removal of component 1's delegate would always isolate this dataset.
 .
 <http://datahub.io/dataset/ecco-tcp-linked-data>
    dcterms:isPartOf <component/1/global-leafs>;
