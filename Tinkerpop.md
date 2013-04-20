@@ -15,9 +15,10 @@ If you are interested in performance over large graphs, then check out the suppo
 
 [Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme) provides a development environment for a Gephi plugin that allows to import graph data from any Tinkerpop Blueprints-compatible graph implementation.
 
-### Gremlin: A scripting command line interface
+### Gremlin: Graph traversal language 
 
-Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and (I hope) maps down to Blueprints calls (The JVM is Gremlin's host virtual machine). https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. http://gremlindocs.com is a concise reference for Gremlin (with neat recipes section at the end).
+
+Gremlin is a domain specific language (DSL) for traversing property graphs. It runs in an interactive terminal and can be [called from Java](https://github.com/tinkerpop/gremlin/wiki/Using-Gremlin-through-Java). Gremline maps down to Blueprints calls (b/c the JVM is Gremlin's host virtual machine). https://github.com/tinkerpop/gremlin/wiki/Getting-Started discusses download and install. http://gremlindocs.com is a concise reference for Gremlin (with neat recipes section at the end).
 
 Gremlin can handle [splitting and merging traversals](https://github.com/tinkerpop/gremlin/wiki/Split-Merge-Pattern).
 
