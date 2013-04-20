@@ -20,7 +20,7 @@ The page describes a graph clustering and layout algorithm.
 .
 <http://datahub.io/dataset/normesh>
    dcterms:isPartOf <component/1/6>;
-   # An component created by the removal of <component/1>'s delegate.
+   # A component created by the removal of <component/1>'s delegate.
    # Will connect to two other datasets.
 .
 ```
