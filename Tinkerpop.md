@@ -29,3 +29,23 @@ TinkerPop leans more toward graph navigation/traversal than global graph algorit
 Finding connected components and ranking nodes by degree are not among them (but the latter you should be able to accomplish quite easily with a Gremlin query).
 
 Tinkerpop doesn't have any built-in algorithms, but it does provide [a connector](https://github.com/tinkerpop/gremlin/wiki/Using-JUNG) to [JUNG](http://jung.sourceforge.net/doc/index.html), a popular Java graph framework. Tinkerpop group (and others) are working on the Blueprint-native algorithm package called Furnace, which has [a few algorithms already implemented](https://github.com/tinkerpop/furnace/tree/master/src/main/java/com/tinkerpop/furnace/algorithms), but not connected components.
+
+### Tinkerpop + RDF
+
+Just to clarify the Blueprints + RDF situation, it is actually multi-faceted.  On the one hand, there is the Sail implementation:
+
+    https://github.com/tinkerpop/blueprints/wiki/Sail-Implementation
+
+This is Graph implementation which wraps any Sesame Sail implementation.  It is relatively simple, and its purpose is to allow you to treat RDF-based data sources such as triple stores as Blueprints graphs.
+
+The exact inverse of the Sail implementation is PropertyGraphSail:
+
+    https://github.com/tinkerpop/blueprints/wiki/PropertyGraphSail-Ouplementation
+
+PropertyGraphSail is a Sail implementation which wraps any Blueprints Graph implementation.  Its purpose is to allow you to treat Blueprints graphs as RDF data sources -- it gives you a RDF triples -based view of any graph.
+
+Separate from both of the above tools is Blueprints Sail, aka GraphSail, aka the Sail Ouplementation:
+
+    https://github.com/tinkerpop/blueprints/wiki/Sail-Ouplementation
+
+GraphSail makes any of a number of compatible graph databases, such as TinkerGraph, Neo4j, OrientDB, Datomic, and Titan, into RDF triple stores.  If you layer GraphSail on top of a fresh Neo4j instance, for example, you can start putting RDF data into the Neo4j graph, and subsequently issue SPARQL queries to retrieve your data, serve it up as Linked Data, export it as an N-Quads, dump etc.
