@@ -22,6 +22,10 @@ Gremlin is a domain specific language (DSL) for traversing property graphs. It r
 
 Gremlin can handle [splitting and merging traversals](https://github.com/tinkerpop/gremlin/wiki/Split-Merge-Pattern).
 
+```
+    g.V.sideEffect{print(it.bothE.count())}
+```
+
 ### Furnace: Graph algorithms implemented in Blueprints
 
 TinkerPop leans more toward graph navigation/traversal than global graph algorithms ([Ripple](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service-using-Ripple) having been one of the first two TinkerPop projects, along with a distributed computing project called LinkedProcess), but there is a graph algorithms package under development, called [Furnace](https://github.com/tinkerpop/furnace) and has [these algorithms](https://github.com/tinkerpop/furnace/tree/master/src/main/java/com/tinkerpop/furnace/algorithms).
