@@ -87,3 +87,7 @@ Relax a resource when it is within a given namespace and appears as the object o
 * [[vsr2.xsl]] implements this
 * [[SPO Balance]]
 * https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs
+
+### Related work
+
+* [CoLD](https://github.com/MichaelMartin/CoLD#readme) computs a color for any URI. [e.g.](http://cold.aksw.org/index.php?iri=http%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo)
