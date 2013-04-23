@@ -26,3 +26,5 @@ The page describes a graph clustering and layout algorithm.
 ```
 
 ### What is next
+
+* Apply to Reactome; it's part of bio2rdf
