@@ -15,6 +15,12 @@ If you are interested in performance over large graphs, then check out the suppo
 
 [Gephi + Blueprint](https://github.com/datablend/gephi-blueprints-plugin#readme) provides a development environment for a Gephi plugin that allows to import graph data from any Tinkerpop Blueprints-compatible graph implementation.
 
+### Choosing a Blueprints backend
+
+As far as Titan goes, it will be Roman's backend of choice for his work. In previous work, he used Tinkergraph for small stuff and neo4j db for the larger datasets. One thing about Titan is that it has its [limitations](https://github.com/thinkaurelius/titan/wiki/Titan-Limitations). Before, the list of temporary limitations was longer, so it was a pleasant surprise to see it shrink.
+
+There is also an interesting project called Faunus for Hadoop-powered graph analytics and breadth-first version of Gremlin. Have a look.
+
 ### Gremlin: Graph traversal language 
 
 
