@@ -23,7 +23,7 @@ See the usage:
 vsr2grf.sh --help
 ```
 
-Grab an RDF file to render graphically:
+Grab an RDF file to render graphically using one of [many visual strategies](https://github.com/timrdf/vsr/tree/master/src/xsl/from) to one of [many target graphical formats](https://github.com/timrdf/vsr/tree/master/src/xsl/to):
 
 ```
 curl -O http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf
