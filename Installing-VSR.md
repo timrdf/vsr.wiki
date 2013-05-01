@@ -1,4 +1,10 @@
-First, get the repository:
+First, get VSR's dependencies:
+
+```
+git clone git://github.com/timrdf/csv2rdf4lod-automation.git
+```
+
+Then, get the repository:
 
 ```
 git clone git://github.com/timrdf/vsr.git
