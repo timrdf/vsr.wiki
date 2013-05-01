@@ -16,3 +16,10 @@ Then set your `CLASSPATH` and `PATH` environment variables to include those that
 export CLASSPATH=$CLASSPATH`vsr/src/vsr-situate-classpaths.sh`
 export PATH=$PATH`vsr/src/vsr-situate-paths.sh`
 ```
+
+See the usage:
+
+```
+vsr2grf.sh --help
+```
+
