@@ -23,3 +23,9 @@ See the usage:
 vsr2grf.sh --help
 ```
 
+Grab an RDF file to render graphically:
+
+```
+curl -O http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf
+vsr2grf.sh rdf graffle -w foaf.rdf 
+```
