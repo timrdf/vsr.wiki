@@ -185,3 +185,5 @@ http://blog.getprismatic.com/blog/2013/2/1/graph-abstractions-for-structured-com
 [raw-data-is-an-oxymoron](http://blogs.lse.ac.uk/impactofsocialsciences/2013/04/14/book-review-raw-data-is-an-oxymoron/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+ImpactOfSocialSciences+%28Impact+of+Social+Sciences%29)
 
 [http://www.petrkeil.com/?p=302](Data-driven science is a failure of imagination)
+
+http://datavisu.al/beta/index.html
