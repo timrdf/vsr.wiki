@@ -189,3 +189,6 @@ http://blog.getprismatic.com/blog/2013/2/1/graph-abstractions-for-structured-com
 http://datavisu.al/beta/index.html
 
 [Drawing Dynamic Visualizations](http://vimeo.com/66085662)
+
+
+[Towards Interoperable Visualization Applications Over Linked Data](http://videolectures.net/dataforum2013_atemezing_visualization_applications/) provides an overview of types of applications built on Linked Data, a framework for assessing tools used for building those applications, and a vocabulary to describe visual applications developed on top of LOD for more interoperability and components reusability. 
