@@ -91,3 +91,4 @@ Relax a resource when it is within a given namespace and appears as the object o
 ### Related work
 
 * [CoLD](https://github.com/MichaelMartin/CoLD#readme) computes a color for any URI. [e.g.](http://cold.aksw.org/index.php?iri=http%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo)
+* [Similar Structures inside RDF-Graphs](http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-05.pdf)
