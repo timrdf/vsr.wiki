@@ -198,3 +198,5 @@ http://akngs.tumblr.com/post/30393301015/declarative-data-visualization
 http://blog.visual.ly/45-ways-to-communicate-two-quantities/
 
 http://river-valley.tv/conferences/beyondthepdf-2013
+
+http://www.vraweb.org/projects/vracore4/
