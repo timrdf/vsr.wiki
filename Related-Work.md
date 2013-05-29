@@ -207,3 +207,5 @@ interaction styles and types of media. Maybe that's what you were
 thinking of? See e.g.
 * http://jeremyrue.com/2010/05/04/lean-forward-vs-lean-back-media/
 * http://johnnyholland.org/2012/03/engagement-styles-beyond-lean-forward-and-lean-back/
+
+YASGUI, new SPARQL user interface : yasgui.laurensrietveld.nl #salad2013 #eswc2013
