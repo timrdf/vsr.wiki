@@ -200,3 +200,10 @@ http://blog.visual.ly/45-ways-to-communicate-two-quantities/
 http://river-valley.tv/conferences/beyondthepdf-2013
 
 http://www.vraweb.org/projects/vracore4/
+
+Recently the terms "lean forward" (for interactive)
+and "lean-back" (for non-interactive) have been used to describe both
+interaction styles and types of media. Maybe that's what you were
+thinking of? See e.g.
+* http://jeremyrue.com/2010/05/04/lean-forward-vs-lean-back-media/
+* http://johnnyholland.org/2012/03/engagement-styles-beyond-lean-forward-and-lean-back/
