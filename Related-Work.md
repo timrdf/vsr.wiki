@@ -211,3 +211,5 @@ thinking of? See e.g.
 * http://johnnyholland.org/2012/03/engagement-styles-beyond-lean-forward-and-lean-back/
 
 YASGUI, new SPARQL user interface : yasgui.laurensrietveld.nl #salad2013 #eswc2013
+
+http://linkurio.us/comparative-study/
