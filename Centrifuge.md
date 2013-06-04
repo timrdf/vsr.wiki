@@ -7,6 +7,8 @@ The page describes a graph clustering and layout algorithm.
 
 ### Let's get to it
 
+How to model the output of the centrifuge clustering algorithm:
+
 ```
 <http://datahub.io/dataset/dbpedia>
    dcterms:isPartof <component/1>;
