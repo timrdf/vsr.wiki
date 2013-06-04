@@ -1,5 +1,6 @@
 ### What is first
 
+* Centrifuge is implemented using [[Tinkerpop]]'s Blueprints Graph API.
 
 ### What we will cover
 
