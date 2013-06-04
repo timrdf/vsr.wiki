@@ -11,7 +11,7 @@ The page describes a graph clustering and layout algorithm.
 #### Centrifuge implementation
 
 Centrifuge is implemented in the Java package `edu.rpi.tw.visualization.graph.layout.centrifuge` (in [src/java](https://github.com/timrdf/vsr/tree/master/src/java) and [vsr.jar](https://github.com/timrdf/vsr/blob/master/lib/vsr.jar))
-* `edu.rpi.tw.visualization.graph.layout.centrifuge.Centrifuge` contains the main method which takes as a single argument the file path to the RDF file containing the void:Linkset assertions.
+* `edu.rpi.tw.visualization.graph.layout.centrifuge.Centrifuge` contains the main method which takes as a single argument the file path to the RDF file containing the [void:Linkset](http://www.w3.org/TR/void/#linkset) assertions.
 
 #### Modeling the Clusters 
 How to model the output of the centrifuge clustering algorithm:
