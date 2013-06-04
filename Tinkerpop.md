@@ -59,3 +59,7 @@ Separate from both of the above tools is Blueprints Sail, aka GraphSail, aka the
     https://github.com/tinkerpop/blueprints/wiki/Sail-Ouplementation
 
 GraphSail makes any of a number of compatible graph databases, such as TinkerGraph, Neo4j, OrientDB, Datomic, and Titan, into RDF triple stores.  If you layer GraphSail on top of a fresh Neo4j instance, for example, you can start putting RDF data into the Neo4j graph, and subsequently issue SPARQL queries to retrieve your data, serve it up as Linked Data, export it as an N-Quads, dump etc.
+
+### What is next
+
+* We implemented [[Centrifuge]] using Blueprints.
