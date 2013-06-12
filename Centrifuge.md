@@ -15,7 +15,7 @@ The Centrifuge algorithm applies to arbitrary graph structures and its output re
 ```
 define centrifuge(G):
    for each connected component C of G:
-      determine delegate node N in C
+      determine C's delegate node N
       reduce C by removing N and its neighborhood
       centrifuge(C)
 ```
