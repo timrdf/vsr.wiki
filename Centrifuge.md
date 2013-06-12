@@ -24,7 +24,7 @@ define centrifuge(G):
 * __Choosing a delegate__ can be a user defined function. The naive default is to select the most connected node.
 * __Removing N's neighborhood__ can be a user-defined function. The naive default is to remove all of N's edges.
 
-The name of this algorithm is inspired by the physical properties of the contents of a physical centrifuge, where the larger or smaller material's constituents are dispelled incrementally as the centrifuge increases angular velocity.
+The name of this algorithm is inspired by the physical properties of the contents of a physical centrifuge, where the larger or smaller constituents of the subject material are dispelled incrementally as the centrifuge increases angular velocity.
 
 #### Centrifuge implementation
 
