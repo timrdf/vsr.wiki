@@ -113,24 +113,6 @@ How to model the output of the centrifuge clustering algorithm:
    centrifuge:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/doapspace>
 .
-
-
-
-
-
-
-<http://datahub.io/dataset/linked-crunchbase>
-   dcterms:isPartOf <component/1/global-leafs>;
-   # The removal of component 1's delegate would always isolate this dataset.
-.
-<http://datahub.io/dataset/ecco-tcp-linked-data>
-   dcterms:isPartOf <component/1/global-leafs>;
-.
-<http://datahub.io/dataset/normesh>
-   dcterms:isPartOf <component/1/6>;
-   # A component created by the removal of <component/1>'s delegate.
-   # Will connect to two other datasets.
-.
 ```
 
 ### What is next
