@@ -1,6 +1,7 @@
 ### What is first
 
 * Centrifuge is implemented using [[Tinkerpop]]'s Blueprints Graph API.
+* Centrifuge was conceived to provide a more informative layout for the [LOD Cloud Diagram](http://www.lod-cloud.net/), but applies to any graph structure.
 
 ### What we will cover
 
