@@ -74,7 +74,7 @@ How to model the output of the centrifuge clustering algorithm:
 @base <http://datafaqs.tw.rpi.edu/source/datafaqs/dataset/how-o-is-lod/version/2013-06-04/>
 
 <component/1>
-   a vsr:Root;
+   a vsr:Root, prov:Collection;
    centrifuge:depth 0;
    dcterms:hasPart <http://datahub.io/dataset/dbpedia>,
                    <component/1/1>,
@@ -86,27 +86,27 @@ How to model the output of the centrifuge clustering algorithm:
                    <http://thedatahub.org/dataset/sears>;
 .
 <component/1/1>
-   a centrifuge:Primary;
+   a centrifuge:Primary, prov:Collection;
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/rkb-explorer-dblp>;
 .
 <component/1/2>
-   a centrifuge:Secondary;
+   a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/eu-agencies-bodies>
 .
 <component/1/3>
-   a centrifuge:Secondary;
+   a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/normesh>
 .
 <component/1/4>
-   a centrifuge:Secondary;
+   a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/productontology>
 .
 <component/1/5>
-   a centrifuge:Secondary;
+   a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
