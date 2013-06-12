@@ -10,7 +10,18 @@ The page describes a graph clustering and layout algorithm.
 
 #### Centrifuge concept
 
-The Centrifuge algorithm applies to arbitrary graph structures. Its output reflects the connectivity of the nodes within the graph. The algorithm determines a set of [spanning trees](http://en.wikipedia.org/wiki/Spanning_tree) rooted at a _delegate_ for each [connected component](http://en.wikipedia.org/wiki/Connected_component_(graph_theory)).
+The Centrifuge algorithm applies to arbitrary graph structures and its output reflects the connectivity of the nodes within the graph. The algorithm determines a set of [spanning trees](http://en.wikipedia.org/wiki/Spanning_tree) rooted at a _delegate_ for each [connected component](http://en.wikipedia.org/wiki/Connected_component_(graph_theory)).
+
+```
+define centrifuge(G):
+   for each connected component C of G:
+      determine delegate node N in C
+      reduce C by removing N and its neighborhood
+      centrifuge(C)
+```
+
+* __Choosing a delegate__ can be user defined based. The naive default is to select the most connected node.
+* __Removing N's neighborhood__ can be user-defined. The naive default is to remove all of N's edges.
 
 #### Centrifuge implementation
 
