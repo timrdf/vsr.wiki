@@ -21,8 +21,8 @@ define centrifuge(G):
       centrifuge(C')
 ```
 
-* __Choosing a delegate__ can be user defined based. The naive default is to select the most connected node.
-* __Removing N's neighborhood__ can be user-defined. The naive default is to remove all of N's edges.
+* __Choosing a delegate__ can be a user defined function. The naive default is to select the most connected node.
+* __Removing N's neighborhood__ can be a user-defined function. The naive default is to remove all of N's edges.
 
 #### Centrifuge implementation
 
