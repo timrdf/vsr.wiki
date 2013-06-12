@@ -32,6 +32,29 @@ The name of this algorithm is inspired by the physical properties of the content
 Centrifuge is implemented in the Java package `edu.rpi.tw.visualization.graph.layout.centrifuge` (in [src/java](https://github.com/timrdf/vsr/tree/master/src/java) and [vsr.jar](https://github.com/timrdf/vsr/blob/master/lib/vsr.jar))
 * `edu.rpi.tw.visualization.graph.layout.centrifuge.Centrifuge` contains the main method which takes as a single argument the file path to the RDF file containing the [void:Linkset](http://www.w3.org/TR/void/#linkset) assertions.
 
+##### Applied to void:Linksets
+
+The following SPARQL query is used to create the in-memory Blueprints graph:
+
+```
+select distinct ?linkset ?dataset ?triples ?overlap ?target
+where {
+    ?dataset
+       a datafaqs:CKANDataset;
+       void:subset ?linkset;
+    .
+    optional{ ?dataset tag:taggedWithTag ?tag     }
+    optional{ ?dataset void:triples      ?triples }
+    
+    ?linkset 
+       void:target  ?target;
+       void:triples ?overlap;
+    .
+    ?target a datafaqs:CKANDataset .
+    filter(?dataset != ?target)
+}
+```
+
 #### Modeling the Clusters 
 How to model the output of the centrifuge clustering algorithm:
 
