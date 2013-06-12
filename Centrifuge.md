@@ -55,7 +55,7 @@ where {
 }
 ```
 
-<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/centrifuge/querylet-blueprints-mapping.png"/>
+<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/centrifuge/querylet-blueprints-mapping.png" width="70%"/>
 
 #### Modeling the Clusters 
 How to model the output of the centrifuge clustering algorithm:
