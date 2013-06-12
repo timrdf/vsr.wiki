@@ -61,8 +61,7 @@ where {
 
 * `List<Component>` = [decompose(Graph)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L49)
     * `List<Component>` = [decompose(Graph, 0, "component")](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L64)
-        * `Set<String> paths` = [findComponents(graph, removalDepth, previousComponent)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L132)
-        * for each path:
+        * for each `Set<String> paths` = [findComponents(graph, removalDepth, previousComponent)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L132)
             * `Vertex` = [findDelegate(graph, path)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L204);
 
 #### Modeling the Clusters 
