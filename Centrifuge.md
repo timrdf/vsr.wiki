@@ -79,7 +79,7 @@ How to model the output of the centrifuge clustering algorithm:
 <component/1>
    a vsr:Root, prov:Collection;
    centrifuge:depth 0;
-   dcterms:hasPart <http://datahub.io/dataset/dbpedia>, # typed centrifuge:Primary below.
+   dcterms:hasPart <http://datahub.io/dataset/dbpedia>, # typed centrifuge:Primary                   below.
                    <component/1/1>,                     # typed centrifuge:Primary   prov:Collection below.
                    <component/1/2>,                     # typed centrifuge:Secondary prov:Collection below.
                    <component/1/3>,                     # typed centrifuge:Secondary prov:Collection below.
