@@ -83,6 +83,27 @@ How to model the output of the centrifuge clustering algorithm:
                    <component/1/4>,
                    <component/1/5>,
 .
+<component/1/1>
+   a centrifuge:Primary;
+.
+<http://thedatahub.org/dataset/rkb-explorer-dblp>
+   dcterms:isPartof <component/1/1>;
+.
+<http://thedatahub.org/dataset/eu-agencies-bodies>
+   dcterms:isPartof <component/1/2;
+.
+<http://thedatahub.org/dataset/normesh>
+   dcterms:isPartof <component/1/3;
+.
+<http://thedatahub.org/dataset/productontology>
+   dcterms:isPartof <component/1/4;
+.
+<http://thedatahub.org/dataset/doapspace>
+   dcterms:isPartof <component/1/5;
+.
+
+
+
 <http://datahub.io/dataset/linked-crunchbase>
    dcterms:isPartOf <component/1/global-leafs>;
    # The removal of component 1's delegate would always isolate this dataset.
