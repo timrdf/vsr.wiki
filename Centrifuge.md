@@ -110,6 +110,9 @@ How to model the output of the centrifuge clustering algorithm:
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
+<http://datahub.io/dataset/dbpedia>
+   a centrifuge:Primary;
+.
 <http://thedatahub.org/dataset/fao-geopolitical-ontology>
    a centrifuge:Secondary;
 .
