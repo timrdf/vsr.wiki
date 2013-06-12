@@ -71,6 +71,9 @@ where {
 How to model the output of the centrifuge clustering algorithm:
 
 ```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix vsr:     <http://purl.org/twc/vocab/vsr#> .
 @base <http://datafaqs.tw.rpi.edu/source/datafaqs/dataset/how-o-is-lod/version/2013-06-04/>
 
 <component/1>
