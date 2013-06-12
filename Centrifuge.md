@@ -73,11 +73,9 @@ How to model the output of the centrifuge clustering algorithm:
 ```
 @base <http://datafaqs.tw.rpi.edu/source/datafaqs/dataset/how-o-is-lod/version/2013-06-04/>
 
-<http://datahub.io/dataset/dbpedia>
-   dcterms:isPartof <component/1>;
-.
 <component/1>
-   dcterms:hasPart <component/1/1>,
+   dcterms:hasPart <http://datahub.io/dataset/dbpedia>,
+                   <component/1/1>,
                    <component/1/2>,
                    <component/1/3>,
                    <component/1/4>,
@@ -85,21 +83,19 @@ How to model the output of the centrifuge clustering algorithm:
 .
 <component/1/1>
    a centrifuge:Primary;
+   dcterms:hasPart <http://thedatahub.org/dataset/rkb-explorer-dblp>;
 .
-<http://thedatahub.org/dataset/rkb-explorer-dblp>
-   dcterms:isPartof <component/1/1>;
+<component/1/2>
+   dcterms:hasPart <http://thedatahub.org/dataset/eu-agencies-bodies>
 .
-<http://thedatahub.org/dataset/eu-agencies-bodies>
-   dcterms:isPartof <component/1/2;
+<component/1/3>
+   dcterms:hasPart <http://thedatahub.org/dataset/normesh>
 .
-<http://thedatahub.org/dataset/normesh>
-   dcterms:isPartof <component/1/3;
+<component/1/4>
+   dcterms:hasPart <http://thedatahub.org/dataset/productontology>
 .
-<http://thedatahub.org/dataset/productontology>
-   dcterms:isPartof <component/1/4;
-.
-<http://thedatahub.org/dataset/doapspace>
-   dcterms:isPartof <component/1/5;
+<component/1/5>
+   dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
 
 
