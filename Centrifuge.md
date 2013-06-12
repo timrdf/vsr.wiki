@@ -86,15 +86,19 @@ How to model the output of the centrifuge clustering algorithm:
    dcterms:hasPart <http://thedatahub.org/dataset/rkb-explorer-dblp>;
 .
 <component/1/2>
+   a centrifuge:Secondary;
    dcterms:hasPart <http://thedatahub.org/dataset/eu-agencies-bodies>
 .
 <component/1/3>
+   a centrifuge:Secondary;
    dcterms:hasPart <http://thedatahub.org/dataset/normesh>
 .
 <component/1/4>
+   a centrifuge:Secondary;
    dcterms:hasPart <http://thedatahub.org/dataset/productontology>
 .
 <component/1/5>
+   a centrifuge:Secondary;
    dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
 
