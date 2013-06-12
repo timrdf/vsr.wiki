@@ -57,6 +57,11 @@ where {
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/centrifuge/querylet-blueprints-mapping.png" width="50%"/>
 
+##### Implementation call stack
+
+* [decompose(Graph)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L49)
+    * [decompose(Graph, 0, "component")](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L64)
+
 #### Modeling the Clusters 
 How to model the output of the centrifuge clustering algorithm:
 
