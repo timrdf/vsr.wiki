@@ -71,8 +71,17 @@ where {
 How to model the output of the centrifuge clustering algorithm:
 
 ```
+@base <http://datafaqs.tw.rpi.edu/source/datafaqs/dataset/how-o-is-lod/version/2013-06-04/>
+
 <http://datahub.io/dataset/dbpedia>
    dcterms:isPartof <component/1>;
+.
+<component/1>
+   dcterms:hasPart <component/1/1>,
+                   <component/1/2>,
+                   <component/1/3>,
+                   <component/1/4>,
+                   <component/1/5>,
 .
 <http://datahub.io/dataset/linked-crunchbase>
    dcterms:isPartOf <component/1/global-leafs>;
