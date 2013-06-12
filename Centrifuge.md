@@ -8,6 +8,10 @@ The page describes a graph clustering and layout algorithm.
 
 ### Let's get to it
 
+#### Centrifuge concept
+
+The Centrifuge algorithm applies to arbitrary graph structures. Its output reflects the connectivity of the nodes within the graph. The algorithm determines a set of [spanning trees](http://en.wikipedia.org/wiki/Spanning_tree) rooted at a _delegate_ for each [connected component](http://en.wikipedia.org/wiki/Connected_component_(graph_theory)).
+
 #### Centrifuge implementation
 
 Centrifuge is implemented in the Java package `edu.rpi.tw.visualization.graph.layout.centrifuge` (in [src/java](https://github.com/timrdf/vsr/tree/master/src/java) and [vsr.jar](https://github.com/timrdf/vsr/blob/master/lib/vsr.jar))
