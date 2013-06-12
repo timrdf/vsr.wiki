@@ -79,14 +79,14 @@ How to model the output of the centrifuge clustering algorithm:
 <component/1>
    a vsr:Root, prov:Collection;
    centrifuge:depth 0;
-   dcterms:hasPart <http://datahub.io/dataset/dbpedia>, # typed centrifuge:Primary                   below.
-                   <component/1/1>,                     # typed centrifuge:Primary   prov:Collection below.
+   prov:specializationOf <http://datahub.io/dataset/dbpedia>;
+   dcterms:hasPart <component/1/1>,                     # typed centrifuge:Primary   prov:Collection below.
                    <component/1/2>,                     # typed centrifuge:Secondary prov:Collection below.
                    <component/1/3>,                     # typed centrifuge:Secondary prov:Collection below.
                    <component/1/4>,                     # typed centrifuge:Secondary prov:Collection below.
                    <component/1/5>,                     # typed centrifuge:Secondary prov:Collection below.
-                   <http://thedatahub.org/dataset/fao-geopolitical-ontology>, # typed centrifuge:Secondary below.
-                   <http://thedatahub.org/dataset/sears>;                     # typed centrifuge:Secondary below.
+                   <http://thedatahub.org/dataset/fao-geopolitical-ontology>,
+                   <http://thedatahub.org/dataset/sears>;
 . 
 <component/1/1>
    a centrifuge:Primary, prov:Collection;
@@ -113,17 +113,6 @@ How to model the output of the centrifuge clustering algorithm:
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
-<http://datahub.io/dataset/dbpedia>
-   a centrifuge:Primary;
-.
-<http://thedatahub.org/dataset/fao-geopolitical-ontology>
-   a centrifuge:Secondary;
-.
-<http://thedatahub.org/dataset/sears>
-   a centrifuge:Secondary;
-.
-
-
 
 
 <http://datahub.io/dataset/linked-crunchbase>
