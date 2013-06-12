@@ -82,6 +82,8 @@ How to model the output of the centrifuge clustering algorithm:
                    <component/1/3>,
                    <component/1/4>,
                    <component/1/5>,
+                   <http://thedatahub.org/dataset/fao-geopolitical-ontology>,
+                   <http://thedatahub.org/dataset/sears>;
 .
 <component/1/1>
    a centrifuge:Primary;
@@ -108,6 +110,13 @@ How to model the output of the centrifuge clustering algorithm:
    centrifuge:depth 1;
    dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
 .
+<http://thedatahub.org/dataset/fao-geopolitical-ontology>
+   a centrifuge:Secondary;
+.
+<http://thedatahub.org/dataset/sears>;
+   a centrifuge:Secondary;
+.
+
 
 
 
