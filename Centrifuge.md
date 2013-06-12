@@ -34,7 +34,7 @@ Centrifuge is implemented in the Java package `edu.rpi.tw.visualization.graph.la
 
 ##### Applied to void:Linksets
 
-The following SPARQL query is used to create the in-memory Blueprints graph:
+The following SPARQL query is used to create the in-memory Blueprints graph, which is illustrated below in pink.
 
 ```
 select distinct ?linkset ?dataset ?triples ?overlap ?target
