@@ -15,9 +15,9 @@ The Centrifuge algorithm applies to arbitrary graph structures and its output re
 ```
 define centrifuge(G):
    for each connected component C of G:
-      determine C's delegate node N
-      reduce C by removing N and its neighborhood
-      centrifuge(C)
+      N := delegate(C)  # determine C's delegate node N
+      C' := reduce(C,N) # reduce C by removing N and its neighborhood
+      centrifuge(C')
 ```
 
 * __Choosing a delegate__ can be user defined based. The naive default is to select the most connected node.
