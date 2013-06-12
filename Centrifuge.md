@@ -79,15 +79,15 @@ How to model the output of the centrifuge clustering algorithm:
 <component/1>
    a vsr:Root, prov:Collection;
    centrifuge:depth 0;
-   dcterms:hasPart <http://datahub.io/dataset/dbpedia>,
+   dcterms:hasPart <http://datahub.io/dataset/dbpedia>, # typed centrifuge:Primary below.
                    <component/1/1>,
                    <component/1/2>,
                    <component/1/3>,
                    <component/1/4>,
                    <component/1/5>,
-                   <http://thedatahub.org/dataset/fao-geopolitical-ontology>,
-                   <http://thedatahub.org/dataset/sears>;
-.
+                   <http://thedatahub.org/dataset/fao-geopolitical-ontology>, # typed centrifuge:Secondary below.
+                   <http://thedatahub.org/dataset/sears>;                     # typed centrifuge:Secondary below.
+. 
 <component/1/1>
    a centrifuge:Primary, prov:Collection;
    centrifuge:depth 1;
