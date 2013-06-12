@@ -91,28 +91,32 @@ How to model the output of the centrifuge clustering algorithm:
 <component/1/1>
    a centrifuge:Primary, prov:Collection;
    centrifuge:depth 1;
-   dcterms:hasPart <http://thedatahub.org/dataset/rkb-explorer-dblp>;
+   prov:specializationOf <http://thedatahub.org/dataset/rkb-explorer-dblp>;
 .
 <component/1/2>
    a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
-   dcterms:hasPart <http://thedatahub.org/dataset/eu-agencies-bodies>
+   prov:specializationOf <http://thedatahub.org/dataset/eu-agencies-bodies>
 .
 <component/1/3>
    a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
-   dcterms:hasPart <http://thedatahub.org/dataset/normesh>
+   prov:specializationOf <http://thedatahub.org/dataset/normesh>
 .
 <component/1/4>
    a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
-   dcterms:hasPart <http://thedatahub.org/dataset/productontology>
+   prov:specializationOf <http://thedatahub.org/dataset/productontology>
 .
 <component/1/5>
    a centrifuge:Secondary, prov:Collection;
    centrifuge:depth 1;
-   dcterms:hasPart <http://thedatahub.org/dataset/doapspace>
+   prov:specializationOf <http://thedatahub.org/dataset/doapspace>
 .
+
+
+
+
 
 
 <http://datahub.io/dataset/linked-crunchbase>
