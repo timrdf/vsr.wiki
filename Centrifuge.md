@@ -119,7 +119,7 @@ How to model the output of the centrifuge clustering algorithm:
 <http://thedatahub.org/dataset/fao-geopolitical-ontology>
    a centrifuge:Secondary;
 .
-<http://thedatahub.org/dataset/sears>;
+<http://thedatahub.org/dataset/sears>
    a centrifuge:Secondary;
 .
 
