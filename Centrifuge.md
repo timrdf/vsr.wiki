@@ -59,9 +59,9 @@ where {
 
 ##### Implementation call stack
 
-* [decompose(Graph)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L49)
-    * [decompose(Graph, 0, "component")](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L64)
-        * [findComponents(graph, removalDepth, previousComponent)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L132)
+* `List<Component>` = [decompose(Graph)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L49)
+    * `List<Component>` = [decompose(Graph, 0, "component")](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L64)
+        * `Set<String> paths` = [findComponents(graph, removalDepth, previousComponent)](https://github.com/timrdf/vsr/blob/master/src/java/edu/rpi/tw/visualization/graph/layout/centrifuge/Centrifuge.java#L132)
 
 #### Modeling the Clusters 
 How to model the output of the centrifuge clustering algorithm:
