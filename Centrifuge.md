@@ -78,7 +78,7 @@ How to model the output of the centrifuge clustering algorithm:
 
 <component/1>
    a vsr:Root, prov:Collection;
-   centrifuge:depth 0;
+   vsr:depth 0;
    prov:specializationOf <http://datahub.io/dataset/dbpedia>;
    dcterms:hasPart       <component/1/1>,                     # typed centrifuge:Primary   prov:Collection below.
                          <component/1/2>,                     # typed centrifuge:Secondary prov:Collection below.
@@ -90,27 +90,27 @@ How to model the output of the centrifuge clustering algorithm:
 . 
 <component/1/1>
    a centrifuge:Primary, prov:Collection;
-   centrifuge:depth 1;
+   vsr:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/rkb-explorer-dblp>;
 .
 <component/1/2>
    a centrifuge:Secondary, prov:Collection;
-   centrifuge:depth 1;
+   vsr:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/eu-agencies-bodies>
 .
 <component/1/3>
    a centrifuge:Secondary, prov:Collection;
-   centrifuge:depth 1;
+   vsr:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/normesh>
 .
 <component/1/4>
    a centrifuge:Secondary, prov:Collection;
-   centrifuge:depth 1;
+   vsr:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/productontology>
 .
 <component/1/5>
    a centrifuge:Secondary, prov:Collection;
-   centrifuge:depth 1;
+   vsr:depth 1;
    prov:specializationOf <http://thedatahub.org/dataset/doapspace>
 .
 ```
