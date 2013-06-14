@@ -1,3 +1,5 @@
+[Visualisation Ontology (VISO)](http://141.76.68.42/docu/main/index.html) 0.5 Jan Polowinski (jan.polowinski at tu-dresden.de) and Martin Voigt
+
 http://timharford.com/2013/05/misinformation-can-be-beautiful-too/
 
 Ontology namespace <http://purl.org/twc/vsr/ontology>
