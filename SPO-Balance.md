@@ -34,6 +34,8 @@ where:
 ( version: 2013-Apr-03 )
 ```
 
+[SPARQLRepository](http://www.openrdf.org/doc/sesame2/api/org/openrdf/repository/sparql/SPARQLRepository.html)
+
 #### Summary description
 
 Sketch of the summarization description. The implementation does it slightly differently.
