@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page describes the concept and implementation of a technique to summarize arbitrary RDF graphs.
+This page describes the concept and implementation of a technique to summarize arbitrary RDF graphs. We'll summarize the named graphs in http://ieeevis.tw.rpi.edu/sparql as a running example.
 
 ### Let's get to it!
 
