@@ -5,7 +5,16 @@
 
 ### What we will cover
 
+This page describes the concept and implementation of a technique to summarize arbitrary RDF graphs.
+
 ### Let's get to it!
+
+
+#### Invoking the summarizer
+
+[vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh)
+
+#### Summary description
 
 Sketch of the summarization description. The implementation does it slightly differently.
 
