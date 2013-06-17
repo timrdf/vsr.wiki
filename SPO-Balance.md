@@ -12,7 +12,9 @@ This page describes the concept and implementation of a technique to summarize a
 
 #### Invoking the summarizer
 
-[vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh)
+[vsr-spo-balance.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-spo-balance.sh) wraps the Java invocation using the [situate shell paths pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/situate-shell-paths-pattern).
+
+In a separate [Prizms](https://github.com/timrdf/prizms/wiki) node, we set up the dataset "sparql" with source "ieeevis-tw-rpi-edu" at directory `data/source/ieeevis-tw-rpi-edu/sparql`.
 
 #### Summary description
 
