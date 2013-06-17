@@ -16,6 +16,24 @@ This page describes the concept and implementation of a technique to summarize a
 
 In a separate [Prizms](https://github.com/timrdf/prizms/wiki) node, we set up the dataset "sparql" with source "ieeevis-tw-rpi-edu" at directory `data/source/ieeevis-tw-rpi-edu/sparql`.
 
+```
+bash-3.2$ vsr-spo-balance.sh 
+usage: RepositorySummarizer { -(sysin) [reportURI | .] |
+                              -r(emote) serverURL repositoryID <reportURI | .> [context-to-summarize ...] |
+                              -d(irectory) path/to/sesame-native-dir/ [context-to-summarize ...] |
+                              -f(ile) path/to/a.rdf <reportURI | .> }
+where:
+   -(sysin):     Summarize the RDF on standard in; print summary report to standard out.
+                 If reportURI or . are provided, print TRiG instead of RDF/XML.
+   -r(remote):   Summarize listed specimenContexts in repositoryID at serverURL. 
+                 If no specimenContexts listed, summarize all contexts in repository.
+   -d(irectory): Summarize listed specimenContexts in sesame native directory. 
+                 If no specimenContexts listed, summarize all contexts in directory.
+   -f(ile):      Summarize the RDF in file; print summary report to standard out.
+
+( version: 2013-Apr-03 )
+```
+
 #### Summary description
 
 Sketch of the summarization description. The implementation does it slightly differently.
