@@ -117,4 +117,4 @@ How to model the output of the centrifuge clustering algorithm:
 
 ### What is next
 
-* Apply to Reactome; it's part of bio2rdf
+* Apply to [Reactome](http://datahub.io/dataset/bio2rdf-reactome/resource/de056b9f-6362-4d9d-b567-f3b7e097a226); it's part of bio2rdf
