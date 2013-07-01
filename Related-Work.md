@@ -1,6 +1,7 @@
 
-
 [Visualisation Ontology (VISO)](http://141.76.68.42/docu/main/index.html) 0.5 Jan Polowinski (jan.polowinski at tu-dresden.de) and Martin Voigt [semvis](http://www-st.inf.tu-dresden.de/semvis/) [blog](http://www-st.inf.tu-dresden.de/semvis/blog/)
+
+[w3c thread](http://lists.w3.org/Archives/Public/semantic-web/2013Jun/0181.html) on SW Graphical Notation
 
 http://timharford.com/2013/05/misinformation-can-be-beautiful-too/
 
