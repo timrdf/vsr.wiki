@@ -3,6 +3,7 @@
 * [[General Strategies for Visualizing RDF Graphs]]
 * [Naming sparql service description's sd:NamedGraph](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description's-sd:NamedGraph)
 
+
 ### What we will cover
 
 This page describes the concept and implementation of a technique to summarize arbitrary RDF graphs. We'll summarize the named graphs in http://ieeevis.tw.rpi.edu/sparql as a running example.
@@ -99,3 +100,5 @@ where:
 ```
 
 ### What is next
+
+* [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) is a spanning-tree based graph layout algorithm for void:Linkset-type graphs. It can be generalized to arbitrary graphs, but we'll get there...
