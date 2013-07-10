@@ -2,7 +2,7 @@
 
 * [[General Strategies for Visualizing RDF Graphs]]
 * [Naming sparql service description's sd:NamedGraph](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description's-sd:NamedGraph)
-
+* SPO Balance summaries can be used to derive [[Centrifuge]]-able graph layouts.
 
 ### What we will cover
 
