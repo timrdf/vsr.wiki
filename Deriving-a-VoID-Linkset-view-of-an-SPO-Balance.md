@@ -60,4 +60,4 @@ produces:
 
 ### What is next
 
-* VoID Linkset information can be [[Centrifuge]d to get a graph layout.
+* VoID Linkset information can be [[Centrifuge]]d to get a graph layout.
