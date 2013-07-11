@@ -40,3 +40,20 @@ This page describes how to compute a VoID Linkset description of the Named Graph
             conn.commit();
          }
 ```
+
+produces:
+
+```
+<.../http_ieeevis_tw_rpi_edu_lam-2012-evaluations-2-categories/spo>
+    void:subset [
+        void:target <.../http_ieeevis_tw_rpi_edu_lam-2012-evaluations-2-categories/spo>,
+          <.../http_ieeevis_tw_rpi_edu_source_ieeevis-tw-rpi-edu_dataset_vsr-semantic-graphic-search_version_2013-Apr-02_ac4615b3ef1eed5c66fe07f3b10d66f8/spo> ;
+        void:triples "1152"^^xsd:int ;
+        a void:Linkset
+    ], [
+        void:target <.../http_ieeevis_tw_rpi_edu_lam-2012-evaluations-2-categories/spo>, 
+<.../http_ieeevis_tw_rpi_edu_source_datahub_io_dataset_vis-evaluation-methods-in-2005-2007-infovis-and-2006-2007-vast-papers_version_2013-Mar-22/spo> ;
+        void:triples "114"^^xsd:int ;
+        a void:Linkset
+    ],
+```
