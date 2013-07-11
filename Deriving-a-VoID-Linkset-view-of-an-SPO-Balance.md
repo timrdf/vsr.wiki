@@ -12,7 +12,7 @@ This page describes how to compute a VoID Linkset description of the Named Graph
 
 * VoID Linkset views can be arranged using [[Centrifuge]] graph layout algorithm.
 
-First, find the subjects of sio:has-member:
+First, find the subjects of sio:has-member for a single SPO balance:
 
 ```
 ...http_ieeevis_tw_rpi_edu_lam-2012-evaluations-2-categories/spo/p>                                                                                                                                                                      
