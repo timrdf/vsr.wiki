@@ -101,5 +101,5 @@ where:
 
 ### What is next
 
-* [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) is a spanning-tree based graph layout algorithm for void:Linkset-type graphs. It can be generalized to arbitrary graphs, but we'll get there...
 * [[Deriving a VoID Linkset view of an SPO Balance]]
+* [Centrifuge](https://github.com/timrdf/vsr/wiki/Centrifuge) is a spanning-tree based graph layout algorithm for void:Linkset-type graphs. It can be generalized to arbitrary graphs, but we'll get there...
