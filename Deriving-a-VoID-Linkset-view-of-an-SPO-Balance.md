@@ -9,3 +9,5 @@ This page describes how to compute a VoID Linkset description of the Named Graph
 
 
 ### What is next
+
+* VoID Linkset views can be arranged using [[Centrifuge]] graph layout algorithm.
