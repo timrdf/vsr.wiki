@@ -1,1 +1,1 @@
-Linked Open Colors was a [public-lod@w3.org April Fools Joke](http://lists.w3.org/Archives/Public/public-lod/2011Apr/0003.html) in 2011.
+Linked Open Colors was [announced on public-lod@w3.org](http://lists.w3.org/Archives/Public/public-lod/2011Apr/0003.html) on April Fools Day 2011.
