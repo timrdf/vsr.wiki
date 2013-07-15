@@ -1,1 +1,1 @@
-Linked Open Colors was [announced on public-lod@w3.org](http://lists.w3.org/Archives/Public/public-lod/2011Apr/0003.html) on April Fools Day 2011. But, for those of us who are inte
+Linked Open Colors was [announced](http://lists.w3.org/Archives/Public/public-lod/2011Apr/0003.html) on April Fools Day 2011. But, for those of us who are inte
