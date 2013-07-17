@@ -34,5 +34,20 @@ See how these two sets relate within the graph.
 
 #### Example 3: Datahub dataset to its dump file
 
-How does http://datahub.io/dataset/twc-ieeevis relate to
-http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/ieeevis-tw-rpi-edu.nt.gz in a 1,130,030 triple, 4-dataset-union RDF graph? It should be void:dataDump, but the SPARQL query does not return results.
+Two target resource sets:
+
+* The instance http://datahub.io/dataset/twc-ieeevis
+* The instance http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/ieeevis-tw-rpi-edu.nt.gz
+
+Context: Four datasets with overlapping resources:
+
+A 1,130,030 triple union of the following RDF graphs:
+
+* how-o-is-lod crawl, 
+* SPO Balance against ieeevis.tw.rpi.edu/sparql, 
+* Centrifuge's clustering, and 
+* Centrifuge's tablized embedding.
+
+Objective:
+
+The two resources should relate via void:dataDump, but the SPARQL query does not return results. So, we need to see how they actually are related.
