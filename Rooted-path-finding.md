@@ -13,6 +13,7 @@ Two target resource sets:
 
 Objective: 
 
+Review all paths from the sd:NamedGraphs to the objects of sio:has-member, choose the subset of paths desired, and build a query for a service to construct a void:Linkset graph from the [[SPO Balance]] summary.
 
 #### Example 2: Two-level SPO Balance navigation
 
