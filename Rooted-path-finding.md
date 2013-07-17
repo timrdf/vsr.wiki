@@ -52,3 +52,19 @@ A 1,130,030 triple union of the following RDF graphs:
 Objective:
 
 The two resources should relate via void:dataDump, but the SPARQL query does not return results. So, we need to see how they actually are related.
+
+Answer:
+
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX dcat:     <http://www.w3.org/ns/dcat#>
+PREFIX void:     <http://rdfs.org/ns/void#>
+
+SELECT ?dataset ?type ?dump
+WHERE {
+  #?dataset a ?type; void:dataDump ?dump .
+  ?dataset dcat:distribution [ dcat:accessURL ?dump; dcterms:format [ rdfs:label "application/x-ntriples"; ] ] .
+}
+```
