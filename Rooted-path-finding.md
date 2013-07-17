@@ -1,3 +1,7 @@
+### What we will cover
+
+This page enumerates some examples of a common problem to understand how two resource sets relate within a large RDF graph.
+
 #### Example 1: Constructing void:Linksets from SPO Balance summaries
 
 One dataset: SPO Balance of the exemplar dataset
