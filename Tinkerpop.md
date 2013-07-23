@@ -63,3 +63,4 @@ GraphSail makes any of a number of compatible graph databases, such as TinkerGra
 ### What is next
 
 * We implemented [[Centrifuge]] using Blueprints.
+* [blog post](https://notebooks.dataone.org/pbase/week-4-more-on-cypher-queries-and-its-comparison-with-other-graph-query-languages/#comment-2161) about querying provenance in Gremlin vs. Neo4j's Cypher query language.
