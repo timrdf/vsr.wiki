@@ -1,5 +1,7 @@
 http://infogr.am/
 
+[Data Visualization Semantics](http://fellinlovewithdata.com/reflections/data-visualization-semantics?utm_content=buffer833ce&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer) -Enrico Bertini
+
 "No interpretation can happen if we don't connect what we see w/info already in our head", [Jen Christiansen](https://twitter.com/christiansenjen/status/357117987167289344)
 
 [Visualisation Ontology (VISO)](http://141.76.68.42/docu/main/index.html) 0.5 Jan Polowinski (jan.polowinski at tu-dresden.de) and Martin Voigt [semvis](http://www-st.inf.tu-dresden.de/semvis/) [blog](http://www-st.inf.tu-dresden.de/semvis/blog/)
