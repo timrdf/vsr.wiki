@@ -2,12 +2,42 @@ Visual Strategies for RDF
 
 Concepts:
 
+* [[Semantic User Interfaces]]
 * Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](General Strategies for Visualizing RDF Graphs).
+* [[Pixel metadata]]
+* [[Recovering Data from View]]
+
+Tasks and techniques:
+
+* [[Characterizing a list of RDF node URIs]]
+* [[Centrifuge]]
+* [[Rooted path finding]]
+* [[SPO Balance]]
+* [[TiNG Triples in Named Graph]]
 
 Rubber, meet road:
 
 * [[Installing VSR]]
 * Implementing a new visual strategy: [[vsr2.xsl]]
 * Implementing a new target graphical format: [[2grph.xsl]]
-* [[Invoking Java from XSLT using saxonb9 1 0 8j]]
 * See the pile of [pages](https://github.com/timrdf/vsr/wiki/_pages)
+* [[Deriving a VoID Linkset view of an SPO Balance]]
+* [[Provenance Capture in vsr2.xsl]]
+
+Dependencies:
+
+* [[XSLTdoc]]
+* [[Invoking Java from XSLT using saxonb9 1 0 8j]]
+* [[Tinkerpop]]
+
+[[Related work]]:
+
+* [[Discourse ontologies]]
+* [[d3]]
+* [[Human Participant Evaluation]]
+* [[Linked Open Colors]]
+* [[Ontology presentation techniques]]
+* [[RDFa]]
+* [[Semantic Information Theory]]
+* [[VisTrails]]
+* [[Visualization techniques in d3]]
