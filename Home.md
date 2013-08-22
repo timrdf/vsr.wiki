@@ -10,10 +10,10 @@ Visual Strategies for RDF
 
 #### Tasks and techniques:
 
-* [[Characterizing a list of RDF node URIs]]
-* [[Centrifuge]]
+* [[Characterizing a list of RDF node URIs]] - what to do if all you have is a list of URIs.
+* [[SPO Balance]] - Creating RDF graph glyphs using topologically-based resource and predicate partitioning.
+* [[Centrifuge]] - 
 * [[Rooted path finding]]
-* [[SPO Balance]]
 * [[TiNG Triples in Named Graph]]
 
 #### Rubber, meet road:
