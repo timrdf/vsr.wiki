@@ -32,11 +32,10 @@ Visual Strategies for RDF
 #### [[Related work]]:
 
 * [[Discourse ontologies]]
-* [[d3]]
+* [[d3]] / [[Visualization techniques in d3]]
 * [[Human Participant Evaluation]]
 * [[Linked Open Colors]]
 * [[Ontology presentation techniques]]
 * [[RDFa]]
 * [[Semantic Information Theory]]
 * [[VisTrails]]
-* [[Visualization techniques in d3]]
