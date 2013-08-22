@@ -3,7 +3,6 @@ Visual Strategies for RDF
 #### Concepts
 
 * COLD 2013 paper: [Content-preserving Graphics](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supplemental-Material)
-* Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](https://github.com/timrdf/vsr/wiki/General-Strategies-for-Visualizing-RDF-Graphs).
 * [[Semantic User Interfaces]] / [[Pixel metadata]]
 
 #### Tasks and techniques:
@@ -17,6 +16,7 @@ Visual Strategies for RDF
 #### Rubber, meet road:
 
 * [[Installing VSR]]
+* Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](https://github.com/timrdf/vsr/wiki/General-Strategies-for-Visualizing-RDF-Graphs).
 * Implementing a new visual strategy: [[vsr2.xsl]] 
 * [Provenance capture](https://github.com/timrdf/vsr/wiki/Provenance-Capture-in-vsr2.xsl)
 * Implementing a new target graphical format: [[2grph.xsl]]
