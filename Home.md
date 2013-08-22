@@ -4,7 +4,7 @@ Visual Strategies for RDF
 
 * COLD 2013 paper: [Content-preserving Graphics](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supplemental-Material)
 * [[Semantic User Interfaces]]
-* Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](General Strategies for Visualizing RDF Graphs).
+* Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](https://github.com/timrdf/vsr/wiki/General-Strategies-for-Visualizing-RDF-Graphs).
 * [[Pixel metadata]]
 
 #### Tasks and techniques:
