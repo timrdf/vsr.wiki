@@ -1,7 +1,6 @@
 Visual Strategies for RDF
 
-### Concepts
-
+#### Concepts
 * [[Semantic User Interfaces]]
 * Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](General Strategies for Visualizing RDF Graphs).
 * [[Pixel metadata]]
