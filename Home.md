@@ -13,8 +13,8 @@ Visual Strategies for RDF
 * [[Characterizing a list of RDF node URIs]] - what to do if all you have is a list of URIs.
 * [[SPO Balance]] - Creating RDF graph glyphs using topologically-based resource and predicate partitioning.
 * [[Centrifuge]] - Minimum spanning tree and graph embedding by incrementally deleting connected components' delegates.
-* [[Rooted path finding]]
-* [[TiNG Triples in Named Graph]]
+* [[Rooted path finding]] - I have two nodes in an RDF graph, what's in between?
+* [[TiNG Triples in Named Graph]] - Looking at graph overlaps.
 
 #### Rubber, meet road:
 
