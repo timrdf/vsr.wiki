@@ -18,7 +18,7 @@ Visual Strategies for RDF
 #### Rubber, meet road:
 
 * [[Installing VSR]]
-* Implementing a new visual strategy: [[vsr2.xsl]] (and its [provenance capture](Provenance Capture in vsr2.xsl))
+* Implementing a new visual strategy: [[vsr2.xsl]] (and its [provenance capture](https://github.com/timrdf/vsr/wiki/Provenance-Capture-in-vsr2.xsl))
 * Implementing a new target graphical format: [[2grph.xsl]]
 * [[Recovering Data from View]]
 * [[Deriving a VoID Linkset view of an SPO Balance]]
