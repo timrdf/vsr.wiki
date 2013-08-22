@@ -5,14 +5,6 @@ Visual Strategies for RDF
 * COLD 2013 paper: [Content-preserving Graphics](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supplemental-Material)
 * [[Semantic User Interfaces]] / [[Pixel metadata]]
 
-#### Tasks and techniques:
-
-* [[Characterizing a list of RDF node URIs]] - what to do if all you have is a list of URIs.
-* [[SPO Balance]] - Creating RDF graph glyphs using topologically-based resource and predicate partitioning.
-* [[Centrifuge]] - Minimum spanning tree and graph embedding by incrementally deleting connected components' delegates.
-* [[Rooted path finding]] - I have two nodes in an RDF graph, what's in between?
-* [[TiNG Triples in Named Graph]] - Looking at graph overlaps.
-
 #### Rubber, meet road:
 
 * [[Installing VSR]]
@@ -22,6 +14,14 @@ Visual Strategies for RDF
 * Implementing a new target graphical format: [[2grph.xsl]]
 * [[Recovering Data from View]]
 * [[Deriving a VoID Linkset view of an SPO Balance]]
+
+#### Tasks and techniques:
+
+* [[Characterizing a list of RDF node URIs]] - what to do if all you have is a list of URIs.
+* [[SPO Balance]] - Creating RDF graph glyphs using topologically-based resource and predicate partitioning.
+* [[Centrifuge]] - Minimum spanning tree and graph embedding by incrementally deleting connected components' delegates.
+* [[Rooted path finding]] - I have two nodes in an RDF graph, what's in between?
+* [[TiNG Triples in Named Graph]] - Looking at graph overlaps.
 
 #### Dependencies:
 
