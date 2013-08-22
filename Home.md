@@ -6,7 +6,7 @@ Visual Strategies for RDF
 * [[Pixel metadata]]
 * [[Recovering Data from View]]
 
-### Tasks and techniques:
+#### Tasks and techniques:
 
 * [[Characterizing a list of RDF node URIs]]
 * [[Centrifuge]]
@@ -14,7 +14,7 @@ Visual Strategies for RDF
 * [[SPO Balance]]
 * [[TiNG Triples in Named Graph]]
 
-### Rubber, meet road:
+#### Rubber, meet road:
 
 * [[Installing VSR]]
 * Implementing a new visual strategy: [[vsr2.xsl]]
@@ -23,13 +23,13 @@ Visual Strategies for RDF
 * [[Deriving a VoID Linkset view of an SPO Balance]]
 * [[Provenance Capture in vsr2.xsl]]
 
-### Dependencies:
+#### Dependencies:
 
 * [[XSLTdoc]]
 * [[Invoking Java from XSLT using saxonb9 1 0 8j]]
 * [[Tinkerpop]]
 
-### [[Related work]]:
+#### [[Related work]]:
 
 * [[Discourse ontologies]]
 * [[d3]]
