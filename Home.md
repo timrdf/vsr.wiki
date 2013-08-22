@@ -6,7 +6,6 @@ Visual Strategies for RDF
 * [[Semantic User Interfaces]]
 * Simple visual strategies are created by placing the RDF input graph's classes and properties into [one of 26 groups](General Strategies for Visualizing RDF Graphs).
 * [[Pixel metadata]]
-* [[Recovering Data from View]]
 
 #### Tasks and techniques:
 
@@ -21,6 +20,7 @@ Visual Strategies for RDF
 * [[Installing VSR]]
 * Implementing a new visual strategy: [[vsr2.xsl]]
 * Implementing a new target graphical format: [[2grph.xsl]]
+* [[Recovering Data from View]]
 * [[Deriving a VoID Linkset view of an SPO Balance]]
 * [[Provenance Capture in vsr2.xsl]]
 
