@@ -1,3 +1,5 @@
+[A semantic framework for multimedia document adaptation](http://ijcai.org/Past%20Proceedings/IJCAI-2003/PDF/005.pdf)
+
 http://en.lodlive.it/
 
 http://infogr.am/
