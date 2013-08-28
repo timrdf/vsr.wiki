@@ -21,6 +21,7 @@ Visual Strategies for RDF
 * [Provenance capture](https://github.com/timrdf/vsr/wiki/Provenance-Capture-in-vsr2.xsl)
 * Implementing a new target graphical format: [[2grph.xsl]]
 * [[Recovering Data from View]]
+* [[Content augmentation]]
 * [[Deriving a VoID Linkset view of an SPO Balance]]
 
 #### Dependencies:
