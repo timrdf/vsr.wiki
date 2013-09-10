@@ -1,3 +1,5 @@
+Network motif simplification: glyphs for sub-graphs: [tweet](https://twitter.com/paldhous/status/335846571180711937), [blog](http://www.connectedaction.net/2013/05/06/dr-cody-dunne-speaks-about-network-motif-simplification-at-the-recent-chi-2013-conference-in-paris-france/), [blog](http://www.perceptualedge.com/blog/?p=1636).
+
 [A semantic framework for multimedia document adaptation](http://ijcai.org/Past%20Proceedings/IJCAI-2003/PDF/005.pdf)
 
 http://en.lodlive.it/
