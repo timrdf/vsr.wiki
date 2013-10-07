@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-How informative can we make a very large list of RDF node URIs (really, rdfs:Resources and owl:Things)? It's considering what we can do WITHOUT any edges between the nodes, having instead only the hierarchically-named nodes. Semantics "between the edges".
+How informative can we make a very large list of RDF node URIs (really, rdfs:Resources and owl:Things)? Consider what we can do WITHOUT any edges between the nodes, having instead only the hierarchically-named nodes. URI design encourages semantics "between the edges", so what techniques can we use to benefit from well-designed URIs?
 
 For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz)? What about them would you want to know, to start to make sense of the ones you care about? What could you do **without** the triples that relate them? [This](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) implements a [FAqT Service](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service) to determine some of the characteristics below:
 
