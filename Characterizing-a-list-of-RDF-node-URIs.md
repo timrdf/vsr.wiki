@@ -21,7 +21,8 @@ For example, how would you tackle a list of [1,061,789 RDF nodes](http://healthd
 
 #### Contextual characteristics
 
-* Does it [not] contain the string "thing_", "hospital-compare", etc.?
+* Does it [not] contain the string "thing_"? If so, it is likely to be a raw conversion from csv2rdf4lod. (Similarly for other tools)
+* Does it [not] contain the string "hospital-compare"? If so, it is likely part of a particular dataset.
 
 #### Relative characteristics 
 
