@@ -1,6 +1,6 @@
 ### What is first
 
-* RDF graphs
+* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road)
 
 ### What we will cover
 
