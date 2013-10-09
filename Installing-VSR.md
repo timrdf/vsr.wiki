@@ -35,3 +35,7 @@ Grab an RDF file to render graphically using one of [many visual strategies](htt
 curl -O http://dig.csail.mit.edu/2008/webdav/timbl/foaf.rdf
 vsr2grf.sh rdf graffle -w foaf.rdf 
 ```
+
+### What is next
+
+* [[General Strategies for Visualizing RDF Graphs]]
