@@ -11,7 +11,7 @@
 
 ### Let's get to it
 
-[src/vsr2grf.sh]():
+[bin/vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr2grf.sh):
 
 ```
 bash-3.2$ vsr2grf.sh --help
