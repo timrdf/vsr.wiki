@@ -38,4 +38,5 @@ vsr2grf.sh rdf graffle -w foaf.rdf
 
 ### What is next
 
+* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road)
 * [[General Strategies for Visualizing RDF Graphs]]
