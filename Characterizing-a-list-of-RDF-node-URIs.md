@@ -59,3 +59,8 @@ Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): http://purl
     * bte:DotGov rdfs:subClassOf bte:Domain .
     * bte:Purl
 * bte:HTTPURI, bte:MailToURI, bte:TagURI, bte:URN, bte:DiURI
+
+
+### What is next
+
+* [BTE Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) at DataFAQs wiki
