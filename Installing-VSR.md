@@ -1,3 +1,9 @@
+### What is first
+
+* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road)
+
+### Let's get to it
+
 First, get VSR's dependencies:
 
 ```
