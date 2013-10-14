@@ -3,7 +3,7 @@
 
 ### What we will cover
 
-This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) to an arbitrary (XML) file within a Java application.
+This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) to an arbitrary (XML) file ([e.g.](http://ieeevis.tw.rpi.edu/source/datahub.io/file/vis-seven-scenarios-codings/version/2013-Mar-08/manual/ScenarioPaperopencodingcleancopy.txt.xml.ttl.v6.graffle)) within a Java application.
 
 ### Let's get to it
 
