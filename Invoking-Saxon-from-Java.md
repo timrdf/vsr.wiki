@@ -3,7 +3,7 @@
 
 ### What we will cover
 
-Given an arbitrary XML file, how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) within a Java application?
+This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) to an arbitrary (XML) file within a Java application.
 
 * [Using s9api for Transformations](http://www.saxonica.com/documentation/index.html#!using-xsl/embedding/s9api-transformation)
 
