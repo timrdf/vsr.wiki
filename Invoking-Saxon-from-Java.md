@@ -1,0 +1,7 @@
+Given an arbitrary XML file, how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) within a Java application?
+
+* [Using s9api for Transformations](http://www.saxonica.com/documentation/index.html#!using-xsl/embedding/s9api-transformation)
+
+### What is next
+
+* [[Invoking Java from XSLT using saxonb9 1 0 8j]]
