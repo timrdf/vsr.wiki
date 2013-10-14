@@ -1,5 +1,7 @@
 ### What is first
 
+* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road)
+* [[Recovering Data from View]]
 
 ### What we will cover
 
