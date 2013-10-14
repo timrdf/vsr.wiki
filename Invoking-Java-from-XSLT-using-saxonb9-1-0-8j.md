@@ -25,3 +25,7 @@ __Step 4:__ Make sure Saxon actually invokes the `put` method; it's optimizer mi
 ```
 <xsl:value-of select="if(hash:put($label-cache,$labeled,$label)) then '' else hash:get($label-cache,$labeled)"/>
 ```
+
+### What is next
+
+* [[Invoking Saxon from Java]]
