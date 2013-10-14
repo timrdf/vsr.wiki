@@ -28,6 +28,7 @@ Visual Strategies for RDF
 
 * [[XSLTdoc]]
 * [[Invoking Java from XSLT using saxonb9 1 0 8j]]
+* [[Invoking Saxon from Java]]
 * [[Tinkerpop]]
 
 #### [[Related work]]:
