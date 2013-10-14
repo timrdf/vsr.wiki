@@ -11,6 +11,10 @@ This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4l
 
 * [Using s9api for Transformations](http://www.saxonica.com/documentation/index.html#!using-xsl/embedding/s9api-transformation)
 
+#### Circa 2006
+
+* http://p2p.wrox.com/xslt/45913-calling-saxon-java-program.html
+
 ### What is next
 
 * [[Invoking Java from XSLT using saxonb9 1 0 8j]]
