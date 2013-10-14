@@ -15,6 +15,7 @@ This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4l
 * [Using s9api for Transformations](http://www.saxonica.com/documentation/index.html#!using-xsl/embedding/s9api-transformation) outlines the steps:
     * create new [net.sf.saxon.s9api.Processor](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/Processor)(false) (not licensed)
     * `XsltCompiler compiler = processor.newXsltCompiler()` to create a [XsltCompiler](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/XsltCompiler)
+    * `XsltCompiler.`[compile](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/XsltCompiler@compile)`(Source)`
 
 #### Circa 2006
 
