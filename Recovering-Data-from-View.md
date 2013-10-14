@@ -29,3 +29,7 @@ Applying [grddl/graffle.xsl](https://raw.github.com/timrdf/vsr/master/src/xsl/gr
 If each visualization generator captured the provenance of the visual that it made (we have this!), then we have a catalog of everything that is out there. With the catalog, we can grab each visual artifact, GRDDL them, and see that it does (or does not) depict the topic that we are looking for. We can now answer things like "Give me all visualizations that show Dan Brickley" with little more than a linked data crawler. The important thing here is that **we do not control the entire system**. Anybody can create visualizations about anything, and if they use the patterns that we describe, then anyone else can get this "topic indexing" for free **without coordinating with everybody**.
 
 [grddl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.sh) will look for grddl annotations and apply them to produce RDF from any file format.
+
+See also:
+
+* csv2rdf4lod-automation's [turtle in comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments)
