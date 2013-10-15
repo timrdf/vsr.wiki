@@ -1,3 +1,5 @@
+http://es.slideshare.net/hvdsomp/elag-201305-hvdsomp
+
 https://bitbucket.org/emarx/rdfslice
 
 Network motif simplification: glyphs for sub-graphs: [tweet](https://twitter.com/paldhous/status/335846571180711937), [blog](http://www.connectedaction.net/2013/05/06/dr-cody-dunne-speaks-about-network-motif-simplification-at-the-recent-chi-2013-conference-in-paris-france/), [blog](http://www.perceptualedge.com/blog/?p=1636).
