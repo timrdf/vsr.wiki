@@ -8,7 +8,7 @@ http://www.w3.org/TR/grddl-primer/#spreadsheets-section shows to use the followi
   grddl:transformation="https://raw.github.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl"
 ```
 
-Applying [grddl/graffle.xsl](https://raw.github.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl) produces a Turtle description of the graphical elements in an OmniGraffle file. In the sample below we see that a Rectangle with the label 
+Applying [grddl/graffle.xsl](https://raw.github.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl) ([page](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl)) produces a Turtle description of the graphical elements in an OmniGraffle file. In the sample below we see that a Rectangle with the label 
 `http://danbri.org/foaf.rdf#danbri` is depicting http://danbri.org/foaf.rdf#danbri (the flesh and blood walking around).
 
 ```
