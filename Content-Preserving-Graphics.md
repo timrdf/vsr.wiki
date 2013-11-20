@@ -1,6 +1,6 @@
-### Have a Content-Preserved Graphic?
-
 <img src="https://github.com/timrdf/prizms/raw/master/doc/diagrams/content-preserved-tutorial.jpg" alt="Cosmodrome"/>
+
+### Have a Content-Preserved Graphic?
 
 ### Background materials
 
