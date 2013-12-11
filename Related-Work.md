@@ -1,3 +1,5 @@
+http://commonsmachinery.se is working on modifying many programs to propagate attribution (i.e. provenance) metadata in common programs. They are using RDFa for this purpose but not yet using PROV. (Paul Groth, Dec 2013)
+
 http://es.slideshare.net/hvdsomp/elag-201305-hvdsomp
 
 https://bitbucket.org/emarx/rdfslice
