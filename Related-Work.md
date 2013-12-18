@@ -1,3 +1,5 @@
+Crazy awesome SPARQL endpoint overview page: http://data.linkededucation.org/linkedup/catalog/browse/
+
 https://kclpure.kcl.ac.uk/portal/en/publications/transparent-provenance-derivation-for-user-decisions(48174b05-33b4-4e47-9664-b1a3abee0fcc).html
 
 http://commonsmachinery.se is working on modifying many programs to propagate attribution (i.e. provenance) metadata in common programs. They are using RDFa for this purpose but not yet using PROV. (Paul Groth, Dec 2013)
