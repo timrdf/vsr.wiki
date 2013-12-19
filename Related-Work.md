@@ -1,3 +1,5 @@
+[Wolfram Language](http://blog.stephenwolfram.com/2013/11/something-very-big-is-coming-our-most-important-technology-project-yet/)
+
 Crazy awesome SPARQL endpoint overview page: http://data.linkededucation.org/linkedup/catalog/browse/
 
 https://kclpure.kcl.ac.uk/portal/en/publications/transparent-provenance-derivation-for-user-decisions(48174b05-33b4-4e47-9664-b1a3abee0fcc).html
