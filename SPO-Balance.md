@@ -99,6 +99,15 @@ where:
 ( version: 2013-Jan-14 )
 ```
 
+#### Stereotyping predicate counts by preferred vocabularies
+
+color by those predicates that occur in a given curated list of vocabulary namespaces.
+
+#### Preferred vocabulary "word clouds"
+
+Decorate the SPO balance with a "word cloud" of prefixes for the [preferred] namespaces that the graph uses. This aggregated information should be derivable from the SPO repository summary RDF description.
+
+
 ### What is next
 
 * [[Deriving a VoID Linkset view of an SPO Balance]]
