@@ -133,6 +133,8 @@ group by ?vocabulary
 order by ?vocabulary ?predicate ?count
 ```
 
+The following query [results](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+rdf%3A++%3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0D%0APREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+owl%3A++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+sio%3A++%3Chttp%3A%2F%2Fsemanticscience.org%2Fresource%2F%3E%0D%0APREFIX+vsr%3A++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fvsr%23%3E%0D%0A%0D%0Aselect+distinct+%3Fpredicate+%3Fcount%0D%0Awhere+%7B%0D%0A+++%3Fspo%0D%0A+++++++a+vsr%3ASPODataset%3B%0D%0A+++++++void%3Asubset+%5B++++%23+%3C%2Fspo%2Fp%3E%0D%0A++++++++++a+vsr%3APredicatesDataset%3B%0D%0A++++++++++void%3Asubset+%5B+%23+%3C%2Fspo%2Fp%2Fbin%2F1%3E%2C+%3C%2Fspo%2Fp%2Fbin%2F2%3E%2C+...%0D%0A+++++++++++++a+vsr%3APredicateOccurrenceDataset%3B%0D%0A+++++++++++++owl%3AonProperty+rdf%3Apredicate%3B%0D%0A+++++++++++++owl%3AhasValue++%3Fpredicate%3B%0D%0A+++++++++++++sio%3Acount+++++%3Fcount%0D%0A++++++++++%5D%3B%0D%0A+++++++%5D+.%0D%0A+++filter%28regex%28str%28%3Fspo%29%2C%271389898600145%27%29%29%0D%0A%7D%0D%0Aorder+by+%3Fpredicate+%3Fcount&format=text%2Fhtml&timeout=0&debug=on):
+
 ```
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
