@@ -107,6 +107,31 @@ color by those predicates that occur in a given curated list of vocabulary names
 
 Decorate the SPO balance with a "word cloud" of prefixes for the [preferred] namespaces that the graph uses. This aggregated information should be derivable from the SPO repository summary RDF description.
 
+at http://opendap.tw.rpi.edu/sparql
+
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX vsr: <http://purl.org/twc/vocab/vsr#>
+
+select ?vocabulary ?predicate ?count
+where {
+   <http://purl.org/twc/vocab/vsr#RepositorySummarizer_2014-Jan-15_15-44_1389800671057_ms/spo>
+       a vsr:SPODataset;
+       void:subset [
+          a vsr:PredicatesDataset;
+          void:subset [
+             a vsr:PredicateOccurrenceDataset;
+             owl:hasValue ?predicate;
+             sio:count    ?count
+          ];
+       ] .
+    optional { ?predicate rdfs:isDefinedBy ?vocabulary }
+}
+group by ?vocabulary
+order by ?vocabulary ?predicate ?count
+```
 
 ### What is next
 
