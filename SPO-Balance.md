@@ -133,6 +133,31 @@ group by ?vocabulary
 order by ?vocabulary ?predicate ?count
 ```
 
+```
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX sio:  <http://semanticscience.org/resource/>
+PREFIX vsr:  <http://purl.org/twc/vocab/vsr#>
+
+select distinct ?predicate ?count
+where {
+   ?spo
+       a vsr:SPODataset;
+       void:subset [    # </spo/p>
+          a vsr:PredicatesDataset;
+          void:subset [ # </spo/p/bin/1>, </spo/p/bin/2>, ...
+             a vsr:PredicateOccurrenceDataset;
+             owl:onProperty rdf:predicate;
+             owl:hasValue  ?predicate;
+             sio:count     ?count
+          ];
+       ] .
+   filter(regex(str(?spo),'1389898600145'))
+}
+order by ?predicate ?count
+```
+
 
 If a dataset uses the following properties and frequencies, then we can model it as the following RDF. [void:vocabulary](http://www.w3.org/TR/void/#vocabularies), 
 
