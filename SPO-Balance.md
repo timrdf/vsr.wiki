@@ -184,15 +184,19 @@ If a dataset uses the following properties and frequencies, then we can model it
 .
 
 <spo/p/ns/doap> # We'll start a new branch, and use prefixes when we have them, hash of ns o/w.
+   owl:onProperty rdfs:isDefinedBy;
+   owl:hasValue    <http://usefulinc.com/ns/doap#>;
+   sio:count 4;
    a void:Dataset;
    void:vocabulary <http://usefulinc.com/ns/doap#>;
-   sio:count 4;
    void:propertyPartition </spo/p/bin/1>, # These predicate bins are already defined.
                           </spo/p/bin/2>,
                           </spo/p/bin/3>;
 .
 
 <spo/p/ns/dcterms>
+   owl:onProperty rdfs:isDefinedBy;
+   owl:hasValue    <http://purl.org/dc/terms/>;
    a void:Dataset;
    void:vocabulary <http://purl.org/dc/terms/>;
    sio:count 15;
