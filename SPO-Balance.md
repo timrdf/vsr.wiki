@@ -134,17 +134,72 @@ order by ?vocabulary ?predicate ?count
 ```
 
 
-The information that we want:
+If a dataset uses the following properties and frequencies, then we can model it as the following RDF. [void:vocabulary](http://www.w3.org/TR/void/#vocabularies), 
 
-* http://purl.org/dc/terms/author	        1
-* http://purl.org/dc/terms/contributor	6
-* http://purl.org/dc/terms/created	8
+
 * http://usefulinc.com/ns/doap#anon-root	1
 * http://usefulinc.com/ns/doap#audience	1
 * http://usefulinc.com/ns/doap#browse	2
+* http://purl.org/dc/terms/author	        1
+* http://purl.org/dc/terms/contributor	6
+* http://purl.org/dc/terms/created	8
 
 ```
-void:vocabulary <http://xmlns.com/foaf/0.1/>;
+# This was already provided by the SPO summary calculation:
+<spo/p/bin/1>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://usefulinc.com/ns/doap#anon-root>;
+    sio:count "1"^^xsd:int;
+.
+<spo/p/bin/2>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://usefulinc.com/ns/doap#audience>;
+    sio:count "1"^^xsd:int;
+.
+<spo/p/bin/3>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://usefulinc.com/ns/doap#browse>;
+    sio:count "2"^^xsd:int;
+.
+<spo/p/bin/4>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://purl.org/dc/terms/author>;
+    sio:count "1"^^xsd:int;
+.
+<spo/p/bin/5>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://purl.org/dc/terms/contributor>;
+    sio:count "6"^^xsd:int;
+.
+<spo/p/bin/6>
+    a vsr:Bin, vsr:Dataset, vsr:PredicateOccurrenceDataset;
+    owl:onProperty rdf:predicate;
+    owl:hasValue  <http://purl.org/dc/terms/created>;
+    sio:count "8"^^xsd:int;
+.
+
+<spo/p/ns/doap> # We'll start a new branch, and use prefixes when we have them, hash of ns o/w.
+   a void:Dataset;
+   void:vocabulary <http://usefulinc.com/ns/doap#>;
+   sio:count 4;
+   void:propertyPartition </spo/p/bin/1>, # These predicate bins are already defined.
+                          </spo/p/bin/2>,
+                          </spo/p/bin/3>;
+.
+
+<spo/p/ns/dcterms>
+   a void:Dataset;
+   void:vocabulary <http://purl.org/dc/terms/>;
+   sio:count 15;
+   void:propertyPartition </spo/p/bin/4>, # These predicate bins are already defined.
+                          </spo/p/bin/5>,
+                          </spo/p/bin/6>;
+.
 ```
 ### What is next
 
