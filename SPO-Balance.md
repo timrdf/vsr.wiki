@@ -133,6 +133,19 @@ group by ?vocabulary
 order by ?vocabulary ?predicate ?count
 ```
 
+
+The information that we want:
+
+* http://purl.org/dc/terms/author	        1
+* http://purl.org/dc/terms/contributor	6
+* http://purl.org/dc/terms/created	8
+* http://usefulinc.com/ns/doap#anon-root	1
+* http://usefulinc.com/ns/doap#audience	1
+* http://usefulinc.com/ns/doap#browse	2
+
+```
+void:vocabulary <http://xmlns.com/foaf/0.1/>;
+```
 ### What is next
 
 * [[Deriving a VoID Linkset view of an SPO Balance]]
