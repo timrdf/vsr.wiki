@@ -197,9 +197,9 @@ If a dataset uses the following properties and frequencies, then we can model it
 <spo/p/ns/dcterms>
    owl:onProperty rdfs:isDefinedBy;
    owl:hasValue    <http://purl.org/dc/terms/>;
+   sio:count 15;
    a void:Dataset;
    void:vocabulary <http://purl.org/dc/terms/>;
-   sio:count 15;
    void:propertyPartition </spo/p/bin/4>, # These predicate bins are already defined.
                           </spo/p/bin/5>,
                           </spo/p/bin/6>;
