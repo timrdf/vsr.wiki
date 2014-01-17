@@ -232,6 +232,11 @@ If a dataset uses the following properties and frequencies, then we can model it
                           </spo/p/bin/6>;
 .
 ```
+
+#### Feature space to cluster graphs by similarity
+
+The node 
+
 ### What is next
 
 * [[Deriving a VoID Linkset view of an SPO Balance]]
