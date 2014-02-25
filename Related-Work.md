@@ -1,3 +1,5 @@
+https://datawrapper.de/
+
 http://www.reddit.com/r/dataisugly
 
 http://datavizcatalogue.com/
