@@ -96,6 +96,23 @@ Alternatively, we might have some instances that we want to know more about. For
     a dcterms:FileFormat .
 ```
 
+```
+$ vsr-follow.sh formats.ttl --no-sameness --start-to --instances-of dcterms:FileFormat
+filling  http://purl.org/dc/terms/FileFormat (class 1 / 1) from subjects in formats.ttl.ttl
+          27 < http://www.w3.org/ns/formats/Turtle  (1)
+          42 < http://www.w3.org/ns/formats/N-Triples  (2)
+          55 < http://provenanceweb.org/formats/pronom/fmt/101  (3)
+          67 < http://provenanceweb.org/formats/pronom/x-fmt/266  (4)
+          82 < http://provenanceweb.org/formats/pronom/fmt/11  (5)
+          95 < http://provenanceweb.org/formats/pronom/fmt/282  (6)
+          108 < http://provenanceweb.org/formats/pronom/fmt/471  (7)
+          155 < http://provenanceweb.org/format/mime/application/gzip  (8)
+          164 < http://provenanceweb.org/format/mime/text/plain  (9)
+          164 < https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Vocabulary (for #wiki-abstract-netcdf) (10)
+          164 < https://github.com/tetherless-world/opendap/issues/45 (for #datadds) (11)
+151
+```
+
 ### What is next
 
 * Prizms' [pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) also uses vsr-follow.sh.
