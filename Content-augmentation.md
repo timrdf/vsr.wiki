@@ -12,3 +12,6 @@ How to use the [vsr-follow.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr
 
 
 ### What is next
+
+* Prizms' [pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) also uses vsr-follow.sh.
+* Prizms' [pr-aggregate-pingback](https://github.com/tetherless-world/opendap/wiki/Use-case:-Disneyland#wiki-retrieving-verifying-and-publishing-the-prov-pingback) also uses vsr-follow.sh.
