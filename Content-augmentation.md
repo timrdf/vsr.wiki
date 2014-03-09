@@ -22,7 +22,7 @@ usage: vsr-follow.sh [-w] [-od <directory>] <graphic-file> [--no-sameness] [--st
  --follow <rdf-property> : after dereferencing the depictions, also resolve all objects of the given RDF property.
 ```
 
-#### Get labels for formats
+#### Example: Get labels for FileFormats
 
 When we have some RDF descriptions of things with file formats:
 
