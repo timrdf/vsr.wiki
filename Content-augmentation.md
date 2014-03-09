@@ -77,6 +77,24 @@ following http://purl.org/dc/terms/format (1 / 1) from subjects in manual/format
 983
 ```
 
+#### Example: Augmenting instances of a certain type
+
+Alternatively, we might have some instances that we want to know more about. For example, we want to augment all instances of FileFormat.
+
+```
+<http://www.w3.org/ns/formats/Turtle>
+    a dcterms:FileFormat .
+
+<http://www.w3.org/ns/formats/N-Triples>
+    a dcterms:FileFormat .
+
+<http://provenanceweb.org/formats/pronom/fmt/101>
+    a dcterms:FileFormat .
+
+<http://provenanceweb.org/formats/pronom/x-fmt/266>
+    a dcterms:FileFormat .
+```
+
 ### What is next
 
 * Prizms' [pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) also uses vsr-follow.sh.
