@@ -24,6 +24,8 @@ usage: vsr-follow.sh [-w] [-od <directory>] <graphic-file> [--no-sameness] [--st
 
 #### Example: Get labels for FileFormats
 
+In [this use case](https://github.com/tetherless-world/opendap/wiki/Use-case:-Disneyland#wiki-retrieving-verifying-and-publishing-the-prov-pingback), we have formats but not their labels. We can get them by resolving the FileFormat URIs. 
+
 When we have some RDF descriptions of things with file formats:
 
 ```
