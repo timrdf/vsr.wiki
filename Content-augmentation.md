@@ -22,7 +22,50 @@ usage: vsr-follow.sh [-w] [-od <directory>] <graphic-file> [--no-sameness] [--st
  --follow <rdf-property> : after dereferencing the depictions, also resolve all objects of the given RDF property.
 ```
 
+#### Get labels for formats
 
+```
+$ head formatted-things.ttl
+
+<http://opendap.tw.rpi.edu/source/us/file/cr-sparql-sd/version/latest/source/sparql-sd.rdf>
+    dcterms:format <http://provenanceweb.org/formats/pronom/fmt/101> .
+
+<http://opendap.tw.rpi.edu/source/us/file/cr-full-dump/version/latest/conversion/opendap-tw-rpi-edu.nt.gz>
+    dcterms:format <http://www.w3.org/ns/formats/N-Triples> .
+
+<http://opendap.tw.rpi.edu/source/us/file/opendap-components/version/2014-Jan-07/conversion/us-opendap-components-2014-Jan-07.e1.sample.ttl>
+    dcterms:format <http://www.w3.org/ns/formats/Turtle> .
+```
+
+
+```
+$ vsr-follow.sh formatted-things.ttl --start-to --follow dcterms:format
+following http://purl.org/dc/terms/format (1 / 1) from subjects in manual/formatted-things.ttl.ttl
+          886 < http://provenanceweb.org/format/mime/application/gzip  (1)
+          895 < http://provenanceweb.org/format/mime/text/plain  (2)
+          908 < http://provenanceweb.org/formats/pronom/fmt/101  (3)
+          923 < http://provenanceweb.org/formats/pronom/fmt/11  (4)
+          936 < http://provenanceweb.org/formats/pronom/fmt/282  (5)
+          949 < http://provenanceweb.org/formats/pronom/fmt/471  (6)
+          961 < http://provenanceweb.org/formats/pronom/x-fmt/266  (7)
+          961 < https://github.com/tetherless-world/opendap/issues/45 (for #datadds) (8)
+          961 < https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Vocabulary (for #wiki-abstract-netcdf) (9)
+          976 < http://www.w3.org/ns/formats/N-Triples  (10)
+          992 < http://www.w3.org/ns/formats/Turtle  (11)
+   filling "sameness" relation http://www.w3.org/2002/07/owl#sameAs for objects of http://purl.org/dc/terms/format (1 / 1)
+   filling "sameness" relation http://www.w3.org/ns/prov#alternateOf for objects of http://purl.org/dc/terms/format (1 / 1)
+              | http://provenanceweb.org/formats/pronom/fmt/101  (12)
+              | http://provenanceweb.org/formats/pronom/fmt/11  (13)
+              | http://provenanceweb.org/formats/pronom/fmt/282  (14)
+              | http://provenanceweb.org/formats/pronom/fmt/471  (15)
+              | http://provenanceweb.org/formats/pronom/x-fmt/266  (16)
+          992 < http://www.nationalarchives.gov.uk/pronom/fmt/101  (17)
+          992 < http://www.nationalarchives.gov.uk/pronom/fmt/11  (18)
+          992 < http://www.nationalarchives.gov.uk/pronom/fmt/282  (19)
+          992 < http://www.nationalarchives.gov.uk/pronom/fmt/471  (20)
+          992 < http://www.nationalarchives.gov.uk/pronom/x-fmt/266  (21)
+983
+```
 
 ### What is next
 
