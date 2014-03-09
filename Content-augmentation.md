@@ -24,6 +24,8 @@ usage: vsr-follow.sh [-w] [-od <directory>] <graphic-file> [--no-sameness] [--st
 
 #### Get labels for formats
 
+When we have some RDF descriptions of things with file formats:
+
 ```
 $ head formatted-things.ttl
 
@@ -37,6 +39,7 @@ $ head formatted-things.ttl
     dcterms:format <http://www.w3.org/ns/formats/Turtle> .
 ```
 
+We can get the labels for those formats using the following command. `--start-to` clears the visit history that might exist. The visit history lets us avoid revisiting the same URIs. `--follow` tells us which RDF properties to walk to resolve all of their object URIs. The file `formatted-things.ttl.ttl` is written.
 
 ```
 $ vsr-follow.sh formatted-things.ttl --start-to --follow dcterms:format
