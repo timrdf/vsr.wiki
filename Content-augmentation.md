@@ -12,15 +12,15 @@ How to use the [vsr-follow.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr
 Usage:
 ```
 $ vsr-follow.sh
-usage: vsr-follow.sh [-w] [-od <directory>] <seed-file> [--no-sameness] [--start-to] [--follow <rdf-property>+]
+usage: vsr-follow.sh [-w] [-od <directory>] <seed-file> [--no-sameness] [--start-to] [--instances-of <rdfs-class>+]  [--follow <rdf-property>+]
 
-                                       -w : write the output to file.
-                          -od <directory> : write the outputs into the given directory.
-                              <seed-file> : the RDF file to start augmentation. Can be an RDF file, or a GRDDL-annotated XML file.
-                            --no-sameness : do not follow owl:sameAs, prov:specialization, or prov:alternateOf on followed objects.
-                               --start-to : clear the visit list before beginning augmentation. Will re-visit everything at least once.
- --follow                  <rdf-property> : after dereferencing the depictions, also resolve all objects of the given RDF property.
- --follow [--instances-of] <rdfs-class>   : after dereferencing the depictions, also resolve all objects of the given RDF property.
+                           -w : write the output to file.
+              -od <directory> : write the outputs into the given directory.
+                  <seed-file> : the RDF file to start augmentation. Can be an RDF file, or a GRDDL-annotated XML file.
+                --no-sameness : do not follow owl:sameAs, prov:specialization, or prov:alternateOf on followed objects.
+                   --start-to : clear the visit list before beginning augmentation. Will re-visit everything at least once.
+ --instances-of <rdfs-class>+ : dereference instances of these classes.
+ --follow <rdf-property>+     : after dereferencing the depictions, also resolve all objects of the given RDF property.
 ```
 
 #### Example: Get labels for FileFormats
