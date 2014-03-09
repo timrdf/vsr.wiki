@@ -46,6 +46,7 @@ $ head formatted-things.ttl
 * `--follow` tells us which RDF properties to walk to resolve all of their object URIs. 
 * The file `formatted-things.ttl.ttl` is written.
 * Notice that the script 'fills "sameness" relation' because some of the FileFormats are prov:alternateOf other URIs; this is equivalent to including "prov:alternateOf, prov:specializationOf, and owl:sameAs" in the `--follow` parameter. We can avoid these extra traversals by specifying the `--no-sameness` parameter.
+* The status reporting shows how many properties it is following `(1 of 1)`, and how many triple it has collected so far (starting at `886` and ending at `983`). Lines such as ` | http://provenanceweb.org/formats/pronom/fmt/101` indicate that we've already requested the URI and are avoiding a repeat request.
 
 ```
 $ vsr-follow.sh formatted-things.ttl --start-to --follow dcterms:format
