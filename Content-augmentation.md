@@ -39,7 +39,7 @@ $ head formatted-things.ttl
     dcterms:format <http://www.w3.org/ns/formats/Turtle> .
 ```
 
-We can get the labels for those formats using the following command. `--start-to` clears the visit history that might exist. The visit history lets us avoid revisiting the same URIs. `--follow` tells us which RDF properties to walk to resolve all of their object URIs. The file `formatted-things.ttl.ttl` is written. Notice that the script 'fills "sameness" relation' because some of the FileFormats are prov:alternateOf other URIs. We an avoid this extra step with the `--no-sameness` parameter.
+We can get the labels for those formats using the following command. `--start-to` clears the visit history that might exist. The visit history lets us avoid revisiting the same URIs. `--follow` tells us which RDF properties to walk to resolve all of their object URIs. The file `formatted-things.ttl.ttl` is written. Notice that the script 'fills "sameness" relation' because some of the FileFormats are prov:alternateOf other URIs; this is equivalent to including "prov:alternateOf, prov:specializationOf, and owl:sameAs" in the `--follow` parameter. We can avoid these extra traversals by specifying the `--no-sameness` parameter.
 
 ```
 $ vsr-follow.sh formatted-things.ttl --start-to --follow dcterms:format
