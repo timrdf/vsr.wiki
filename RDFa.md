@@ -25,3 +25,5 @@ Encode RDF prefixes as XML namespaces; you can then use CURIEs in your RDFa valu
 (Note: This continues from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s [Reconstructing a conversion into an RDFa table](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Reconstructing-a-conversion-into-an-RDFa-table).)
 
 Jan 2014: RDFa extractor available as a service: http://getschema.org/rdfaliteextractor/about. Check http://getschema.org for examples. 
+
+http://schema.org/docs/schema_org_rdfa.html
