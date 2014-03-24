@@ -64,3 +64,4 @@ Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): http://purl
 ### What is next
 
 * [BTE Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) at DataFAQs wiki
+* Our notes on summarizing the [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge) use some techniques to summarize lists of URIs.
