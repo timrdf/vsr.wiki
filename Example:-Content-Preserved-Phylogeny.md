@@ -1,4 +1,4 @@
-Slide 7 of Hilmar Lapp's [Liberating Our Beautiful Trees: A Call to Arms.](http://www.slideshare.net/hlapp/liberating-our-beautiful-trees-a-call-to-arms)
+Inspired by Slide 7 of Hilmar Lapp's [Liberating Our Beautiful Trees: A Call to Arms.](http://www.slideshare.net/hlapp/liberating-our-beautiful-trees-a-call-to-arms)
 
 Version controlled dataset at [data/source/us/content-preserved-fly-lapp](https://github.com/timrdf/lodcloud/tree/master/data/source/us/content-preserved-fly-lapp)
 
