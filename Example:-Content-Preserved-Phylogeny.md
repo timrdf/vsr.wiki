@@ -1,0 +1,1 @@
+Slide 7 of Hilmar Lapp's [Liberating Our Beautiful Trees: A Call to Arms.](http://www.slideshare.net/hlapp/liberating-our-beautiful-trees-a-call-to-arms)
