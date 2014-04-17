@@ -1,3 +1,6 @@
+
+http://www.wired.com/2014/04/tree-diagrams-the-most-important-data-viz-tool-in-history
+
 http://onsem.wp.mines-telecom.fr/2014/03/18/web-visualization-of-a-simple-ontology/
 
 https://datawrapper.de/
