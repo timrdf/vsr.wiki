@@ -60,6 +60,8 @@ Between The Edges RDF vocabulary prefix [bte](http://prefix.cc/bte): http://purl
     * bte:Purl
 * bte:HTTPURI, bte:MailToURI, bte:TagURI, bte:URN, bte:DiURI
 
+For the PrefixTree FileFormat, see https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges#prefixtree
+
 
 ### What is next
 
