@@ -119,3 +119,4 @@ How to model the output of the centrifuge clustering algorithm:
 
 * Apply to [Reactome](http://datahub.io/dataset/bio2rdf-reactome/resource/de056b9f-6362-4d9d-b567-f3b7e097a226); it's part of bio2rdf
 * https://github.com/timrdf/vsr/wiki/Deriving-a-VoID-Linkset-view-of-an-SPO-Balance
+* http://hcil2.cs.umd.edu/newvarepository/VAST%20Challenge%202010/challenges/MC1%20-%20Investigations%20into%20Arms%20Dealing/entries/Noblis%20Team/ mentions a tool/company called Centrifuge
