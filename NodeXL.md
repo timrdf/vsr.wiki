@@ -1,6 +1,8 @@
 * http://research.microsoft.com/en-us/projects/nodexl/
 * https://nodexl.codeplex.com/
 
+List of third-party graph data importers [here](https://nodexl.codeplex.com/wikipage?title=Third-Party%20NodeXL%20Graph%20Data%20Importers).
+
 NodeXL accepts plug-ins. https://socialnetimporter.codeplex.com/ describes how to install a plugin:
 
 ```
