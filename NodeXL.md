@@ -13,7 +13,8 @@ SocialNetImporter.DLL
 
 > Copy these files to the NodeXL Plug-ins Directory
  (C:\Program Files\Social Media Research Foundation\NodeXL Excel Template\PlugIns)
-> Restart NodeXL: you should see the Facebook Import option in the NodeXL>Data>Import menu.
+> Restart NodeXL: you should see the Facebook Import option in the 
+ NodeXL>Data>Import menu.
 ```
 
 https://wikiimporter.codeplex.com imports Mediawiki networks, but doesn't say how to install it. 
