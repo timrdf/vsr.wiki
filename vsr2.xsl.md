@@ -153,6 +153,7 @@ The following functions are called to justify visual mapping decisions. The visu
 
 * Done in [[Example: LOD Cloud Diagram]] uses [linksets.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl)
 * provenanceweb.org's PLD reference graph in `source/provenanceweb-org/dataset/cr-full-dump/version/2014-Apr-17` (done as part of [analyzing BTC](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)) reused [linksets.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl)
+* Disagreement graph in [IEEE-VAST-Challenge-2008](https://github.com/timrdf/ieeevis/wiki/IEEE-VAST-Challenge-2008).
 
 ### What is next
 
