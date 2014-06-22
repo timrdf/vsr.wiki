@@ -147,6 +147,13 @@ The following functions are called to justify visual mapping decisions. The visu
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
 
+### Patterns
+
+#### Edge thickness
+
+* Done in [[Example: LOD Cloud Diagram]] uses [linksets.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl)
+* provenanceweb.org's PLD reference graph in `source/provenanceweb-org/dataset/cr-full-dump/version/2014-Apr-17` (done as part of [analyzing BTC](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)) reused [linksets.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl)
+
 ### What is next
 
 * A [[2grph.xsl]] is written for each concrete graphical format (e.g. svg, graphml, etc.)
