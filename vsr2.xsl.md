@@ -145,8 +145,8 @@ The following diagram shows the execution flow from 2y.xsl's match on `/`, which
 
 The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form) .
 
-* `®` : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
-    * `x®A` : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
+* **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
+    * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
     * [x®^_](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272) explainResource(attribute,value)
 * [®~](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L158) arriveTriple(s,p)
 * [®~o](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L116) arriveTriple(s,p,o)
