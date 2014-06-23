@@ -8,6 +8,8 @@ This page describes the second half of the vsr2grph visual strategy API, which a
 
 ### Let's get to it!
 
+The following illustration shows the decoupling between a visual strategy and an implementation for a target concrete graphical format.
+
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
 * [2graffle](#2graffle)
