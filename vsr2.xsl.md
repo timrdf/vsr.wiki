@@ -52,7 +52,7 @@ A summary of the default processing stream:
     * enters at [xsl:template match="/"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52)
     * inserts GRDDL transformation link.
     * defers to visual strategy (i.e. rdf2.xsl) at [xsl:apply-templates select="*"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
-* rdf2.xsl
+* rdf2.xsl (if you don't override a template for "rdf:RDF")
     * enters at [xsl:template match="rdf:RDF"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L137)
     * inserts graphic for namespace prefixes.
     * defers to visual strategy (i.e. template.vsr.xsl) at [xsl:apply-templates select="current-group()"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L252)
