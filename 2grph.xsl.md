@@ -6,7 +6,7 @@
 
 ### Let's get to it!
 
-* [2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl)
+* [2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) inserts a [[GRDDL]] pointer [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L142).
 * [2svg.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
 * 2graphml.xsl
 * 2graphviz.xsl
