@@ -143,8 +143,7 @@ The following diagram shows the execution flow between a "x2" and a "y2".
 
 2y.xsl is responsible for capturing initial control by matching on the document root (`/`). 
 
-* First, 2y should provide any "header setup" before turning to focus on serializing nodes and edges.
-* Second, 2y should include a [[GRDDL]] pointer in a location that will survive "pass through" editing in the native graphical format.
+* First, 2y should provide any "header setup" before turning to focus on serializing nodes and edges. This should include a [[GRDDL]] transformation pointer in a location thtat will survive "pass through" editing in the native graphical format.
 
  to, which defers to x2.xsl's `mode="visual-element"` templates, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
 
