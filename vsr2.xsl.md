@@ -141,7 +141,7 @@ The following diagram shows the execution flow between a "x2" and a "y2".
 
 ##### Stage 1) y2 captures initial control
 
-2y.xsl is responsible for capturing initial control of visualization by matching on the document root (`/`). 
+2y.xsl is responsible for capturing initial control by matching on the document root (`/`). 
 
 * First, 2y should provide any "header setup" before turning to focus on serializing nodes and edges.
 * Second, 2y should include a [[GRDDL]] pointer in a location that will survive "pass through" editing in the native graphical format.
