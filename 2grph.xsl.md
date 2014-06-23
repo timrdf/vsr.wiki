@@ -52,3 +52,5 @@ The view-id function determines graphical-side identities of content-side identi
     * [template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L511)
 
 ### What is next
+
+* The output of the vsr2grph process enables [[Recovering Data from View]].
