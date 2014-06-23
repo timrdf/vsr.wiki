@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes the second half -- i.e. the "target concrete graphical format" half -- of the vsr2grph visual strategy API.
+This page describes the second half of the vsr2grph visual strategy API, which addresses creating different target concrete graphical formats.
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
