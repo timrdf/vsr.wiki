@@ -40,7 +40,7 @@ To create a new visual strategy, copy and work from [template.vsr.xsl](https://g
 
 [[XSLTDoc]] of these visual strategies is at `vsr/doc/xsltdoc/index.html`
 
-template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) and [rdf-abbrev.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-abbrev-visual-strategy) (using [these imports](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L46)), both are discussed below.
+template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) and [rdf-abbrev.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-abbrev-visual-strategy) (using [these imports](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L46)), discussed below.
 
 ##### rdf-abbrev visual strategy
 
