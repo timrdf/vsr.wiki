@@ -38,67 +38,6 @@ bash-3.2$ head foaf.rdf.graffle
 
 [[XSLTDoc]] of this code is at `vsr/doc/xsltdoc/index.html`
 
-#### Namespaces
-
-These files just contain variables for all terms in a variety of vocabularies.
-
-```
-vsr/src/xsl/ns/dc-ns.xsl
-vsr/src/xsl/ns/ov-ns.xsl
-vsr/src/xsl/ns/owl-ns.xsl
-vsr/src/xsl/ns/pml-ns.xsl
-vsr/src/xsl/ns/prov-ns.xsl
-vsr/src/xsl/ns/rl-ns.xsl
-vsr/src/xsl/ns/wgs-ns.xsl
-```
-
-```
-<xsl:transform version="2.0"
-   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-   xmlns:xd="http://www.pnp-software.com/XSLTdoc"
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:dcterms="http://purl.org/dc/terms/">
-
-<xd:doc type="stylesheet">
-   <xd:short>Vocabulary terms.</xd:short>
-   <xd:detail></xd:detail>
-   <xd:author>Timothy Lebo</xd:author>
-   <xd:copyright></xd:copyright>
-   <xd:svnId></xd:svnId>
-</xd:doc>
-
-<!-- The namespace itself -->
-<xsl:variable name="dcterms"                select="'http://purl.org/dc/terms/'"/>
-
-<!-- Terms within the namespace -->
-<xsl:variable name="dcterms:rightsHolder"   select="concat($dcterms,'rightsHolder')"/>
-<xsl:variable name="dcterms:isReferencedBy" select="concat($dcterms,'isReferencedBy')"/>
-<xsl:variable name="dcterms:identifier"     select="concat($dcterms,'identifier')"/>
-<xsl:variable name="dcterms:description"    select="concat($dcterms,'description')"/>
-
-<xsl:variable name="dcterms:ALL" select="(
-   $dcterms:rightsHolder, $dcterms:isReferencedBy, $dcterms:identifier, $dcterms:description
-)"/>
-
-</xsl:transform>
-```
-
-
-#### Utilities 
-
-Some utilities that the "to" and "from" scripts use.
-
-```
-/vsr/src/xsl/util/atoid.xsl
-/vsr/src/xsl/util/bestQNameLabelFor.xsl
-/vsr/src/xsl/util/nameFactory.xsl
-/vsr/src/xsl/util/ns-precedence.xsl
-/vsr/src/xsl/util/rtf-function.xsl
-/vsr/src/xsl/util/string-if-true.xsl
-/vsr/src/xsl/util/string-variables.xsl
-/vsr/src/xsl/util/uri.xsl
-/vsr/src/xsl/util/xsd-datatype-abbreviations.xsl
-```
 
 #### Existing Visual Strategies
 
@@ -164,6 +103,68 @@ The following functions are called to justify visual mapping decisions. The visu
     * **x®~o^_** : [explainTriple(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L402) 
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
+
+#### Namespaces
+
+These files just contain variables for all terms in a variety of vocabularies.
+
+```
+vsr/src/xsl/ns/dc-ns.xsl
+vsr/src/xsl/ns/ov-ns.xsl
+vsr/src/xsl/ns/owl-ns.xsl
+vsr/src/xsl/ns/pml-ns.xsl
+vsr/src/xsl/ns/prov-ns.xsl
+vsr/src/xsl/ns/rl-ns.xsl
+vsr/src/xsl/ns/wgs-ns.xsl
+```
+
+```
+<xsl:transform version="2.0"
+   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+   xmlns:xd="http://www.pnp-software.com/XSLTdoc"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/">
+
+<xd:doc type="stylesheet">
+   <xd:short>Vocabulary terms.</xd:short>
+   <xd:detail></xd:detail>
+   <xd:author>Timothy Lebo</xd:author>
+   <xd:copyright></xd:copyright>
+   <xd:svnId></xd:svnId>
+</xd:doc>
+
+<!-- The namespace itself -->
+<xsl:variable name="dcterms"                select="'http://purl.org/dc/terms/'"/>
+
+<!-- Terms within the namespace -->
+<xsl:variable name="dcterms:rightsHolder"   select="concat($dcterms,'rightsHolder')"/>
+<xsl:variable name="dcterms:isReferencedBy" select="concat($dcterms,'isReferencedBy')"/>
+<xsl:variable name="dcterms:identifier"     select="concat($dcterms,'identifier')"/>
+<xsl:variable name="dcterms:description"    select="concat($dcterms,'description')"/>
+
+<xsl:variable name="dcterms:ALL" select="(
+   $dcterms:rightsHolder, $dcterms:isReferencedBy, $dcterms:identifier, $dcterms:description
+)"/>
+
+</xsl:transform>
+```
+
+
+#### Utilities 
+
+Some utilities that the "to" and "from" scripts use.
+
+```
+/vsr/src/xsl/util/atoid.xsl
+/vsr/src/xsl/util/bestQNameLabelFor.xsl
+/vsr/src/xsl/util/nameFactory.xsl
+/vsr/src/xsl/util/ns-precedence.xsl
+/vsr/src/xsl/util/rtf-function.xsl
+/vsr/src/xsl/util/string-if-true.xsl
+/vsr/src/xsl/util/string-variables.xsl
+/vsr/src/xsl/util/uri.xsl
+/vsr/src/xsl/util/xsd-datatype-abbreviations.xsl
+```
 
 ### Patterns
 
