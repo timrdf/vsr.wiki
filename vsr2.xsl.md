@@ -60,8 +60,8 @@ A summary of the default processing stream:
     * enters at [xsl:template match="rdf:Description/*" priority="-.25"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L791)
     * optionally applies contextualized views
     * defers to contextualized view at [xsl:apply-templates select="." mode="view-contextualized"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L908)
-    * enters contextualized view at [xsl:template match="rdf:Description/*" priority="-.25" mode="view-contextualized"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L914)
-    * defers to RDF Blacklist Checker at [xsl:apply-templates select="." mode="blacklist_checker"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L928), passing down 20 configurations for [[General Strategies for Visualizing RDF Graphs]].
+        * enters contextualized view at [xsl:template match="rdf:Description/*" priority="-.25" mode="view-contextualized"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L914)
+        * defers to RDF Blacklist Checker at [xsl:apply-templates select="." mode="blacklist_checker"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L928), passing down 20 configurations for [[General Strategies for Visualizing RDF Graphs]].
 * rdf2.xsl
     * enters RDF Blacklist Checker at [xsl:template match="*" mode="blacklist_checker"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1035) with [[General Strategies for Visualizing RDF Graphs]] in scope.
     * conditionally makes visual mapping decision to prevent default processing, and logs it.
