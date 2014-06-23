@@ -1,6 +1,6 @@
 ### What is first
 
-* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road)
+* [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road).
 * The XSL files that implement vsr2.xsl are documented using [[XSLTdoc]].
 * This is an implementation of [[General Strategies for Visualizing RDF Graphs]].
 
