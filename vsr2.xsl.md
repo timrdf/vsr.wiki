@@ -66,11 +66,7 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 
 #### Target graphical systems
 
-```
-/vsr/src/xsl/to/2graffle5.xsl (depends on /vsr/src/xsl/to/graffle.xsl)
-/vsr/src/xsl/to/2graphml.xsl 
-```
-
+The vsr2grph API enables visual strategies to be developed regardless of the target concrete graphical representation. So, once a visual strategy is written, it can be reapplied to create new formats (such as SVG, OmniGraffle, GraphML, GraphViz, etc.) without any modifications. This is achieved through the minimal coupling that the vsr2grph uses. See [[2grph.xsl]] for details of the "second half" of the vsr2grph API: writing output graphical serializations.
 
 #### Mating x2 to 2y
 
