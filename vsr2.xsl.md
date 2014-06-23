@@ -95,6 +95,8 @@ The following diagram shows the execution flow between a "x2" and a "y2", which 
 
 `d2v.xsl` aka domain to visual?
 
+#### Provenance logging during the visualization process
+
 The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form) .
 
 * **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
