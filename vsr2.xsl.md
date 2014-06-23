@@ -11,6 +11,8 @@
 
 ### Let's get to it
 
+#### Invoking VSR
+
 [bin/vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr2grf.sh):
 
 ```
