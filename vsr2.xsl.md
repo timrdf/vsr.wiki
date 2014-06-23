@@ -44,6 +44,10 @@ To create a new visual strategy, copy and work from [template.vsr.xsl](https://g
 
 template.vsr.xsl depends on rdf2.xsl and rdf-abbrev.xsl (using [these imports](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L46)).
 
+##### rdf-abbrev visual strategy
+
+##### rdf2 visual strategy
+
 
 The following two implement a verbatim visual strategy and a relatively naive abbreviated visual strategy, respectively.
 
@@ -52,13 +56,18 @@ The following two implement a verbatim visual strategy and a relatively naive ab
 /vsr/src/xsl/from/rdf-abbrev.xsl
 ```
 
-These implement a variety of visual strategies. They all depend on the previous two.
+##### OWL visual strategy 
 
-```
-/vsr/src/xsl/from/owl2.xsl
-/vsr/src/xsl/from/pml.vsr.xsl
-/vsr/src/xsl/from/prov.vsr.xsl
-```
+[src/xsl/from/owl2.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/owl2.vsr.xsl)
+
+##### PML visual strategy
+
+[src/xsl/from/pml.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/pml.vsr.xsl)
+
+##### PROV visual strategy 
+
+[src/xsl/from/prov.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/prov.vsr.xsl)
+
 
 #### Target graphical systems
 
