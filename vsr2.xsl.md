@@ -44,11 +44,11 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 
 ##### rdf-abbrev visual strategy
 
-[src/xsl/from/rdf-abbrev.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl) implements an abbreviated but relatively naive visual strategy for RDF graphs. It consolidates rdf:Lists and reification, tucks labels, lat/long, and dateTimes into the label of the URI, filters to show only a single language, swaps the "force directionality" of certain properties to lead to a nicer layout, subdues edge colors, colors labels by datatypes, abbreviates blank nodes, implements blacklisting by type, and abbreviates many RDFS axioms and some OWL cardinalities. It depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) described below.
+[src/xsl/from/rdf-abbrev.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl) implements an abbreviated but relatively naive visual strategy for RDF graphs. It consolidates rdf:Lists and reification, tucks labels, lat/long, and dateTimes into the label of the URI, filters to show only a single language, swaps the "force directionality" of certain properties to lead to a nicer layout, subdues edge colors, colors labels by datatypes, abbreviates blank nodes, implements blacklisting by type, and abbreviates many RDFS axioms and some OWL cardinalities. It depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy), described below.
 
 ##### rdf visual strategy
 
-[src/xsl/from/rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl) implements a direct, naive visual strategy for RDF graphs.
+[src/xsl/from/rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl) implements a direct, naive visual strategy for RDF graphs. It handles logging provenance to a Sesame repository (either local in-memory or to a remote), provides RDF indexing, handles namespace prefixes, a visual node identity mapper, [blacklist checker](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1035), provides [utility functions](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L77), and [provenance logger](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L85) (implementation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl)).
 
 
 
