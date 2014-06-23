@@ -39,5 +39,6 @@ The view-id function determines graphical-side identities of content-side identi
 * [Captures control](https://github.com/timrdf/vsr/wiki/vsr2.xsl#stage-1-y2-captures-initial-control) of the initial XSL transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52) (with `<xsl:template match="/">`).
 * Includes a "hidden" graphical element that points to the [[GRDDL]] transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L108); a graphic is used to survive "pass-through" editing. Pointers placed in the top-level document are lost during pass through editing.
 * Defines the [[GRDDL]] namespace prefix and includes a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L54). It also puts a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L142) so that it will survive "pass through editing" of the native format.
+* Defers to [[vsr2.xsl]] processing [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154).
 
 ### What is next
