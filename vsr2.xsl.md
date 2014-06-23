@@ -51,12 +51,6 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 [src/xsl/from/rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl) implements a direct, naive visual strategy for RDF graphs, and also provides a variety of functionality for use by higher-level visual strategies. It handles logging provenance to a Sesame repository (either local in-memory or to a remote), provides RDF indexing, handles namespace prefixes, a visual node identity mapper, [blacklist checker](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1035), provides [utility functions](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L77), and [provenance logger](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L85) (implementation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl)).
 
 
-
-```
-/vsr/src/xsl/from/rdf2.xsl
-/vsr/src/xsl/from/rdf-abbrev.xsl
-```
-
 ##### OWL visual strategy 
 
 [src/xsl/from/owl2.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/owl2.vsr.xsl)
