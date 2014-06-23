@@ -39,6 +39,9 @@ The view-id function determines graphical-side identities of content-side identi
 * [Captures control](https://github.com/timrdf/vsr/wiki/vsr2.xsl#stage-1-y2-captures-initial-control) of the initial XSL transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52) (with `<xsl:template match="/">`).
 * Includes a "hidden" graphical element that points to the [[GRDDL]] transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L108); a graphic is used to survive "pass-through" editing. Pointers placed in the top-level document are lost during pass through editing.
 * Defines the [[GRDDL]] namespace prefix and includes a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L54). It also puts a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L142) so that it will survive "pass through editing" of the native format.
-* Defers to [[vsr2.xsl]] processing [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154).
+* Defers to [[vsr2.xsl]] processing [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154). That processing is responsible for calling the node and edge creation templates that comprise the vsr2grph API. 2graffle.xsl includes [2graffle5.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl) with [this import statement ](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L38), which provides the implementation for functions:
+    * [vsr:view-id](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L27)
+    * [template name="node"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L137)
+    * [template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L511)
 
 ### What is next
