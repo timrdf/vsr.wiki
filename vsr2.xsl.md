@@ -57,6 +57,8 @@ These implement a variety of visual strategies. They all depend on the previous 
 /vsr/src/xsl/from/prov.vsr.xsl
 ```
 
+To create a new visual strategy, copy and work from [template.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl).
+
 #### Target graphical systems
 
 ```
