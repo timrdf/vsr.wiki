@@ -41,7 +41,7 @@ bash-3.2$ head foaf.rdf.graffle
 
 #### Existing Visual Strategies
 
-To create a new visual strategy, copy and work from [template.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl). Replace "template" and "TEMPLATE" with the name of your input visual strategy. For example, if the visual strategy is intended for VoID instance data, use "VOID".
+To create a new visual strategy, copy and work from [template.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl). Replace "template" and "TEMPLATE" with the name of your input visual strategy. For example, if the visual strategy is intended for [VoID](http://www.w3.org/TR/void/) instance data, use "VOID".
 
 
 The following two implement a verbatim visual strategy and a relatively naive abbreviated visual strategy, respectively.
