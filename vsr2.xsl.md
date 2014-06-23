@@ -126,18 +126,27 @@ These implement a variety of visual strategies. They all depend on the previous 
 
 #### Mating x2 to 2y
 
-vsr2grf.sh constructs the root xsl based on the requested visual strategy (x2) and the target graphical system (2y). For example, the following is created when `vsr2grf.sh rdf graffle` is used:
+[vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr2grf.sh) constructs a root XSL based on the requested visual strategy (i.e. "x2") and the target graphical system (i.e. "2y"). For example, the following is created when `vsr2grf.sh rdf graffle` is used:
 
 ```
 <xsl:transform version="2.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-   <xsl:include href="/Users/me/vsr/src/xsl/from/rdf-abbrev.xsl"/>
-   <xsl:include href="/Users/me/vsr/src/xsl/to/2graffle5.xsl"/>
+   <xsl:include href="/Users/me/vsr/src/xsl/from/rdf-abbrev.xsl"/> <!-- this is the "x2" -->
+   <xsl:include href="/Users/me/vsr/src/xsl/to/2graffle5.xsl"/>    <!-- this is the "2y" -->
 </xsl:transform>
 ```
 
 (`demo2graffle5.xsl` shows the first prototype of this pattern, using direct calls to the node creation templates without walking the host input format.)
 
-The following diagram shows the execution flow from 2y.xsl's match on `/`, which defers to x2.xsl's `mode="visual-element"` templates, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
+The following diagram shows the execution flow between a "x2" and a "y2".
+
+##### Stage 1) y2 captures initial control
+
+2y.xsl is responsible for capturing initial control of visualization by matching on the document root (`/`). 
+
+* First, 2y should provide any "header setup" before turning to focus on serializing nodes and edges.
+* Second, 2y should include a [[GRDDL]] pointer in a location that will survive "pass through" editing in the native graphical format.
+
+ to, which defers to x2.xsl's `mode="visual-element"` templates, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
