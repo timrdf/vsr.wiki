@@ -44,10 +44,13 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 
 ##### rdf-abbrev visual strategy
 
+[src/xsl/from/rdf-abbrev.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl) implement s an abbreviated but relatively naive visual strategy for RDF graphs. It depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) described below.
+
 ##### rdf visual strategy
 
+[src/xsl/from/rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl) implements a direct, naive visual strategy for RDF graphs.
 
-The following two implement a verbatim visual strategy and a relatively naive abbreviated visual strategy, respectively.
+
 
 ```
 /vsr/src/xsl/from/rdf2.xsl
