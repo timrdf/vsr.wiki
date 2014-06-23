@@ -49,8 +49,8 @@ If you haven't added any special handling, template.vsr.xsl will pickup rdf2.xsl
 A summary of the default processing stream:
 
 * graffle5.xsl
-    * entering at [<xsl:template match="/">](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52)
-    * deferring at [<xsl:apply-templates select="*"/>](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
+    * entering at [xsl:template match="/"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52)
+    * deferring at [xsl:apply-templates select="*"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
 * [rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L137)'s `<xsl:template match="rdf:RDF">`
 
 
