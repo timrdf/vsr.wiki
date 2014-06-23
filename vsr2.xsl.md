@@ -81,7 +81,9 @@ The vsr2grph API enables visual strategies to be developed regardless of the tar
 
 (`demo2graffle5.xsl` shows the first prototype of this pattern, using direct calls to the node creation templates without walking the host input format.)
 
-The following diagram shows the execution flow between a "x2" and a "y2".
+The following diagram shows the execution flow between a "x2" and a "y2", which we describe in stages below.
+
+<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
 ##### Stage 1) y2 captures initial control
 
@@ -90,8 +92,6 @@ The following diagram shows the execution flow between a "x2" and a "y2".
 * First, 2y should provide any "header setup" before turning to focus on serializing nodes and edges. This should include a [[GRDDL]] transformation pointer in a location thtat will survive "pass through" editing in the native graphical format.
 
  to, which defers to x2.xsl's `mode="visual-element"` templates, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
-
-<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
 `d2v.xsl` aka domain to visual?
 
