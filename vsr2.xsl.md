@@ -34,13 +34,11 @@ bash-3.2$ head foaf.rdf.graffle
          <string>com.omnigroup.OmniGrafflePro</string>
 ```
 
-#### Implementation
-
-[[XSLTDoc]] of this code is at `vsr/doc/xsltdoc/index.html`
-
 #### Existing Visual Strategies
 
 To create a new visual strategy, copy and work from [template.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl). Replace "template" and "TEMPLATE" with the name of your input visual strategy. For example, if the visual strategy is intended for [VoID](http://www.w3.org/TR/void/) instance data, use "VOID" (though, we [already have one](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl) that reproduces [the lodcloud diagram](http://lod-cloud.net/)).
+
+[[XSLTDoc]] of these visual strategies is at `vsr/doc/xsltdoc/index.html`
 
 template.vsr.xsl depends on rdf2.xsl and rdf-abbrev.xsl (using [these imports](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L46)).
 
