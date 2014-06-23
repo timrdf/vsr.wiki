@@ -51,20 +51,6 @@ The view-id function determines graphical-side identities of content-side identi
     * [template name="node"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L137)
     * [template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L511)
 
-#### Provenance logging during the visualization process
-
-The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form) .
-
-* **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
-    * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
-    * **x®^_** : [explainResource(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272) 
-* **®~** : [arriveTriple(s,p)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L158) 
-* **®~o** : [arriveTriple(s,p,o)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L116) 
-    * **x®~oA** : [explainTriple(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L342) 
-    * **x®~o^_** : [explainTriple(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L402) 
-
-<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
-
 ### What is next
 
 * The output of the vsr2grph process enables [[Recovering Data from View]].
