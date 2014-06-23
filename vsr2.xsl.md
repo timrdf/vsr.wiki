@@ -42,6 +42,8 @@ To create a new visual strategy, copy and work from [template.vsr.xsl](https://g
 
 template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) and [rdf-abbrev.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-abbrev-visual-strategy) (using [these imports](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L46)), discussed below.
 
+Once 2graph.xsl]] defers to the visual strategy, [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy) will pick up the initial domain form processing ([here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L137)) by listing prefix mappings ([here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L161)) and then deferring to a higher-level visual strategy for each resource occurrence, sorted by namespace precedence ([here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L252)).
+
 ##### rdf-abbrev visual strategy
 
 [src/xsl/from/rdf-abbrev.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl) implements an abbreviated but relatively naive visual strategy for RDF graphs. It consolidates rdf:Lists and reification, tucks labels, lat/long, and dateTimes into the label of the URI, filters to show only a single language, swaps the "force directionality" of certain properties to lead to a nicer layout, subdues edge colors, colors labels by datatypes, abbreviates blank nodes, implements blacklisting by type, and abbreviates many RDFS axioms and some OWL cardinalities. It depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy), described below.
