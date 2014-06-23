@@ -1,6 +1,6 @@
 ### What is first
 
-* [vsr2.xsl] discusses the first half of the vsr2grph visual strategy API.
+* [[vsr2.xsl]] discusses the first half of the vsr2grph visual strategy API.
 
 ### What we will cover
 
