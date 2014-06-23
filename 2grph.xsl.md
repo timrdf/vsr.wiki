@@ -34,6 +34,7 @@ The view-id function determines graphical-side identities of content-side identi
 
 #### 2graffle
 
+* Captures control of the initial XSL transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52) (with `<xsl:template match="/">`).
 * [2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) inserts a [[GRDDL]] pointer [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L142).
 
 ### What is next
