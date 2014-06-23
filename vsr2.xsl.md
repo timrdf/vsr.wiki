@@ -96,7 +96,7 @@ The following diagram shows the execution flow between a "x2" and a "y2", which 
 
 #### Provenance logging during the visualization process
 
-The following functions are called by the visual strategy to provide justification for decisions about visual mappings of the input data. A shorthand notation is used in the log to distinguish among the kinds of explanations being provided (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form). Calls to these functions result in a "human readable" log to stderr, AND a PROV-O record into a local or remote Sesame repository. The local repository is also appended at the end of the "human readable" log.
+The following functions should be called by the visual strategy to provide justification for decisions about visual mappings of the input data. A shorthand notation is used in the log to distinguish among the kinds of explanations being provided (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form). Calls to these functions result in a "human readable" log to stderr, AND a PROV-O record into a local or remote Sesame repository. The local repository is also appended at the end of the "human readable" log.
 
 * **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
     * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
