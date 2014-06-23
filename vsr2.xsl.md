@@ -97,17 +97,7 @@ The following diagram shows the execution flow between a "x2" and a "y2", which 
 
 #### Namespaces
 
-These files just contain variables for all terms in a variety of vocabularies.
-
-```
-vsr/src/xsl/ns/dc-ns.xsl
-vsr/src/xsl/ns/ov-ns.xsl
-vsr/src/xsl/ns/owl-ns.xsl
-vsr/src/xsl/ns/pml-ns.xsl
-vsr/src/xsl/ns/prov-ns.xsl
-vsr/src/xsl/ns/rl-ns.xsl
-vsr/src/xsl/ns/wgs-ns.xsl
-```
+The files in [src/xsl/ns](https://github.com/timrdf/vsr/tree/master/src/xsl/ns) contain variables for all terms in a variety of vocabularies.
 
 ```
 <xsl:transform version="2.0"
