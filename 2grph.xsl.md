@@ -12,6 +12,8 @@ The following illustration shows the minimal coupling between a visual strategy 
 
 <img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/x2-x2y-2y-pattern.png" alt="2y.xsl flowing to 2x.xsl and back"/>
 
+We have implementations for four target concrete graphical formats. They are shown below sorted from most mature to least.
+
 * [2graffle](#2graffle)
 * [2svg.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
 * 2graphml.xsl
