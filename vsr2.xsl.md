@@ -100,9 +100,9 @@ The following functions should be called by the visual strategy to provide justi
 
 The following two lists of explanation functions lead to their implementation, and facilitate a comparison of their the arguments, respectively.
 
-* **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
-    * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
-    * **x®^_** : [explainResource(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272) 
+* **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) - a visual strategy is "visiting" a particular resource and will either defer to another handler or make the visual mapping decision.
+    * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) - the visual strategy handler made a decision to act on the visited resource in a particular "blackbox" way. 
+    * **x®^_** : [explainResource(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272)  - the visual strategy handler made a decision to apply a property-value to the graphic. 
 * **®~** : [arriveTriple(s,p)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L158) 
 * **®~o** : [arriveTriple(s,p,o)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L116) 
     * **x®~oA** : [explainTriple(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L342) 
