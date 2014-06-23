@@ -34,7 +34,7 @@ bash-3.2$ head foaf.rdf.graffle
          <string>com.omnigroup.OmniGrafflePro</string>
 ```
 
-#### Existing Visual Strategies
+#### Existing Visual Strategies (i.e. "the first half")
 
 To create a new visual strategy, copy and work from [template.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl). Replace "template" and "TEMPLATE" with the name of your input visual strategy. For example, if the visual strategy is intended for [VoID](http://www.w3.org/TR/void/) instance data, use "VOID" (though, we [already have one](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl) that reproduces [the lodcloud diagram](http://lod-cloud.net/)).
 
@@ -64,11 +64,11 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 [src/xsl/from/prov.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/prov.vsr.xsl)
 
 
-#### Target graphical systems
+#### Target graphical systems (i.e. "the second half")
 
 The vsr2grph API enables visual strategies to be developed regardless of the target concrete graphical representation. So, once a visual strategy is written, it can be reapplied to create new formats (such as SVG, OmniGraffle, GraphML, GraphViz, etc.) without any modifications. This is achieved through the minimal coupling that the vsr2grph uses. See [[2grph.xsl]] for details of the "second half" of the vsr2grph API: writing output graphical serializations.
 
-#### Mating x2 to 2y
+#### Mating x2 to 2y (i.e. "combining the two halves")
 
 [vsr2grf.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr2grf.sh) constructs a root XSL based on the requested visual strategy (i.e. "x2") and the target graphical system (i.e. "2y"). For example, the following is created when `vsr2grf.sh rdf graffle` is used:
 
