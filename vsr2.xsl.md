@@ -98,6 +98,8 @@ The following diagram shows the execution flow between a "x2" and a "y2", which 
 
 The following functions should be called by the visual strategy to provide justification for decisions about visual mappings of the input data. A shorthand notation is used in the log to distinguish among the kinds of explanations being provided (`®` is "Resource", `x` is "explain" (no `x` implies a pre-explanation "arrival"), `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form). Calls to these functions result in a "human readable" log to stderr that can be helpful while developing the visual strategy, AND the calls result in a PROV-O record about the visual mapping decision into a local or remote Sesame repository. The local repository is appended at the end of the "human readable" log.
 
+The following two lists of explanation functions lead to their implementation, and facilitate a comparison of their the arguments, respectively.
+
 * **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
     * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
     * **x®^_** : [explainResource(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272) 
