@@ -46,6 +46,14 @@ Once [[2grph.xsl]] defers to the visual strategy, [rdf2.xsl](https://github.com/
 
 If you haven't added any special handling, template.vsr.xsl will pickup rdf2.xsl's deferral [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L780) with `<xsl:template match="rdf:Description/*" priority="-.25">`. The template announces its arrival at the triple using `acv:arriveTriple($owl:sameAs,$subject,$predicate,$object,$deferrer)`, then defers to the [contextualized view template](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L914) using a "global view context". The contextualized view template in turn defers to [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy)'s core Blacklist Checker, passing it 20 or so of the rdf:Property and rdfs:Class [[General Strategies for Visualizing RDF Graphs]] classifications.
 
+A summary of the default processing stream:
+
+* graffle5.xsl
+    * entering at [<xsl:template match="/">](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52)
+    * deferring at [<xsl:apply-templates select="*"/>](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
+* [rdf2.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L137)'s `<xsl:template match="rdf:RDF">`
+
+
 ##### rdf-abbrev visual strategy
 
 [src/xsl/from/rdf-abbrev.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl) implements an abbreviated but relatively naive visual strategy for RDF graphs. It consolidates rdf:Lists and reification, tucks labels, lat/long, and dateTimes into the label of the URI, filters to show only a single language, swaps the "force directionality" of certain properties to lead to a nicer layout, subdues edge colors, colors labels by datatypes, abbreviates blank nodes, implements blacklisting by type, and abbreviates many RDFS axioms and some OWL cardinalities. It depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.xsl#rdf-visual-strategy), described below.
