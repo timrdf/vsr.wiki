@@ -51,11 +51,23 @@ A summary of the default processing stream:
 * graffle5.xsl
     * enters at [xsl:template match="/"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52)
     * inserts GRDDL transformation link.
-    * defers to visual strategy at [xsl:apply-templates select="*"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
+    * defers to visual strategy (i.e. rdf2.xsl) at [xsl:apply-templates select="*"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L154)
 * rdf2.xsl
     * enters at [xsl:template match="rdf:RDF"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L137)
     * inserts graphic for namespace prefixes.
-    * defers at [xsl:apply-templates select="current-group()"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L252)
+    * defers to visual strategy (i.e. template.vsr.xsl) at [xsl:apply-templates select="current-group()"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L252)
+* template.vsr.xsl
+    * enters at [xsl:template match="rdf:Description/*" priority="-.25"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L791)
+    * optionally applies contextualized views
+    * defers to contextualized view at [xsl:apply-templates select="." mode="view-contextualized"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L908)
+    * enters contextualized view at [xsl:template match="rdf:Description/*" priority="-.25" mode="view-contextualized"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L914)
+    * defers to RDF Blacklist Checker at [xsl:apply-templates select="." mode="blacklist_checker"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/template.vsr.xsl#L928), passing down 20 configurations for [[General Strategies for Visualizing RDF Graphs]].
+* rdf2.xsl
+    * enters RDF Blacklist Checker at [xsl:template match="*" mode="blacklist_checker"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1035) with [[General Strategies for Visualizing RDF Graphs]] in scope.
+    * conditionally makes visual mapping decision to prevent default processing, and logs it.
+    * if not blacklisted, defers again at [xsl:apply-templates select="." mode="default"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1189)
+* rdf-abbrev.xsl (if your visual strategy doesn't override an appropriate "default")
+    * enters at [xsl:template match="rdf:Description/*" mode="default"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L579)
 
 
 ##### rdf-abbrev visual strategy
