@@ -34,7 +34,7 @@ The view-id function determines graphical-side identities of content-side identi
 
 #### 2graffle
 
-[2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) implements the OmniGraffle concrete graphical format.
+[2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) implements the OmniGraffle concrete target graphical format.
 
 * Captures control of the initial XSL transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L52) (with `<xsl:template match="/">`).
 * Defines the [[GRDDL]] namespace prefix and includes a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L54). It also puts a pointer to the transformation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L142) so that it will survive "pass through editing" of the native format.
