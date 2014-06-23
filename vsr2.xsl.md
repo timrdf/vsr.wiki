@@ -63,7 +63,6 @@ template.vsr.xsl depends on [rdf2.xsl](https://github.com/timrdf/vsr/wiki/vsr2.x
 
 [src/xsl/from/prov.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/prov.vsr.xsl)
 
-
 #### Target graphical systems (i.e. "the second half")
 
 The vsr2grph API enables visual strategies to be developed regardless of the target concrete graphical representation. So, once a visual strategy is written, it can be reapplied to create new formats (such as SVG, OmniGraffle, GraphML, GraphViz, etc.) without any modifications. This is achieved through the minimal coupling that the vsr2grph uses. See [[2grph.xsl]] for details of the "second half" of the vsr2grph API: writing output graphical serializations.
@@ -94,6 +93,20 @@ The following diagram shows the execution flow between a "x2" and a "y2", which 
  to, which defers to x2.xsl's `mode="visual-element"` templates, back to 2y.xsl's templates for the `node` and `edge` in the appropriate target graphical format.
 
 `d2v.xsl` aka domain to visual?
+
+#### Provenance logging during the visualization process
+
+The following functions are called to justify visual mapping decisions. The visual notation on the left is reported in the output log to help debugging (`x` is "explain", `®` is "Resource", `~` is some (known) predicate, `o` is an object (either literal or resource), `A` is some named "action", `^_` is an "attribute-value" of the visual form) .
+
+* **®** : [arriveResource](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L75) 
+    * **x®A** : [explainResource(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L207) 
+    * **x®^_** : [explainResource(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L272) 
+* **®~** : [arriveTriple(s,p)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L158) 
+* **®~o** : [arriveTriple(s,p,o)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L116) 
+    * **x®~oA** : [explainTriple(action)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L342) 
+    * **x®~o^_** : [explainTriple(property,value)](https://github.com/timrdf/vsr/blob/master/src/xsl/util/explain.xsl#L402) 
+
+<img src="https://raw.github.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png" alt="The different arguments to the explain functions"/>
 
 #### Namespaces
 
