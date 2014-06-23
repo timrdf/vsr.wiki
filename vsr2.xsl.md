@@ -68,6 +68,10 @@ A summary of the default processing stream:
     * if not blacklisted, defers again at [xsl:apply-templates select="." mode="default"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L1189)
 * rdf-abbrev.xsl (if your visual strategy doesn't override an appropriate "default")
     * enters at [xsl:template match="rdf:Description/*" mode="default"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L579)
+    * determines visual mapping characteristics, logging each decision.
+    * tries to defers to node creation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1278) and [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1296) before [just doing it itself](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1307).
+        * node creation could defer to itself using view context [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1387).
+    * creates a visual edge with [xsl:call-template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1334)
 
 
 ##### rdf-abbrev visual strategy
