@@ -72,6 +72,8 @@ A summary of the default processing stream:
     * tries to defers to node creation [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1278) and [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1296) before [just doing it itself](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1307).
         * node creation could defer to itself using view context [here](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1387).
     * creates a visual edge with the vsr2grph API call [xsl:call-template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf-abbrev.xsl#L1334) (whose implementation is provided by one of the many [[2grph.xsl]]'s.
+* an implementation of 2grph (defaults: [src/xsl/to](https://github.com/timrdf/vsr/tree/master/src/xsl/to))
+    * enters template `xsl:template name="node"` and `xsl:template name="edge"`.
 
 
 ##### rdf-abbrev visual strategy
