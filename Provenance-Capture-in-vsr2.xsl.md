@@ -3,6 +3,7 @@
 * [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) provides csv2rdf4lod-automation, SPARQL endpoint, and metadata
 * The provenance uses the organizing principles from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [[vsr2.xsl]] implements the provenance capture.
+* The technique described on this page is also discussed in our [COLD 2013 submission](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supplemental-Material).
 * Ashley Clark's [very nice discussion about provenance in XSL](http://hdl.handle.net/2142/34679).
 * Jun Zhao's and Jeni Tennison's [OPMV XSLT Module](http://open-biomed.sourceforge.net/opmv/ns-20101006.html#sec-module).
     * [more documentation](https://code.google.com/p/opmv/wiki/GuideOfXsltModule)
