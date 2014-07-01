@@ -3,7 +3,7 @@
 * [Rubber, meet road](https://github.com/timrdf/vsr/wiki#rubber-meet-road).
 * The XSL files that implement vsr2.xsl are documented using [[XSLTdoc]].
 * This is an implementation of [[General Strategies for Visualizing RDF Graphs]].
-* [[Provenance Capture in vsr2.xsl]]
+* [[Provenance Capture in vsr2.xsl]] (which is also discussed [below](#provenance-logging-during-the-visualization-process))
 
 ### What we will cover
 
