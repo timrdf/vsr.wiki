@@ -5,6 +5,8 @@
 * [[vsr2.xsl]] implements the provenance capture.
 * Ashley Clark's [very nice discussion about provenance in XSL](http://hdl.handle.net/2142/34679).
 * Jun Zhao's and Jeni Tennison's [OPMV XSLT Module](http://open-biomed.sourceforge.net/opmv/ns-20101006.html#sec-module).
+    * [more documentation](https://code.google.com/p/opmv/wiki/GuideOfXsltModule)
+    * [vocab ns](http://prefix.cc/xslopm)
 
 ### What we will cover
 
