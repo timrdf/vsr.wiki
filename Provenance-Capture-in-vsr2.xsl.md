@@ -4,6 +4,7 @@
 * The provenance uses the organizing principles from [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [[vsr2.xsl]] implements the provenance capture.
 * Ashley Clark's [very nice discussion about provenance in XSL](http://hdl.handle.net/2142/34679).
+* Jun Zhao's and Jeni Tennison's [OPMV XSLT Module](http://open-biomed.sourceforge.net/opmv/ns-20101006.html#sec-module).
 
 ### What we will cover
 
