@@ -78,3 +78,5 @@ Transforming foaf.rdf to ./foaf.rdf.graffle
     * SPARQL query for all depicted resources, and dereference them all. Publish as new dataset, which is a superset of the visualization derived datasubset.
 
 ### What is next
+
+* [[vsr2.xsl]]
