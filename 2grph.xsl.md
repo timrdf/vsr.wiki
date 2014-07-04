@@ -55,6 +55,8 @@ The view-id function determines graphical-side identities of content-side identi
 
 [2svg.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl)
 
+Places svg:metadata onto each svg:g that it creates ([here](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2svg.xsl#L162)).
+
 ### What is next
 
 * The output of the vsr2grph process enables [[Recovering Data from View]].
