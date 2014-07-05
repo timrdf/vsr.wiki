@@ -98,6 +98,10 @@ A summary of the default processing stream:
 
 [src/xsl/from/prov.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/prov.vsr.xsl)
 
+##### VoID Linksets / datahub.io visual strategy
+
+[src/xsl/from/linksets.vsr.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/from/linksets.vsr.xsl)
+
 #### Target graphical systems (i.e. "the second half")
 
 The vsr2grph API enables visual strategies to be developed regardless of the target concrete graphical representation. So, once a visual strategy is written, it can be reapplied to create new formats (such as SVG, OmniGraffle, GraphML, GraphViz, etc.) without any modifications. This is achieved through the minimal coupling that the vsr2grph uses. See [[2grph.xsl]] for details of the "second half" of the vsr2grph API: writing output graphical serializations.
