@@ -1,3 +1,5 @@
+http://rhizomik.net/html/rhizomer/
+
 http://dev.data2000.no/sgvizler/
 
 http://www.wired.com/2014/04/tree-diagrams-the-most-important-data-viz-tool-in-history
