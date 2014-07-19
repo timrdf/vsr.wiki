@@ -1,3 +1,5 @@
+https://www.researchgate.net/post/Is_there_any_ontology_about_visualization
+
 http://www.sciencedirect.com/science/article/pii/S0097849313001933
 
 https://github.com/jimmccusker/rdfviewer
