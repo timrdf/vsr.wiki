@@ -1,3 +1,5 @@
+http://figshare.com/blog/Diving_into_the_haystack_to_make_more_hay_/130
+
 http://www.yuriweb.com/
 
 https://www.researchgate.net/post/Is_there_any_ontology_about_visualization
