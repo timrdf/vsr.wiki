@@ -11,4 +11,4 @@ URIs for formats are more specific than MIMEs [from W3C](http://www.w3.org/ns/fo
 curl -H "X-Accept: http://www.w3.org/ns/formats/RDF_XML" -L http://richard.cyganiak.de/2008/03/rdfbugs/accept.php
 ```
 
-
+A bunch of Accept headers [in df-epoch.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh#L214)
