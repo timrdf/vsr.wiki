@@ -3,3 +3,7 @@ Linked Open Colors was [announced](http://lists.w3.org/Archives/Public/public-lo
 * http://purl.org/colors -> http://linkedopencolors.moreways.net/
 
 http://purl.org/colors/rgb/255,0,0
+
+### Related work
+
+* http://datavisualization.ch/inside/how-we-created-color-scales/
