@@ -16,7 +16,7 @@ This page describes how to apply [grddl.xsl](https://github.com/timrdf/csv2rdf4l
     * create new [net.sf.saxon.s9api.Processor](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/Processor)(false) (not licensed)
     * `XsltCompiler compiler = processor.newXsltCompiler()` to create a [XsltCompiler](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/XsltCompiler)
     * `XsltCompiler.`[compile](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/XsltCompiler@compile)`(`[StreamSource](http://docs.oracle.com/javase/1.5.0/docs/api/javax/xml/transform/stream/StreamSource.html)`)` to produce an [XsltExecutable](http://www.saxonica.com/documentation/index.html#!javadoc/net.sf.saxon.s9api/XsltExecutable).
-   * [StreamSource](http://docs.oracle.com/javase/1.5.0/docs/api/javax/xml/transform/stream/StreamSource.html) can be instantiate using "the usual", i.e. File, InputStream, Reader, URL).
+   * [StreamSource](http://docs.oracle.com/javase/1.5.0/docs/api/javax/xml/transform/stream/StreamSource.html) can be instantiate using "the usual", i.e. File, InputStream, Reader, and URL.
 
 #### Circa 2006
 
