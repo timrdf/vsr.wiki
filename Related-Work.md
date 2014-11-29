@@ -1,3 +1,7 @@
+http://datao.net/
+
+https://github.com/Graphity/graphity-client
+
 Have you ever seen a rad D3 visualization and wondered what the data that created it looks like in its raw form? You’re in luck! [D3 Deconstructor](http://ucbvislab.github.io/d3-deconstructor/), a Chrome extension from UC Berkeley’s VisLab, does exactly that. [from changelog](http://thechangelog.com/extract-raw-data-d3-visualizations-chrome-extension/)
 
 
