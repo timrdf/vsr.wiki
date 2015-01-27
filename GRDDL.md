@@ -11,3 +11,5 @@ GRDDL: Gleaning Resource Descriptions from Dialects of Languages
    </Document>
 </kml>
 ```
+
+GRDDL scripts in https://github.com/timrdf/vsr/tree/master/src/xsl/grddl
