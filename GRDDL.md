@@ -5,10 +5,15 @@ GRDDL: Gleaning Resource Descriptions from Dialects of Languages
 [grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl)
 
 ```
-<kml  xmlns:grddl="http://www.w3.org/2003/g/data-view#");
-            grddl:transformation="
+<kml  xmlns:grddl="http://www.w3.org/2003/g/data-view#"
+            grddl:transformation="https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl">
    <Document>
    </Document>
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about="http://provenanceweb.org/format/mime/application/1d-interleaved-parityfec">
+         <rdf:type rdf:resource="http://purl.org/dc/terms/FileFormat"/>
+      </rdf:Description>
+   </rdf:RDF>
 </kml>
 ```
 
