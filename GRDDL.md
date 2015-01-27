@@ -2,8 +2,6 @@ GRDDL: Gleaning Resource Descriptions from Dialects of Languages
 
 [grddl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.sh) implements http://www.w3.org/TR/grddl-primer/
 
-[grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl)
-
 ```
 <kml  xmlns:grddl="http://www.w3.org/2003/g/data-view#"
             grddl:transformation="https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl">
@@ -16,5 +14,7 @@ GRDDL: Gleaning Resource Descriptions from Dialects of Languages
    </rdf:RDF>
 </kml>
 ```
+
+[grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) will find [the link to the GRDDL transformation](https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl) from the input above.
 
 GRDDL scripts in https://github.com/timrdf/vsr/tree/master/src/xsl/grddl
