@@ -2,7 +2,7 @@ GRDDL: [Gleaning Resource Descriptions from Dialects of Languages](http://www.w3
 
 ```
 <kml  xmlns:grddl="http://www.w3.org/2003/g/data-view#"
-            grddl:transformation="https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl">
+            grddl:transformation="https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/rdfxml.xsl">
    <Document>
    </Document>
    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -13,7 +13,7 @@ GRDDL: [Gleaning Resource Descriptions from Dialects of Languages](http://www.w3
 </kml>
 ```
 
-[grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) will find [the link to the GRDDL transformation](https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl) from the input above.
+[grddl.xsl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.xsl) will find [the link to the GRDDL transformation](https://raw.githubusercontent.com/timrdf/vsr/master/src/xsl/grddl/rdfxml.xsl) from the input above.
 
 [grddl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/grddl.sh) uses **grddl.xsl** to find the link to the GRDDL transformation (an XSL), then applies the XSL to the input from which it found the link.
 
