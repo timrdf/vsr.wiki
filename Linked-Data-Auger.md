@@ -10,7 +10,7 @@ In our [COLD 2013 paper](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supple
 We gave an example related to limiting which domains were crawled:
 
 > For example, one forage execution from our demonstration retrieved Linked Data from the dx.doi.org
-> domain8. Although this provided valuable bibliographic information that could be used in related
+> domain. Although this provided valuable bibliographic information that could be used in related
 > analyses, it was ancillary for the current task, invoked their servers unnecessarily, and cluttered
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
