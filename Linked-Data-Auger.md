@@ -14,3 +14,7 @@ We gave an example related to limiting which domains were crawled:
 > analyses, it was ancillary for the current task, invoked their servers unnecessarily, and cluttered
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
+
+### Related work
+
+* [SQUIN](http://squin.sourceforge.net/index.shtml)
