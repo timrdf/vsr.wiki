@@ -15,6 +15,16 @@ We gave an example related to limiting which domains were crawled:
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
 
+###
+
+#### The view that you're given is never the whole story
+
+[bin 52](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/sculpted-histogram/version/2015-Feb-07/TwoDimensionalBinner/2015-Feb-08_13-39_1423420799151_ms/bin/52)
+
+#### The backstory
+
+[agi-com-satellite-database-2014-May-03.ttl.gz](http://ieeevis.tw.rpi.edu/source/agi-com/file/satellite-database/version/2014-May-03/conversion/agi-com-satellite-database-2014-May-03.ttl.gz)
+
 ### Related work
 
 * [SQUIN](http://squin.sourceforge.net/index.shtml)
