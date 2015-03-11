@@ -25,9 +25,9 @@ The following histogram shows the number of satellites that each country owns. C
 
 The tallest bar, i.e. the count of 5,793 satellites owned by the Commonwealth of Independent States, has a (rather long) URI "[bin 52](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/sculpted-histogram/version/2015-Feb-07/TwoDimensionalBinner/2015-Feb-08_13-39_1423420799151_ms/bin/52)". We can use the Linked Data Auger to apply [this SPARQL query](http://ieeevis.tw.rpi.edu/id/sparql-query/3d65bd9ad7476259e9c3880b07dbbbfb) to that single URI to gather the 3,xxx triples of Linked Data necessary for the following rendering:
 
-#### The backstory
+#### Original data
 
-[agi-com-satellite-database-2014-May-03.ttl.gz](http://ieeevis.tw.rpi.edu/source/agi-com/file/satellite-database/version/2014-May-03/conversion/agi-com-satellite-database-2014-May-03.ttl.gz)
+The histograms were created from [agi-com-satellite-database-2014-May-03.ttl.gz](http://ieeevis.tw.rpi.edu/source/agi-com/file/satellite-database/version/2014-May-03/conversion/agi-com-satellite-database-2014-May-03.ttl.gz).
 
 ### Related work
 
