@@ -15,6 +15,8 @@ We gave an example related to limiting which domains were crawled:
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
 
+With the Linked Data Auger, we go in a slightly different direction by steering and constraining how Linked Data is gathered based on what is needed for a specific view.
+
 ### An example
 
 The following histogram shows the number of satellites that each country owns. Clicking the png image below will link to a tiff version that is [content preserved](Content Preserving Graphics), i.e. it has 320 RDF triples embedded as an alternate representation of the satellite grouping.
