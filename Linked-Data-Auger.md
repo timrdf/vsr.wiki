@@ -15,9 +15,11 @@ We gave an example related to limiting which domains were crawled:
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
 
-###
+### An example
 
 #### The view that you're given is never the whole story
+
+<img src="https://github.com/timrdf/vsr/blob/master/doc/examples/bin52/rastered_2015-Feb-07_20-10_1423357818377_ms.tiff?raw=true"/>
 
 [bin 52](http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/sculpted-histogram/version/2015-Feb-07/TwoDimensionalBinner/2015-Feb-08_13-39_1423420799151_ms/bin/52)
 
