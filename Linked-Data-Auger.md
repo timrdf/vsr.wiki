@@ -19,7 +19,7 @@ With the Linked Data Auger, we go in a slightly different direction by steering 
 
 ### An example
 
-The following histogram shows the number of satellites that each country owns. Clicking the png image below will link to a tiff version that is [content preserved](Content Preserving Graphics), i.e. it has 320 RDF triples embedded as an alternate representation of the satellite grouping. Thus, the file can be considered *both* 1-star and [5-star data](http://5stardata.info/).
+The following histogram shows the number of satellites that each country owns. Clicking the png image below will link to a tiff version that is [content preserved](Content Preserving Graphics), i.e. it has 320 RDF triples embedded as an alternate representation of the satellite grouping. Thus, the file can be considered *both* 1-star *and* [5-star data](http://5stardata.info/).
 
 <a href="https://github.com/timrdf/vsr/blob/master/doc/examples/bin52/rastered_2015-Feb-07_20-10_1423357818377_ms.tiff?raw=true"><img src="https://github.com/timrdf/vsr/blob/master/doc/examples/bin52/rastered_2015-Feb-07_20-10_1423357818377_ms.png?raw=true"/></a>
 
