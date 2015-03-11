@@ -7,7 +7,7 @@ In our [COLD 2013 paper](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supple
 > techniques are required to 1) provide context-free overview+detail of arbitrary RDF data that has
 > been accumulated and 2) empower the analyst to steer and throttle the automated foraging. 
 
-Although we gave an example related to limiting which domains were crawled...
+Although we gave an example related to limiting which domains to crawl...
 
 > For example, one forage execution from our demonstration retrieved Linked Data from the dx.doi.org
 > domain. Although this provided valuable bibliographic information that could be used in related
