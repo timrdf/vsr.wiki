@@ -15,7 +15,7 @@ Although we gave an example related to limiting which domains were crawled...
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
 
-... we go in a slightly different direction with the Linked Data Auger. The Linked Data Auger can steer and constrain how to gather Linked Data based on what we need (and only what we need) for a specific view. And, it tackles restricting which domains to crawl as a special case!
+... we go in a slightly different direction with the Linked Data Auger. The Linked Data Auger can steer and constrain how to gather Linked Data based on what we need (and only what we need) for a specific view. And, it tackles restricting which domains to crawl as a simple case!
 
 ### An example
 
