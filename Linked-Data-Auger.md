@@ -7,7 +7,7 @@ In our [COLD 2013 paper](https://github.com/timrdf/ieeevis/wiki/COLD-2013-Supple
 > techniques are required to 1) provide context-free overview+detail of arbitrary RDF data that has
 > been accumulated and 2) empower the analyst to steer and throttle the automated foraging. 
 
-We gave an example related to limiting which domains were crawled:
+Although we gave an example related to limiting which domains were crawled:
 
 > For example, one forage execution from our demonstration retrieved Linked Data from the dx.doi.org
 > domain. Although this provided valuable bibliographic information that could be used in related
@@ -15,7 +15,7 @@ We gave an example related to limiting which domains were crawled:
 > the accumulated data. It will therefore be important in the future to control not only what kind of
 > data should be accumulated, but also from where (or, correspondingly, from whom).
 
-With the Linked Data Auger, we go in a slightly different direction to steer and constrain how we gather Linked Data based on what we need (and only what we need) for a specific view.
+... we go in a slightly different direction with the Linked Data Auger. The Linked Data Auger can steer and constrain how to gather Linked Data based on what we need (and only what we need) for a specific view.
 
 ### An example
 
