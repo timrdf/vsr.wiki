@@ -59,7 +59,9 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
 ieeevis@ieeevis:~/prizms/ieeevis/data/source/dig-csail-mit-edu/tbl-foaf/version/2011-Feb-01$ vsr2grf.sh rdf graffle -w -od manual source/foaf.rdf
 ```
 
+<a href="https://github.com/timrdf/vsr/blob/master/doc/diagrams/arrive-explain-resource-triple.png">
 <img src="https://raw.githubusercontent.com/timrdf/vsr/master/doc/diagrams/arrive-explain-resource-triple.png"/>
+</a>
 
 The OmniGraffle file know what contents it is visualizing:
 
