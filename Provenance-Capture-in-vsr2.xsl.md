@@ -28,7 +28,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * pull repo as ieeevis
     * [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) according to the dcat access metadata.
         * `ieeevis@ieeevis:~/prizms/ieeevis/data/source$ git pull; cr-retrieve.sh -w --skip-if-exists`
-* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
+* Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/bin/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `VSR_PROVENANCE` in to the transform.
     * Logging is set up and tore down within XSL at:
