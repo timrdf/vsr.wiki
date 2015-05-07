@@ -31,7 +31,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/src/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
     * Feed `VSR_PROVENANCE` in to the transform.
-    * Logging is [implemented](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L115) in `java:edu.rpi.tw.visualization.log.VisualizationDecisions`
+    * Logging is implemented with [xmlns:log="java:edu.rpi.tw.visualization.log.VisualizationDecisions"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L21), [log:new($visual-artifact-uri)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L115), and [log:export($log)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L267)
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
     * add log calls for edge and node invocations; review arrive/explain log calls.
