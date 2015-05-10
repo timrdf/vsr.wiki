@@ -10,8 +10,8 @@ A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/maste
 
 ```
 <dict>
-   <key>http://www.w3.org/2003/g/data-view#transformation</key>
-   <string>https://raw.github.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl</string>
+ <key>http://www.w3.org/2003/g/data-view#transformation</key>
+ <string>https://raw.github.com/timrdf/vsr/master/src/xsl/grddl/graffle.xsl</string>
 </dict>
 ```
 
