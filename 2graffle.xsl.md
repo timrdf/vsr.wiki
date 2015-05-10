@@ -6,7 +6,7 @@ This page provides an overview of the structure of an OmniGraffle file that [2gr
       <string>2015-05-10 19:15:15 Z</string>
 ```
 
-A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L108) with a GRDDL link:
+A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L108) with a [[GRDDL]] link:
 
 ```
 <dict>
