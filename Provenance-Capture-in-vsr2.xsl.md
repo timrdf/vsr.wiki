@@ -34,9 +34,9 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * Logging is set up, populated, then tore down within XSL at:
         * [xmlns:log="java:edu.rpi.tw.visualization.log.VisualizationDecisions"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L21), 
         * [log:new($visual-artifact-uri)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L115), and
-        * Handlers first report their **arrival** upon a subject or triple:
+        * Strategy handlers first report their **arrival** upon a subject or triple:
             * [acv:arriveResource($owl:sameAs,$resource,$deferrer)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L299)
-        * Handlers then report their **decision** about the subject or triple:
+        * Strategy handlers then report their **decision** about the subject or triple:
             * [acv:explainResource($resource,$owl:sameAs,'vsr:NotRenderVisualElement','$visual-form-uri','$already-created and !$should-relax-by-ns')](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L320)
         * [log:export($log)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L267)
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
