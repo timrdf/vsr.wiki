@@ -1,0 +1,13 @@
+This page provides an overview of the structure of an OmniGraffle file that 2graffle.xsl generates.
+
+[CreationDate](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L94):
+```
+      <key>CreationDate</key>
+      <string>2015-05-10 19:15:15 Z</string>
+```
+
+[ModificationDate](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L206):
+```
+      <key>ModificationDate</key>
+      <string>2015-05-10 19:15:15 Z</string>
+```
