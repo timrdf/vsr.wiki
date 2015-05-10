@@ -15,6 +15,34 @@ A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/maste
 </dict>
 ```
 
+[UserInfo](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L407):
+```
+<key>Link</key>
+<dict>
+   <key>url</key>
+   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/version/2014-Feb-21/commit/16</string>
+</dict>
+<key>UserInfo</key>
+<dict>
+   <key>http://open.vocab.org/terms/originatingVisualArtifact</key>
+   <string>http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc1-reverts/version/2015-Apr-22/visualization/2015/05/10/T/19/15/11</string>
+   <key>http://open.vocab.org/terms/visualContext</key>
+   <string>http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc1-reverts/version/2015-Apr-22/visualization/2015/05/10/T/19/15/11</string>
+   <key>http://open.vocab.org/terms/vid_local_name</key>
+   <string>/graphic/1004</string>
+   <key>http://open.vocab.org/terms/originatingVisualForm</key>
+   <string>http://ieeevis.tw.rpi.edu/source/ieeevis-tw-rpi-edu/dataset/IEEE-VAST-Challenge-2008-mc1-reverts/version/2015-Apr-22/visualization/2015/05/10/T/19/15/11/graphic/1004</string>
+   <key>http://purl.org/twc/vocab/vsr#depicts</key>
+   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/version/2014-Feb-21/commit/16</string>
+   <key>http://open.vocab.org/terms/curieTypeList</key>
+   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Minor, http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Commit<
+/string>
+   <key>http://open.vocab.org/terms/vid_given</key>
+   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/version/2014-Feb-21/commit/16</string>
+   <key>http://open.vocab.org/terms/vid</key>
+   <string>1004</string>
+</dict>
+```
 [ModificationDate](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L206):
 ```
       <key>ModificationDate</key>
