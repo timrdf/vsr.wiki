@@ -37,7 +37,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
             * [acv:arriveResource($owl:sameAs,$resource,$deferrer)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L299)
         * Strategy handlers then report their **decision** about the subject or triple:
             * [acv:explainResource($resource,$owl:sameAs,'vsr:NotRenderVisualElement','$visual-form-uri','$already-created and !$should-relax-by-ns')](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L320)
-        * [log:export($log)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L267) flushes the Java instance's log to dump file.
+        * [log:export($log)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L267) flushes the Java instance's log to a dump file.
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
     * add log calls for edge and node invocations; review arrive/explain log calls.
