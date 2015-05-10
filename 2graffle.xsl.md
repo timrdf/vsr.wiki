@@ -35,8 +35,7 @@ A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/maste
    <key>http://purl.org/twc/vocab/vsr#depicts</key>
    <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/version/2014-Feb-21/commit/16</string>
    <key>http://open.vocab.org/terms/curieTypeList</key>
-   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Minor, http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Commit<
-/string>
+   <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Minor, http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/vocab/Commit</string>
    <key>http://open.vocab.org/terms/vid_given</key>
    <string>http://ieeevis.tw.rpi.edu/source/hcil-cs-umd-edu/dataset/IEEE-VAST-Challenge-2008-mc1/version/2014-Feb-21/commit/16</string>
    <key>http://open.vocab.org/terms/vid</key>
