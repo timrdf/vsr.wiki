@@ -1,7 +1,5 @@
 This page provides an overview of the structure of an OmniGraffle file that [2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) generates when it is chosen as part of the [[2grph.xsl]] pattern. See also [2grph.xsl#2graffle](https://github.com/timrdf/vsr/wiki/2grph.xsl#2graffle).
 
-See [[Provenance Capture in vsr2.xsl]] for a description of an output parallel to that described below.
-
 [CreationDate](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L94):
 ```
       <key>CreationDate</key>
@@ -17,7 +15,7 @@ A [hidden, locked graphic at 0,0,10,10](https://github.com/timrdf/vsr/blob/maste
 </dict>
 ```
 
-[UserInfo](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L407):
+[UserInfo](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L407) (this links to the [[Provenance Capture in vsr2.xsl]]):
 ```
 <key>Link</key>
 <dict>
