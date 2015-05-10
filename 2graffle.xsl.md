@@ -1,4 +1,4 @@
-This page provides an overview of the structure of an OmniGraffle file that 2graffle.xsl generates.
+This page provides an overview of the structure of an OmniGraffle file that [2graffle.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl) generates.
 
 [CreationDate](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graffle5.xsl#L94):
 ```
