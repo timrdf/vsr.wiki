@@ -38,7 +38,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
     * Handlers report their arrival upon a subject or triple:
         * [acv:arriveResource($owl:sameAs,$resource,$deferrer)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L299)
     * Handlers then report their their decision about the subject or triple:
-        * [acv:explainResource($resource,$owl:sameAs,'vsr:NotRenderVisualElement','$visual-form-uri','$already-created and !$should-relax-by-ns')](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L307)
+        * [acv:explainResource($resource,$owl:sameAs,'vsr:NotRenderVisualElement','$visual-form-uri','$already-created and !$should-relax-by-ns')](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L320)
     * If logging is enabled, disable xsl:messages in the [explain.xsl](https://github.com/timrdf/vsr/tree/master/src/xsl/util/explain.xsl) functions.
     * add finish() to vsr2.xsl and dump Sesame repository to stderr (instead of to sesame server).
     * add log calls for edge and node invocations; review arrive/explain log calls.
