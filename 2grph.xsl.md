@@ -14,7 +14,7 @@ The following illustration shows the minimal coupling between a visual strategy 
 
 We have implementations for four target concrete graphical formats. They are shown below sorted from most mature to least.
 
-* [2graffle](2graffle.xsl)
+* [2graffle](@2graffle.xsl)
 * [2svg.xsl](#2svg)
 * [2graphml.xsl](https://github.com/timrdf/vsr/blob/master/src/xsl/to/2graphml.xsl)
 * 2graphviz.xsl
@@ -50,6 +50,8 @@ The view-id function determines graphical-side identities of content-side identi
     * [vsr:view-id](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L27)
     * [template name="node"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L137)
     * [template name="edge"](https://github.com/timrdf/vsr/blob/master/src/xsl/to/graffle.xsl#L511)
+
+See also [[2graffle.xsl]]
 
 #### 2svg
 
