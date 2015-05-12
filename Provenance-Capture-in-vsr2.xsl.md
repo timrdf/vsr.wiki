@@ -30,7 +30,7 @@ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --my-email timrdf
         * `ieeevis@ieeevis:~/prizms/ieeevis/data/source$ git pull; cr-retrieve.sh -w --skip-if-exists`
 * Invoke [vsr2grf.sh](https://github.com/timrdf/vsr/tree/master/bin/vsr2grf.sh) for **{rdf, custom}** visual strategy x **{graffle, svg, graphml}** target formats
     * If invoked from within a [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), feed the [dataset URI](cr-dataset-uri.sh) in to the transform.
-    * Feed `VSR_PROVENANCE` in to the transform.
+    * Feed `VSR_PROVENANCE` in to the transform. (`export VSR_PROVENANCE=true`)
     * Logging is set up, populated, then tore down within XSL at:
         * [log:new($visual-artifact-uri)](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L118) will [instantiate a Java instance](Invoking Java from XSLT using saxonb9 1 0 8j) of class [xmlns:log="java:edu.rpi.tw.visualization.log.VisualizationDecisions"](https://github.com/timrdf/vsr/blob/master/src/xsl/from/rdf2.xsl#L21)
         * Strategy handlers first report their **arrival** upon a subject or triple:
