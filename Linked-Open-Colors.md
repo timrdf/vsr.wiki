@@ -4,6 +4,9 @@ Linked Open Colors was [announced](http://lists.w3.org/Archives/Public/public-lo
 
 http://purl.org/colors/rgb/255,0,0
 
+Our uses:
+* 3 locations in [Graffle's GRDDL](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl#L85)
+
 ### Related work
 
 * http://datavisualization.ch/inside/how-we-created-color-scales/
