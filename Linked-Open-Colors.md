@@ -6,6 +6,7 @@ http://purl.org/colors/rgb/255,0,0
 
 Our uses:
 * 3 locations in [Graffle's GRDDL](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl#L85)
+* Once in [SVG's GRDDL](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl#L296)
 
 ### Related work
 
