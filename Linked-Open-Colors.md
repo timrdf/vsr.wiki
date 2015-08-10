@@ -4,6 +4,8 @@ Linked Open Colors was [announced](http://lists.w3.org/Archives/Public/public-lo
 
 http://purl.org/colors/rgb/255,0,0
 
+Their code base is at https://bitbucket.org/moreways/loc, and https://www.openhub.net/p/loc provides an interesting summary of the code base.
+
 Our uses:
 * 3 locations in [Graffle's GRDDL](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/graffle.xsl#L85)
 * Once in [SVG's GRDDL](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl#L296)
