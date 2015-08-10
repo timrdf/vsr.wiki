@@ -4,6 +4,8 @@ Linked Open Colors was [announced](http://lists.w3.org/Archives/Public/public-lo
 
 http://purl.org/colors/rgb/255,0,0
 
+[LOC's Datahub entry](http://datahub.io/dataset/loc)
+
 Their code base is at https://bitbucket.org/moreways/loc, and https://www.openhub.net/p/loc provides an interesting summary of the code base. I forked it [here](https://bitbucket.org/timrdf/loc).
 
 Our uses:
