@@ -1,3 +1,5 @@
+Download the figure as [OmniGraffle](https://github.com/timrdf/vsr/raw/master/doc/diagrams/grddl-transformation-link.pdf), [PDF](https://github.com/timrdf/vsr/raw/master/doc/diagrams/grddl-transformation-link.pdf), or [PNG](https://github.com/timrdf/vsr/raw/master/doc/diagrams/grddl-transformation-link.png).
+
 <a href="https://github.com/timrdf/vsr/raw/master/doc/diagrams/grddl-transformation-link.pdf"><img src="https://raw.githubusercontent.com/timrdf/vsr/master/doc/diagrams/grddl-transformation-link.png"/></a>
 
 [[GRDDL]]'ing the target graphical format file would produce some of the RDF that went into the visualization.
