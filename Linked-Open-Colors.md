@@ -16,4 +16,4 @@ Our uses:
 ### Related work
 
 * http://datavisualization.ch/inside/how-we-created-color-scales/
-* https://github.com/balletrocstar/Linked-Open-Colors/wiki/Linked-Open-Colors
+* https://github.com/balletrocstar/Linked-Open-Colors/wiki/Running-Linked-Open-Colors
